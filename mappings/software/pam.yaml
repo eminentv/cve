@@ -1,0 +1,156 @@
+software:
+  - software: CyberArk Privileged Access Manager
+    vendor: CyberArk
+    category: PAM
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["cyberark"]
+      products: ["privileged_access_manager", "privilege_cloud", "enterprise_password_vault"]
+      keywords: ["cyberark privileged access manager", "cyberark pam"]
+      cpe_contains: ["cyberark:privileged_access_manager"]
+    prevalence_percent: 32
+    prevalence_metric: enterprise_pam_market_share
+    confidence: high
+
+  - software: BeyondTrust Password Safe
+    vendor: BeyondTrust
+    category: PAM
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["beyondtrust"]
+      products: ["password_safe"]
+      keywords: ["beyondtrust password safe"]
+      cpe_contains: ["beyondtrust:password_safe"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_pam_market_share
+    confidence: high
+
+  - software: BeyondTrust Privilege Management
+    vendor: BeyondTrust
+    category: PAM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["beyondtrust"]
+      products: ["privilege_management", "privilege_management_for_windows", "privilege_management_for_unix_linux"]
+      keywords: ["beyondtrust privilege management"]
+      cpe_contains: ["beyondtrust:privilege_management"]
+    prevalence_percent: 10
+    prevalence_metric: enterprise_pam_market_share
+    confidence: high
+
+  - software: Delinea Secret Server
+    vendor: Delinea
+    category: PAM
+    platforms: [Windows, Cloud]
+    match:
+      vendors: ["delinea", "thycotic"]
+      products: ["secret_server"]
+      keywords: ["delinea secret server", "thycotic secret server"]
+      cpe_contains: ["delinea:secret_server", "thycotic:secret_server"]
+    prevalence_percent: 14
+    prevalence_metric: enterprise_pam_market_share
+    confidence: high
+
+  - software: Delinea Privilege Manager
+    vendor: Delinea
+    category: PAM
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["delinea", "thycotic"]
+      products: ["privilege_manager"]
+      keywords: ["delinea privilege manager", "thycotic privilege manager"]
+      cpe_contains: ["delinea:privilege_manager", "thycotic:privilege_manager"]
+    prevalence_percent: 6
+    prevalence_metric: enterprise_pam_market_share
+    confidence: high
+
+  - software: HashiCorp Vault
+    vendor: HashiCorp
+    category: PAM
+    platforms: [Windows, macOS, Linux, Cloud]
+    match:
+      vendors: ["hashicorp"]
+      products: ["vault"]
+      keywords: ["hashicorp vault"]
+      cpe_contains: ["hashicorp:vault"]
+    prevalence_percent: 18
+    prevalence_metric: enterprise_secrets_management_share
+    confidence: high
+
+  - software: Wallix Bastion
+    vendor: Wallix
+    category: PAM
+    platforms: [Linux, Cloud]
+    match:
+      vendors: ["wallix"]
+      products: ["bastion", "access_manager"]
+      keywords: ["wallix bastion", "wallix pam"]
+      cpe_contains: ["wallix:bastion", "wallix:access_manager"]
+    prevalence_percent: 4
+    prevalence_metric: enterprise_pam_market_share
+    confidence: high
+
+  - software: Centrify Server Suite
+    vendor: Delinea
+    category: PAM
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["centrify", "delinea"]
+      products: ["server_suite", "infrastructure_services", "authentication_service"]
+      keywords: ["centrify server suite", "delinea server suite"]
+      cpe_contains: ["centrify:server_suite", "centrify:infrastructure_services"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_pam_market_share
+    confidence: medium
+
+  - software: ManageEngine PAM360
+    vendor: Zoho
+    category: PAM
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["zohocorp", "manageengine"]
+      products: ["pam360", "manageengine_pam360"]
+      keywords: ["manageengine pam360"]
+      cpe_contains: ["zohocorp:manageengine_pam360"]
+    prevalence_percent: 4
+    prevalence_metric: enterprise_pam_market_share
+    confidence: high
+
+  - software: One Identity Safeguard
+    vendor: One Identity
+    category: PAM
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["one_identity", "quest"]
+      products: ["safeguard", "safeguard_for_privileged_passwords", "safeguard_for_privileged_sessions"]
+      keywords: ["one identity safeguard"]
+      cpe_contains: ["one_identity:safeguard"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_pam_market_share
+    confidence: high
+
+  - software: Arcon PAM
+    vendor: Arcon
+    category: PAM
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["arcon"]
+      products: ["privileged_access_management", "arcon_pam"]
+      keywords: ["arcon pam", "arcon privileged access"]
+      cpe_contains: ["arcon:privileged_access_management"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_pam_market_share
+    confidence: medium
+
+  - software: Senhasegura
+    vendor: Senhasegura
+    category: PAM
+    platforms: [Linux, Cloud]
+    match:
+      vendors: ["senhasegura"]
+      products: ["senhasegura", "privileged_access_management"]
+      keywords: ["senhasegura pam", "senhasegura"]
+      cpe_contains: ["senhasegura:senhasegura"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_pam_market_share
+    confidence: medium

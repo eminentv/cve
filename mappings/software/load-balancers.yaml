@@ -1,0 +1,156 @@
+software:
+  - software: F5 BIG-IP LTM
+    vendor: F5
+    category: Application Delivery Controller
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["f5"]
+      products: ["big-ip_local_traffic_manager", "big-ip_ltm", "big-ip"]
+      keywords: ["f5 big-ip ltm", "f5 load balancer", "big-ip local traffic manager"]
+      cpe_contains: ["f5:big-ip_local_traffic_manager"]
+    prevalence_percent: 30
+    prevalence_metric: enterprise_adc_share
+    confidence: high
+
+  - software: Citrix ADC
+    vendor: Citrix
+    category: Application Delivery Controller
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["citrix"]
+      products: ["netscaler_application_delivery_controller", "netscaler_adc", "adc"]
+      keywords: ["citrix adc", "citrix netscaler", "netscaler load balancer"]
+      cpe_contains: ["citrix:netscaler_application_delivery_controller", "citrix:adc"]
+    prevalence_percent: 20
+    prevalence_metric: enterprise_adc_share
+    confidence: high
+
+  - software: HAProxy
+    vendor: HAProxy Technologies
+    category: Software Load Balancer
+    platforms: [Linux]
+    match:
+      vendors: ["haproxy", "haproxy_technologies"]
+      products: ["haproxy"]
+      keywords: ["haproxy load balancer"]
+      cpe_contains: ["haproxy:haproxy"]
+    prevalence_percent: 18
+    prevalence_metric: software_load_balancer_share
+    confidence: high
+
+  - software: Nginx Plus
+    vendor: F5 (NGINX)
+    category: Software Load Balancer
+    platforms: [Linux]
+    match:
+      vendors: ["f5", "nginx"]
+      products: ["nginx", "nginx_plus", "nginx_open_source"]
+      keywords: ["nginx plus load balancer", "nginx reverse proxy"]
+      cpe_contains: ["f5:nginx", "f5:nginx_plus"]
+    prevalence_percent: 25
+    prevalence_metric: software_load_balancer_share
+    confidence: high
+
+  - software: A10 Thunder ADC
+    vendor: A10 Networks
+    category: Application Delivery Controller
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["a10networks", "a10_networks"]
+      products: ["advanced_core_operating_system", "acos", "thunder_adc"]
+      keywords: ["a10 thunder adc", "a10 load balancer"]
+      cpe_contains: ["a10networks:advanced_core_operating_system"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_adc_share
+    confidence: high
+
+  - software: Kemp LoadMaster
+    vendor: Progress (Kemp)
+    category: Load Balancer
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["kemptechnologies", "kemp"]
+      products: ["loadmaster"]
+      keywords: ["kemp loadmaster", "kemp load balancer"]
+      cpe_contains: ["kemptechnologies:loadmaster"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_adc_share
+    confidence: high
+
+  - software: AWS Elastic Load Balancer
+    vendor: Amazon
+    category: Cloud Load Balancer
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["elastic_load_balancer", "elastic_load_balancing", "alb", "nlb"]
+      keywords: ["aws elb", "aws load balancer", "elastic load balancer"]
+      cpe_contains: ["amazon:elastic_load_balancing"]
+    prevalence_percent: 35
+    prevalence_metric: cloud_load_balancer_share
+    confidence: medium
+
+  - software: Azure Application Gateway
+    vendor: Microsoft
+    category: Cloud Load Balancer
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure_application_gateway", "application_gateway"]
+      keywords: ["azure application gateway", "azure load balancer"]
+      cpe_contains: ["microsoft:azure_application_gateway"]
+    prevalence_percent: 22
+    prevalence_metric: cloud_load_balancer_share
+    confidence: medium
+
+  - software: Traefik
+    vendor: Traefik Labs
+    category: Cloud-Native Load Balancer
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["traefik", "traefiklabs"]
+      products: ["traefik"]
+      keywords: ["traefik proxy", "traefik load balancer"]
+      cpe_contains: ["traefik:traefik"]
+    prevalence_percent: 10
+    prevalence_metric: cloud_native_proxy_share
+    confidence: high
+
+  - software: Envoy Proxy
+    vendor: Envoy Proxy (CNCF)
+    category: Cloud-Native Proxy
+    platforms: [Linux]
+    match:
+      vendors: ["envoyproxy"]
+      products: ["envoy"]
+      keywords: ["envoy proxy", "envoy load balancer"]
+      cpe_contains: ["envoyproxy:envoy"]
+    prevalence_percent: 15
+    prevalence_metric: cloud_native_proxy_share
+    confidence: high
+
+  - software: Radware Alteon
+    vendor: Radware
+    category: Application Delivery Controller
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["radware"]
+      products: ["alteon", "alteon_os"]
+      keywords: ["radware alteon", "radware load balancer"]
+      cpe_contains: ["radware:alteon"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_adc_share
+    confidence: medium
+
+  - software: Barracuda Load Balancer
+    vendor: Barracuda
+    category: Load Balancer
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["barracuda", "barracuda_networks"]
+      products: ["load_balancer_adc"]
+      keywords: ["barracuda load balancer", "barracuda adc"]
+      cpe_contains: ["barracuda_networks:load_balancer_adc"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_adc_share
+    confidence: medium

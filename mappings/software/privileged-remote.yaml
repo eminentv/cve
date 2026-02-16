@@ -1,0 +1,182 @@
+software:
+  - software: BeyondTrust Remote Support
+    vendor: BeyondTrust
+    category: Privileged Remote Access
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["beyondtrust", "bomgar"]
+      products: ["remote_support", "bomgar"]
+      keywords: ["beyondtrust remote support", "bomgar"]
+      cpe_contains: ["beyondtrust:remote_support", "bomgar:remote_support"]
+    prevalence_percent: 18
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: high
+
+  - software: BeyondTrust Privileged Remote Access
+    vendor: BeyondTrust
+    category: Privileged Remote Access
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["beyondtrust"]
+      products: ["privileged_remote_access"]
+      keywords: ["beyondtrust privileged remote access"]
+      cpe_contains: ["beyondtrust:privileged_remote_access"]
+    prevalence_percent: 15
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: high
+
+  - software: ConnectWise ScreenConnect
+    vendor: ConnectWise
+    category: Privileged Remote Access
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["connectwise"]
+      products: ["screenconnect", "control"]
+      keywords: ["connectwise screenconnect", "connectwise control", "screenconnect"]
+      cpe_contains: ["connectwise:screenconnect", "connectwise:control"]
+    prevalence_percent: 22
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: high
+
+  - software: Splashtop Business
+    vendor: Splashtop
+    category: Privileged Remote Access
+    platforms: [Windows, macOS, Linux, Android, iOS]
+    match:
+      vendors: ["splashtop"]
+      products: ["splashtop", "splashtop_business"]
+      keywords: ["splashtop business", "splashtop remote"]
+      cpe_contains: ["splashtop:splashtop"]
+    prevalence_percent: 10
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: high
+
+  - software: LogMeIn Pro
+    vendor: GoTo
+    category: Privileged Remote Access
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["logmein", "goto"]
+      products: ["logmein_pro", "pro"]
+      keywords: ["logmein pro"]
+      cpe_contains: ["logmein:logmein_pro"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: high
+
+  - software: GoTo Resolve
+    vendor: GoTo
+    category: Privileged Remote Access
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["goto", "logmein"]
+      products: ["goto_resolve", "resolve"]
+      keywords: ["goto resolve", "logmein resolve"]
+      cpe_contains: ["goto:resolve"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: medium
+
+  - software: Dameware Remote Support
+    vendor: SolarWinds
+    category: Privileged Remote Access
+    platforms: [Windows]
+    match:
+      vendors: ["solarwinds", "dameware"]
+      products: ["dameware_remote_support", "dameware_mini_remote_control", "dameware_remote_everywhere"]
+      keywords: ["dameware remote support", "dameware mini remote control"]
+      cpe_contains: ["solarwinds:dameware_remote_support", "solarwinds:dameware_mini_remote_control"]
+    prevalence_percent: 6
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: high
+
+  - software: VNC Connect
+    vendor: RealVNC
+    category: Privileged Remote Access
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["realvnc"]
+      products: ["vnc_connect", "vnc_server", "vnc_viewer"]
+      keywords: ["realvnc", "vnc connect"]
+      cpe_contains: ["realvnc:vnc_connect", "realvnc:vnc_server"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: high
+
+  - software: TightVNC
+    vendor: TightVNC
+    category: Privileged Remote Access
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["tightvnc"]
+      products: ["tightvnc"]
+      keywords: ["tightvnc"]
+      cpe_contains: ["tightvnc:tightvnc"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: medium
+
+  - software: Apache Guacamole
+    vendor: Apache
+    category: Privileged Remote Access
+    platforms: [Linux, Web]
+    match:
+      vendors: ["apache"]
+      products: ["guacamole"]
+      keywords: ["apache guacamole"]
+      cpe_contains: ["apache:guacamole"]
+    prevalence_percent: 7
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: high
+
+  - software: Royal TSX
+    vendor: Royal Apps
+    category: Privileged Remote Access
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["royalapps"]
+      products: ["royal_tsx", "royal_ts"]
+      keywords: ["royal tsx", "royal ts"]
+      cpe_contains: ["royalapps:royal_tsx", "royalapps:royal_ts"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: medium
+
+  - software: mRemoteNG
+    vendor: mRemoteNG
+    category: Privileged Remote Access
+    platforms: [Windows]
+    match:
+      vendors: ["mremoteng"]
+      products: ["mremoteng"]
+      keywords: ["mremoteng"]
+      cpe_contains: ["mremoteng:mremoteng"]
+    prevalence_percent: 4
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: medium
+
+  - software: Devolutions Remote Desktop Manager
+    vendor: Devolutions
+    category: Privileged Remote Access
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["devolutions"]
+      products: ["remote_desktop_manager"]
+      keywords: ["devolutions remote desktop manager"]
+      cpe_contains: ["devolutions:remote_desktop_manager"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: high
+
+  - software: Zoho Assist
+    vendor: Zoho
+    category: Privileged Remote Access
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["zohocorp", "zoho"]
+      products: ["zoho_assist", "assist"]
+      keywords: ["zoho assist"]
+      cpe_contains: ["zohocorp:zoho_assist"]
+    prevalence_percent: 6
+    prevalence_metric: enterprise_privileged_remote_access_share
+    confidence: medium

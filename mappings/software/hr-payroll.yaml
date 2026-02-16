@@ -1,0 +1,130 @@
+software:
+  - software: Workday HCM
+    vendor: Workday
+    category: Human Capital Management
+    platforms: [Cloud]
+    match:
+      vendors: ["workday"]
+      products: ["hcm", "workday_hcm", "human_capital_management"]
+      keywords: ["workday hcm", "workday human capital management", "workday hr"]
+      cpe_contains: ["workday:hcm"]
+    prevalence_percent: 15
+    prevalence_metric: hcm_market_share
+    confidence: high
+
+  - software: ADP Workforce Now
+    vendor: ADP
+    category: Payroll and HR Management
+    platforms: [Cloud]
+    match:
+      vendors: ["adp"]
+      products: ["workforce_now", "adp_workforce_now"]
+      keywords: ["adp workforce now", "adp payroll", "adp hr"]
+      cpe_contains: ["adp:workforce_now"]
+    prevalence_percent: 18
+    prevalence_metric: payroll_market_share
+    confidence: high
+
+  - software: BambooHR
+    vendor: BambooHR
+    category: Human Resources Management
+    platforms: [Cloud]
+    match:
+      vendors: ["bamboohr"]
+      products: ["bamboohr"]
+      keywords: ["bamboohr", "bamboo hr"]
+      cpe_contains: ["bamboohr:bamboohr"]
+    prevalence_percent: 5
+    prevalence_metric: smb_hr_market_share
+    confidence: medium
+
+  - software: Paylocity
+    vendor: Paylocity
+    category: Payroll and HR Management
+    platforms: [Cloud]
+    match:
+      vendors: ["paylocity"]
+      products: ["paylocity", "web_pay"]
+      keywords: ["paylocity", "paylocity payroll"]
+      cpe_contains: ["paylocity:paylocity"]
+    prevalence_percent: 4
+    prevalence_metric: payroll_market_share
+    confidence: medium
+
+  - software: Paycom
+    vendor: Paycom
+    category: Payroll and HR Management
+    platforms: [Cloud]
+    match:
+      vendors: ["paycom"]
+      products: ["paycom"]
+      keywords: ["paycom", "paycom payroll", "paycom hr"]
+      cpe_contains: ["paycom:paycom"]
+    prevalence_percent: 4
+    prevalence_metric: payroll_market_share
+    confidence: medium
+
+  - software: UKG (Ultimate Kronos)
+    vendor: UKG
+    category: Human Capital Management
+    platforms: [Cloud]
+    match:
+      vendors: ["ukg", "ultimate_software", "kronos"]
+      products: ["ukg_pro", "ukg_dimensions", "workforce_central", "ultipro"]
+      keywords: ["ukg pro", "ultimate kronos", "kronos workforce", "ultipro"]
+      cpe_contains: ["ukg:ukg_pro", "kronos:workforce_central"]
+    prevalence_percent: 10
+    prevalence_metric: hcm_market_share
+    confidence: high
+
+  - software: Ceridian Dayforce
+    vendor: Ceridian
+    category: Human Capital Management
+    platforms: [Cloud]
+    match:
+      vendors: ["ceridian"]
+      products: ["dayforce", "ceridian_dayforce"]
+      keywords: ["ceridian dayforce", "dayforce hcm", "dayforce payroll"]
+      cpe_contains: ["ceridian:dayforce"]
+    prevalence_percent: 5
+    prevalence_metric: hcm_market_share
+    confidence: medium
+
+  - software: SAP SuccessFactors
+    vendor: SAP
+    category: Human Capital Management
+    platforms: [Cloud]
+    match:
+      vendors: ["sap"]
+      products: ["successfactors", "sap_successfactors"]
+      keywords: ["sap successfactors", "successfactors hcm", "successfactors hr"]
+      cpe_contains: ["sap:successfactors"]
+    prevalence_percent: 12
+    prevalence_metric: hcm_market_share
+    confidence: high
+
+  - software: Oracle HCM Cloud
+    vendor: Oracle
+    category: Human Capital Management
+    platforms: [Cloud]
+    match:
+      vendors: ["oracle"]
+      products: ["hcm_cloud", "oracle_hcm", "fusion_hcm"]
+      keywords: ["oracle hcm cloud", "oracle fusion hcm", "oracle hr cloud"]
+      cpe_contains: ["oracle:hcm_cloud"]
+    prevalence_percent: 8
+    prevalence_metric: hcm_market_share
+    confidence: high
+
+  - software: Gusto
+    vendor: Gusto
+    category: Payroll and HR Management
+    platforms: [Cloud]
+    match:
+      vendors: ["gusto"]
+      products: ["gusto"]
+      keywords: ["gusto payroll", "gusto hr"]
+      cpe_contains: ["gusto:gusto"]
+    prevalence_percent: 5
+    prevalence_metric: smb_payroll_market_share
+    confidence: medium

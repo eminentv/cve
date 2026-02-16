@@ -1,0 +1,208 @@
+software:
+  - software: Jenkins
+    vendor: Jenkins
+    category: CI/CD
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["jenkins", "jenkinsci"]
+      products: ["jenkins"]
+      keywords: ["jenkins", "jenkins ci"]
+      cpe_contains: ["jenkins:jenkins"]
+    prevalence_percent: 45
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: high
+
+  - software: GitHub Actions
+    vendor: GitHub
+    category: CI/CD
+    platforms: [Cloud]
+    match:
+      vendors: ["github"]
+      products: ["actions", "github_actions"]
+      keywords: ["github actions"]
+      cpe_contains: ["github:actions"]
+    prevalence_percent: 50
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: high
+
+  - software: GitLab CI/CD
+    vendor: GitLab
+    category: CI/CD
+    platforms: [Cloud, Linux]
+    match:
+      vendors: ["gitlab"]
+      products: ["gitlab", "gitlab_ci"]
+      keywords: ["gitlab ci", "gitlab ci/cd"]
+      cpe_contains: ["gitlab:gitlab"]
+    prevalence_percent: 35
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: high
+
+  - software: Azure DevOps Pipelines
+    vendor: Microsoft
+    category: CI/CD
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure_devops", "azure_pipelines"]
+      keywords: ["azure devops pipelines", "azure pipelines"]
+      cpe_contains: ["microsoft:azure_devops"]
+    prevalence_percent: 25
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: high
+
+  - software: CircleCI
+    vendor: CircleCI
+    category: CI/CD
+    platforms: [Cloud, Linux]
+    match:
+      vendors: ["circleci"]
+      products: ["circleci"]
+      keywords: ["circleci", "circle ci"]
+      cpe_contains: ["circleci:circleci"]
+    prevalence_percent: 12
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: high
+
+  - software: Travis CI
+    vendor: Travis CI
+    category: CI/CD
+    platforms: [Cloud, Linux]
+    match:
+      vendors: ["travis-ci", "travisci"]
+      products: ["travis_ci"]
+      keywords: ["travis ci", "travisci"]
+      cpe_contains: ["travis-ci:travis_ci"]
+    prevalence_percent: 5
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: high
+
+  - software: Atlassian Bamboo
+    vendor: Atlassian
+    category: CI/CD
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["atlassian"]
+      products: ["bamboo"]
+      keywords: ["atlassian bamboo", "bamboo ci"]
+      cpe_contains: ["atlassian:bamboo"]
+    prevalence_percent: 8
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: high
+
+  - software: JetBrains TeamCity
+    vendor: JetBrains
+    category: CI/CD
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["jetbrains"]
+      products: ["teamcity"]
+      keywords: ["jetbrains teamcity", "teamcity"]
+      cpe_contains: ["jetbrains:teamcity"]
+    prevalence_percent: 10
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: high
+
+  - software: ArgoCD
+    vendor: Argo Project
+    category: GitOps CD
+    platforms: [Linux]
+    match:
+      vendors: ["argoproj", "linuxfoundation"]
+      products: ["argo-cd", "argo_cd", "argocd"]
+      keywords: ["argocd", "argo cd"]
+      cpe_contains: ["argoproj:argo-cd"]
+    prevalence_percent: 20
+    prevalence_metric: kubernetes_cd_adoption
+    confidence: high
+
+  - software: FluxCD
+    vendor: Flux Project
+    category: GitOps CD
+    platforms: [Linux]
+    match:
+      vendors: ["fluxcd"]
+      products: ["flux", "flux_cd"]
+      keywords: ["fluxcd", "flux cd"]
+      cpe_contains: ["fluxcd:flux"]
+    prevalence_percent: 10
+    prevalence_metric: kubernetes_cd_adoption
+    confidence: medium
+
+  - software: Drone CI
+    vendor: Harness
+    category: CI/CD
+    platforms: [Linux]
+    match:
+      vendors: ["drone", "harness"]
+      products: ["drone"]
+      keywords: ["drone ci", "drone"]
+      cpe_contains: ["drone:drone"]
+    prevalence_percent: 4
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: medium
+
+  - software: Tekton
+    vendor: Linux Foundation
+    category: CI/CD
+    platforms: [Linux]
+    match:
+      vendors: ["tekton", "linuxfoundation"]
+      products: ["tekton"]
+      keywords: ["tekton", "tekton pipelines"]
+      cpe_contains: ["linuxfoundation:tekton"]
+    prevalence_percent: 6
+    prevalence_metric: kubernetes_ci_cd_adoption
+    confidence: medium
+
+  - software: Spinnaker
+    vendor: Netflix
+    category: Continuous Delivery
+    platforms: [Linux]
+    match:
+      vendors: ["spinnaker", "netflix"]
+      products: ["spinnaker"]
+      keywords: ["spinnaker"]
+      cpe_contains: ["spinnaker:spinnaker"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_cd_adoption
+    confidence: medium
+
+  - software: Harness
+    vendor: Harness
+    category: CI/CD
+    platforms: [Cloud, Linux]
+    match:
+      vendors: ["harness"]
+      products: ["harness"]
+      keywords: ["harness ci", "harness cd"]
+      cpe_contains: ["harness:harness"]
+    prevalence_percent: 5
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: medium
+
+  - software: GoCD
+    vendor: ThoughtWorks
+    category: CI/CD
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["thoughtworks"]
+      products: ["gocd"]
+      keywords: ["gocd", "go cd"]
+      cpe_contains: ["thoughtworks:gocd"]
+    prevalence_percent: 2
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: medium
+
+  - software: Concourse CI
+    vendor: VMware
+    category: CI/CD
+    platforms: [Linux]
+    match:
+      vendors: ["concourse", "vmware"]
+      products: ["concourse"]
+      keywords: ["concourse ci", "concourse"]
+      cpe_contains: ["concourse:concourse"]
+    prevalence_percent: 2
+    prevalence_metric: ci_cd_platform_adoption
+    confidence: medium

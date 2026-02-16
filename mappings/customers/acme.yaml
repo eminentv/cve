@@ -1,0 +1,32 @@
+customer:
+  id: acme-financial
+  name: Acme Financial
+  criticality: high
+
+alert_rules:
+  min_cvss: 8.0
+  require_exposure: ["internet", "edge"]
+
+tech_stack:
+  - software: Microsoft 365
+    exposure: internet
+    critical: true
+    notes: "Primary productivity suite"
+
+  - software: Palo Alto PAN-OS
+    exposure: edge
+    critical: true
+
+  - software: VMware vSphere
+    exposure: internal
+    critical: high
+
+  - software: Google Chrome
+    exposure: endpoint
+    critical: false
+    notes: "Standard browser deployment"
+
+  - software: Ivanti Endpoint Manager Mobile
+    exposure: internet
+    critical: true
+    notes: "MDM for mobile fleet"

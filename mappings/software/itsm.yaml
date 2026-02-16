@@ -1,0 +1,182 @@
+software:
+  - software: ServiceNow
+    vendor: ServiceNow
+    category: ITSM
+    platforms: [Cloud, Web]
+    match:
+      vendors: ["servicenow"]
+      products: ["servicenow", "it_service_management"]
+      keywords: ["servicenow itsm", "servicenow"]
+      cpe_contains: ["servicenow:servicenow"]
+    prevalence_percent: 40
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: high
+
+  - software: Jira Service Management
+    vendor: Atlassian
+    category: ITSM
+    platforms: [Cloud, Web]
+    match:
+      vendors: ["atlassian"]
+      products: ["jira_service_management", "jira_service_desk"]
+      keywords: ["jira service management", "jira service desk"]
+      cpe_contains: ["atlassian:jira_service_management", "atlassian:jira_service_desk"]
+    prevalence_percent: 22
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: high
+
+  - software: Freshservice
+    vendor: Freshworks
+    category: ITSM
+    platforms: [Cloud, Web]
+    match:
+      vendors: ["freshworks"]
+      products: ["freshservice"]
+      keywords: ["freshservice", "freshworks itsm"]
+      cpe_contains: ["freshworks:freshservice"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: high
+
+  - software: BMC Helix ITSM
+    vendor: BMC
+    category: ITSM
+    platforms: [Cloud, Web]
+    match:
+      vendors: ["bmc"]
+      products: ["helix_itsm", "remedy", "helix"]
+      keywords: ["bmc helix itsm", "bmc remedy"]
+      cpe_contains: ["bmc:helix_itsm", "bmc:remedy"]
+    prevalence_percent: 10
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: high
+
+  - software: Zendesk
+    vendor: Zendesk
+    category: ITSM
+    platforms: [Cloud, Web]
+    match:
+      vendors: ["zendesk"]
+      products: ["zendesk", "zendesk_support"]
+      keywords: ["zendesk"]
+      cpe_contains: ["zendesk:zendesk"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: high
+
+  - software: ManageEngine ServiceDesk Plus
+    vendor: Zoho
+    category: ITSM
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["zohocorp", "manageengine"]
+      products: ["servicedesk_plus", "manageengine_servicedesk_plus"]
+      keywords: ["manageengine servicedesk plus"]
+      cpe_contains: ["zohocorp:manageengine_servicedesk_plus"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: high
+
+  - software: Ivanti Neurons ITSM
+    vendor: Ivanti
+    category: ITSM
+    platforms: [Cloud, Web]
+    match:
+      vendors: ["ivanti"]
+      products: ["neurons_for_itsm", "neurons_itsm"]
+      keywords: ["ivanti neurons itsm", "ivanti itsm"]
+      cpe_contains: ["ivanti:neurons_for_itsm"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: medium
+
+  - software: SysAid
+    vendor: SysAid
+    category: ITSM
+    platforms: [Cloud, Windows]
+    match:
+      vendors: ["sysaid"]
+      products: ["sysaid", "sysaid_itsm"]
+      keywords: ["sysaid itsm", "sysaid"]
+      cpe_contains: ["sysaid:sysaid"]
+    prevalence_percent: 4
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: medium
+
+  - software: SolarWinds Service Desk
+    vendor: SolarWinds
+    category: ITSM
+    platforms: [Cloud, Web]
+    match:
+      vendors: ["solarwinds"]
+      products: ["service_desk", "solarwinds_service_desk"]
+      keywords: ["solarwinds service desk"]
+      cpe_contains: ["solarwinds:service_desk"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: high
+
+  - software: HaloITSM
+    vendor: Halo
+    category: ITSM
+    platforms: [Cloud, Web]
+    match:
+      vendors: ["haloitsm", "halo"]
+      products: ["haloitsm"]
+      keywords: ["haloitsm", "halo itsm"]
+      cpe_contains: ["haloitsm:haloitsm"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: medium
+
+  - software: TOPdesk
+    vendor: TOPdesk
+    category: ITSM
+    platforms: [Cloud, Web]
+    match:
+      vendors: ["topdesk"]
+      products: ["topdesk"]
+      keywords: ["topdesk itsm", "topdesk"]
+      cpe_contains: ["topdesk:topdesk"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: medium
+
+  - software: Cherwell Service Management
+    vendor: Ivanti
+    category: ITSM
+    platforms: [Windows, Cloud]
+    match:
+      vendors: ["cherwell", "ivanti"]
+      products: ["cherwell_service_management", "cherwell"]
+      keywords: ["cherwell service management", "cherwell itsm"]
+      cpe_contains: ["cherwell:service_management"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_itsm_market_share
+    confidence: medium
+
+  - software: Spiceworks
+    vendor: Spiceworks
+    category: ITSM
+    platforms: [Cloud, Web]
+    match:
+      vendors: ["spiceworks"]
+      products: ["spiceworks", "spiceworks_help_desk"]
+      keywords: ["spiceworks help desk", "spiceworks"]
+      cpe_contains: ["spiceworks:spiceworks"]
+    prevalence_percent: 5
+    prevalence_metric: smb_itsm_market_share
+    confidence: medium
+
+  - software: osTicket
+    vendor: osTicket
+    category: ITSM
+    platforms: [Linux, Windows]
+    match:
+      vendors: ["osticket"]
+      products: ["osticket"]
+      keywords: ["osticket"]
+      cpe_contains: ["osticket:osticket"]
+    prevalence_percent: 4
+    prevalence_metric: open_source_itsm_share
+    confidence: high

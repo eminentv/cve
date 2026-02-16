@@ -1,0 +1,208 @@
+software:
+  - software: Prometheus
+    vendor: Linux Foundation
+    category: Monitoring
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["prometheus"]
+      products: ["prometheus"]
+      keywords: ["prometheus"]
+      cpe_contains: ["prometheus:prometheus"]
+    prevalence_percent: 50
+    prevalence_metric: monitoring_tool_adoption
+    confidence: high
+
+  - software: Grafana
+    vendor: Grafana Labs
+    category: Observability
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["grafana"]
+      products: ["grafana"]
+      keywords: ["grafana"]
+      cpe_contains: ["grafana:grafana"]
+    prevalence_percent: 48
+    prevalence_metric: monitoring_tool_adoption
+    confidence: high
+
+  - software: Datadog
+    vendor: Datadog
+    category: Observability
+    platforms: [Cloud, Windows, Linux, macOS]
+    match:
+      vendors: ["datadog"]
+      products: ["datadog", "datadog_agent"]
+      keywords: ["datadog"]
+      cpe_contains: ["datadog:datadog"]
+    prevalence_percent: 25
+    prevalence_metric: observability_platform_share
+    confidence: high
+
+  - software: New Relic
+    vendor: New Relic
+    category: Observability
+    platforms: [Cloud, Windows, Linux, macOS]
+    match:
+      vendors: ["newrelic"]
+      products: ["new_relic", "newrelic"]
+      keywords: ["new relic"]
+      cpe_contains: ["newrelic:new_relic"]
+    prevalence_percent: 15
+    prevalence_metric: observability_platform_share
+    confidence: high
+
+  - software: Dynatrace
+    vendor: Dynatrace
+    category: Observability
+    platforms: [Cloud, Windows, Linux]
+    match:
+      vendors: ["dynatrace"]
+      products: ["dynatrace"]
+      keywords: ["dynatrace"]
+      cpe_contains: ["dynatrace:dynatrace"]
+    prevalence_percent: 12
+    prevalence_metric: observability_platform_share
+    confidence: high
+
+  - software: AppDynamics
+    vendor: Cisco
+    category: Application Performance Monitoring
+    platforms: [Cloud, Windows, Linux]
+    match:
+      vendors: ["cisco", "appdynamics"]
+      products: ["appdynamics"]
+      keywords: ["appdynamics", "cisco appdynamics"]
+      cpe_contains: ["cisco:appdynamics"]
+    prevalence_percent: 8
+    prevalence_metric: apm_platform_share
+    confidence: high
+
+  - software: Jaeger
+    vendor: Linux Foundation
+    category: Distributed Tracing
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["jaegertracing"]
+      products: ["jaeger"]
+      keywords: ["jaeger", "jaeger tracing"]
+      cpe_contains: ["jaegertracing:jaeger"]
+    prevalence_percent: 15
+    prevalence_metric: distributed_tracing_adoption
+    confidence: high
+
+  - software: Elastic APM
+    vendor: Elastic
+    category: Application Performance Monitoring
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["elastic"]
+      products: ["apm", "elastic_apm", "apm_server"]
+      keywords: ["elastic apm"]
+      cpe_contains: ["elastic:apm_server"]
+    prevalence_percent: 12
+    prevalence_metric: apm_platform_share
+    confidence: high
+
+  - software: Splunk Observability
+    vendor: Splunk
+    category: Observability
+    platforms: [Cloud]
+    match:
+      vendors: ["splunk"]
+      products: ["observability_cloud", "splunk_observability"]
+      keywords: ["splunk observability", "splunk infrastructure monitoring"]
+      cpe_contains: ["splunk:observability_cloud"]
+    prevalence_percent: 10
+    prevalence_metric: observability_platform_share
+    confidence: high
+
+  - software: PagerDuty
+    vendor: PagerDuty
+    category: Incident Management
+    platforms: [Cloud]
+    match:
+      vendors: ["pagerduty"]
+      products: ["pagerduty"]
+      keywords: ["pagerduty"]
+      cpe_contains: ["pagerduty:pagerduty"]
+    prevalence_percent: 30
+    prevalence_metric: incident_management_platform_share
+    confidence: high
+
+  - software: Opsgenie
+    vendor: Atlassian
+    category: Incident Management
+    platforms: [Cloud]
+    match:
+      vendors: ["atlassian"]
+      products: ["opsgenie"]
+      keywords: ["opsgenie"]
+      cpe_contains: ["atlassian:opsgenie"]
+    prevalence_percent: 15
+    prevalence_metric: incident_management_platform_share
+    confidence: high
+
+  - software: VictorOps
+    vendor: Splunk
+    category: Incident Management
+    platforms: [Cloud]
+    match:
+      vendors: ["splunk", "victorops"]
+      products: ["victorops"]
+      keywords: ["victorops"]
+      cpe_contains: ["splunk:victorops"]
+    prevalence_percent: 5
+    prevalence_metric: incident_management_platform_share
+    confidence: medium
+
+  - software: Checkmk
+    vendor: Checkmk
+    category: Infrastructure Monitoring
+    platforms: [Linux, Windows]
+    match:
+      vendors: ["checkmk"]
+      products: ["checkmk"]
+      keywords: ["checkmk", "check_mk"]
+      cpe_contains: ["checkmk:checkmk"]
+    prevalence_percent: 6
+    prevalence_metric: infrastructure_monitoring_share
+    confidence: medium
+
+  - software: Icinga
+    vendor: Icinga
+    category: Infrastructure Monitoring
+    platforms: [Linux]
+    match:
+      vendors: ["icinga"]
+      products: ["icinga", "icinga2"]
+      keywords: ["icinga", "icinga2"]
+      cpe_contains: ["icinga:icinga"]
+    prevalence_percent: 5
+    prevalence_metric: infrastructure_monitoring_share
+    confidence: medium
+
+  - software: Telegraf
+    vendor: InfluxData
+    category: Metrics Collection
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["influxdata"]
+      products: ["telegraf"]
+      keywords: ["telegraf", "influxdata telegraf"]
+      cpe_contains: ["influxdata:telegraf"]
+    prevalence_percent: 18
+    prevalence_metric: metrics_collection_agent_share
+    confidence: high
+
+  - software: collectd
+    vendor: collectd
+    category: Metrics Collection
+    platforms: [Linux]
+    match:
+      vendors: ["collectd"]
+      products: ["collectd"]
+      keywords: ["collectd"]
+      cpe_contains: ["collectd:collectd"]
+    prevalence_percent: 8
+    prevalence_metric: metrics_collection_agent_share
+    confidence: medium

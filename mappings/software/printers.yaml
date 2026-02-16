@@ -1,0 +1,144 @@
+software:
+  - software: HP LaserJet/OfficeJet FutureSmart
+    vendor: HP
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["hp", "hewlett_packard", "hewlett-packard"]
+      products: ["laserjet", "officejet", "futuresmart", "laserjet_pro", "color_laserjet"]
+      keywords: ["hp laserjet", "hp officejet", "hp futuresmart", "hp printer"]
+      cpe_contains: ["hp:laserjet", "hp:officejet", "hp:futuresmart"]
+    prevalence_percent: 35
+    confidence: high
+
+  - software: Canon imageRUNNER
+    vendor: Canon
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["canon"]
+      products: ["imagerunner", "imagerunner_advance", "imageclass"]
+      keywords: ["canon imagerunner", "canon printer", "canon imageclass"]
+      cpe_contains: ["canon:imagerunner", "canon:imageclass"]
+    prevalence_percent: 15
+    confidence: high
+
+  - software: Xerox VersaLink/AltaLink
+    vendor: Xerox
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["xerox"]
+      products: ["versalink", "altalink", "workcentre", "phaser"]
+      keywords: ["xerox versalink", "xerox altalink", "xerox printer"]
+      cpe_contains: ["xerox:versalink", "xerox:altalink", "xerox:workcentre"]
+    prevalence_percent: 12
+    confidence: high
+
+  - software: Lexmark Printers
+    vendor: Lexmark
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["lexmark"]
+      products: ["lexmark_printer", "cs920", "cx920", "ms810"]
+      keywords: ["lexmark printer", "lexmark mfp"]
+      cpe_contains: ["lexmark:"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Brother Printers
+    vendor: Brother
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["brother"]
+      products: ["mfc", "hl-l", "dcp"]
+      keywords: ["brother printer", "brother mfc"]
+      cpe_contains: ["brother:"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Ricoh Printers
+    vendor: Ricoh
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["ricoh"]
+      products: ["sp_c", "im_c", "mp_c", "aficio"]
+      keywords: ["ricoh printer", "ricoh mfp"]
+      cpe_contains: ["ricoh:"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Konica Minolta bizhub
+    vendor: Konica Minolta
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["konicaminolta", "konica_minolta"]
+      products: ["bizhub", "bizhub_c"]
+      keywords: ["konica minolta bizhub", "konica minolta printer"]
+      cpe_contains: ["konicaminolta:bizhub"]
+    prevalence_percent: 7
+    confidence: high
+
+  - software: Epson WorkForce
+    vendor: Epson
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["epson"]
+      products: ["workforce", "workforce_pro", "ecotank"]
+      keywords: ["epson workforce", "epson printer"]
+      cpe_contains: ["epson:workforce"]
+    prevalence_percent: 6
+    confidence: medium
+
+  - software: Sharp MFP
+    vendor: Sharp
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["sharp"]
+      products: ["mx", "bp", "sharp_mfp"]
+      keywords: ["sharp mfp", "sharp printer"]
+      cpe_contains: ["sharp:mx", "sharp:bp"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Kyocera TASKalfa
+    vendor: Kyocera
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["kyocera"]
+      products: ["taskalfa", "ecosys"]
+      keywords: ["kyocera taskalfa", "kyocera printer", "kyocera ecosys"]
+      cpe_contains: ["kyocera:taskalfa", "kyocera:ecosys"]
+    prevalence_percent: 6
+    confidence: medium
+
+  - software: Toshiba e-STUDIO
+    vendor: Toshiba
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["toshiba", "toshibatec"]
+      products: ["e-studio", "e_studio"]
+      keywords: ["toshiba e-studio", "toshiba printer"]
+      cpe_contains: ["toshibatec:e-studio", "toshiba:e-studio"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: OKI Printers
+    vendor: OKI
+    category: Printer
+    platforms: [Appliance]
+    match:
+      vendors: ["oki", "oki_electric"]
+      products: ["mc", "c800", "es"]
+      keywords: ["oki printer", "oki mfp"]
+      cpe_contains: ["oki:"]
+    prevalence_percent: 3
+    confidence: medium

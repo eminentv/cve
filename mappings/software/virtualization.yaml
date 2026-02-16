@@ -1,0 +1,234 @@
+software:
+  - software: VMware ESXi
+    vendor: VMware
+    category: Hypervisor
+    platforms: [Bare Metal]
+    match:
+      vendors: ["vmware"]
+      products: ["esxi"]
+      keywords: ["vmware esxi", "esxi hypervisor"]
+      cpe_contains: ["vmware:esxi"]
+    prevalence_percent: 42
+    prevalence_metric: enterprise_hypervisor_share
+    confidence: high
+
+  - software: VMware vCenter Server
+    vendor: VMware
+    category: Virtualization Management
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["vmware"]
+      products: ["vcenter_server"]
+      keywords: ["vcenter server", "vcenter"]
+      cpe_contains: ["vmware:vcenter_server"]
+    prevalence_percent: 40
+    prevalence_metric: enterprise_virtualization_management_share
+    confidence: high
+
+  - software: VMware vSphere
+    vendor: VMware
+    category: Virtualization Platform
+    platforms: [Bare Metal]
+    match:
+      vendors: ["vmware"]
+      products: ["vsphere"]
+      keywords: ["vmware vsphere"]
+      cpe_contains: ["vmware:vsphere"]
+    prevalence_percent: 42
+    prevalence_metric: enterprise_virtualization_share
+    confidence: high
+
+  - software: VMware Workstation
+    vendor: VMware
+    category: Desktop Virtualization
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["vmware"]
+      products: ["workstation"]
+      keywords: ["vmware workstation"]
+      cpe_contains: ["vmware:workstation"]
+    prevalence_percent: 18
+    prevalence_metric: desktop_virtualization_share
+    confidence: high
+
+  - software: VMware Fusion
+    vendor: VMware
+    category: Desktop Virtualization
+    platforms: [macOS]
+    match:
+      vendors: ["vmware"]
+      products: ["fusion"]
+      keywords: ["vmware fusion"]
+      cpe_contains: ["vmware:fusion"]
+    prevalence_percent: 12
+    prevalence_metric: macos_virtualization_share
+    confidence: high
+
+  - software: Microsoft Hyper-V
+    vendor: Microsoft
+    category: Hypervisor
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["hyper-v", "hyper-v_server", "windows_hyper-v"]
+      keywords: ["hyper-v", "hyperv"]
+      cpe_contains: ["microsoft:hyper-v"]
+    prevalence_percent: 30
+    prevalence_metric: enterprise_hypervisor_share
+    confidence: high
+
+  - software: Citrix XenServer
+    vendor: Citrix
+    category: Hypervisor
+    platforms: [Bare Metal]
+    match:
+      vendors: ["citrix"]
+      products: ["xenserver", "hypervisor"]
+      keywords: ["citrix xenserver", "citrix hypervisor"]
+      cpe_contains: ["citrix:xenserver", "citrix:hypervisor"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_hypervisor_share
+    confidence: high
+
+  - software: Proxmox VE
+    vendor: Proxmox
+    category: Virtualization Platform
+    platforms: [Linux]
+    match:
+      vendors: ["proxmox"]
+      products: ["proxmox_ve", "virtual_environment"]
+      keywords: ["proxmox ve", "proxmox virtual environment"]
+      cpe_contains: ["proxmox:proxmox_ve", "proxmox:virtual_environment"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_virtualization_share
+    confidence: medium
+
+  - software: Oracle VirtualBox
+    vendor: Oracle
+    category: Desktop Virtualization
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["oracle"]
+      products: ["vm_virtualbox", "virtualbox"]
+      keywords: ["virtualbox", "oracle virtualbox"]
+      cpe_contains: ["oracle:vm_virtualbox"]
+    prevalence_percent: 22
+    prevalence_metric: desktop_virtualization_share
+    confidence: high
+
+  - software: KVM/QEMU
+    vendor: QEMU
+    category: Hypervisor
+    platforms: [Linux]
+    match:
+      vendors: ["qemu", "linux"]
+      products: ["qemu", "kvm"]
+      keywords: ["kvm", "qemu", "kernel-based virtual machine"]
+      cpe_contains: ["qemu:qemu"]
+    prevalence_percent: 20
+    prevalence_metric: enterprise_hypervisor_share
+    confidence: high
+
+  - software: Nutanix AHV
+    vendor: Nutanix
+    category: Hypervisor
+    platforms: [Bare Metal]
+    match:
+      vendors: ["nutanix"]
+      products: ["ahv", "acropolis"]
+      keywords: ["nutanix ahv", "nutanix acropolis"]
+      cpe_contains: ["nutanix:ahv"]
+    prevalence_percent: 6
+    prevalence_metric: enterprise_hypervisor_share
+    confidence: medium
+
+  - software: VMware Horizon
+    vendor: VMware
+    category: Virtual Desktop Infrastructure
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["vmware"]
+      products: ["horizon"]
+      keywords: ["vmware horizon", "horizon vdi"]
+      cpe_contains: ["vmware:horizon"]
+    prevalence_percent: 22
+    prevalence_metric: enterprise_vdi_share
+    confidence: high
+
+  - software: Citrix Virtual Apps and Desktops
+    vendor: Citrix
+    category: Virtual Desktop Infrastructure
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["citrix"]
+      products: ["virtual_apps_and_desktops", "xenapp", "xendesktop"]
+      keywords: ["citrix virtual apps", "citrix xenapp", "citrix xendesktop"]
+      cpe_contains: ["citrix:virtual_apps_and_desktops"]
+    prevalence_percent: 18
+    prevalence_metric: enterprise_vdi_share
+    confidence: high
+
+  - software: Parallels Desktop
+    vendor: Parallels
+    category: Desktop Virtualization
+    platforms: [macOS]
+    match:
+      vendors: ["parallels"]
+      products: ["parallels_desktop"]
+      keywords: ["parallels desktop"]
+      cpe_contains: ["parallels:parallels_desktop"]
+    prevalence_percent: 15
+    prevalence_metric: macos_virtualization_share
+    confidence: high
+
+  - software: VMware NSX
+    vendor: VMware
+    category: Network Virtualization
+    platforms: [Linux]
+    match:
+      vendors: ["vmware"]
+      products: ["nsx", "nsx-t", "nsx_data_center"]
+      keywords: ["vmware nsx", "nsx-t"]
+      cpe_contains: ["vmware:nsx", "vmware:nsx-t_data_center"]
+    prevalence_percent: 15
+    prevalence_metric: enterprise_sdn_share
+    confidence: high
+
+  - software: VMware vSAN
+    vendor: VMware
+    category: Software-Defined Storage
+    platforms: [Linux]
+    match:
+      vendors: ["vmware"]
+      products: ["vsan", "virtual_san"]
+      keywords: ["vmware vsan", "virtual san"]
+      cpe_contains: ["vmware:vsan"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_hci_storage_share
+    confidence: high
+
+  - software: Red Hat Virtualization
+    vendor: Red Hat
+    category: Virtualization Platform
+    platforms: [Linux]
+    match:
+      vendors: ["redhat"]
+      products: ["virtualization", "rhev", "enterprise_virtualization"]
+      keywords: ["red hat virtualization", "rhev"]
+      cpe_contains: ["redhat:virtualization", "redhat:enterprise_virtualization"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_virtualization_share
+    confidence: high
+
+  - software: oVirt
+    vendor: oVirt
+    category: Virtualization Management
+    platforms: [Linux]
+    match:
+      vendors: ["ovirt"]
+      products: ["ovirt-engine", "ovirt"]
+      keywords: ["ovirt"]
+      cpe_contains: ["ovirt:ovirt-engine"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_virtualization_share
+    confidence: medium

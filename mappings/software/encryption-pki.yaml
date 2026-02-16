@@ -1,0 +1,144 @@
+software:
+  - software: OpenSSL
+    vendor: OpenSSL Project
+    category: Cryptographic Library
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["openssl"]
+      products: ["openssl"]
+      keywords: ["openssl", "openssl library"]
+      cpe_contains: ["openssl:openssl"]
+    prevalence_percent: 85
+    confidence: high
+
+  - software: GnuTLS
+    vendor: GNU Project
+    category: Cryptographic Library
+    platforms: [Linux, macOS]
+    match:
+      vendors: ["gnu"]
+      products: ["gnutls"]
+      keywords: ["gnutls", "gnu tls"]
+      cpe_contains: ["gnu:gnutls"]
+    prevalence_percent: 20
+    confidence: high
+
+  - software: LibreSSL
+    vendor: OpenBSD
+    category: Cryptographic Library
+    platforms: [Linux, macOS, BSD]
+    match:
+      vendors: ["openbsd"]
+      products: ["libressl"]
+      keywords: ["libressl"]
+      cpe_contains: ["openbsd:libressl"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Let's Encrypt Certbot
+    vendor: Electronic Frontier Foundation
+    category: Certificate Management
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["eff", "letsencrypt"]
+      products: ["certbot"]
+      keywords: ["certbot", "let's encrypt certbot"]
+      cpe_contains: ["eff:certbot"]
+    prevalence_percent: 40
+    confidence: high
+
+  - software: Venafi Trust Protection
+    vendor: Venafi
+    category: Certificate Management
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["venafi"]
+      products: ["trust_protection_platform", "venafi"]
+      keywords: ["venafi trust protection", "venafi certificate management"]
+      cpe_contains: ["venafi:trust_protection_platform"]
+    prevalence_percent: 8
+    confidence: medium
+
+  - software: DigiCert CertCentral
+    vendor: DigiCert
+    category: Certificate Authority
+    platforms: [Cloud]
+    match:
+      vendors: ["digicert"]
+      products: ["certcentral", "certificate_services"]
+      keywords: ["digicert certcentral", "digicert certificate"]
+      cpe_contains: ["digicert:certcentral"]
+    prevalence_percent: 15
+    confidence: medium
+
+  - software: Entrust Certificate Services
+    vendor: Entrust
+    category: Certificate Authority
+    platforms: [Cloud, Windows]
+    match:
+      vendors: ["entrust"]
+      products: ["certificate_services", "certificate_authority"]
+      keywords: ["entrust certificate services", "entrust pki"]
+      cpe_contains: ["entrust:certificate_services"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: HashiCorp Vault
+    vendor: HashiCorp
+    category: Secrets Management
+    platforms: [Linux, Windows, macOS, Cloud]
+    match:
+      vendors: ["hashicorp"]
+      products: ["vault"]
+      keywords: ["hashicorp vault", "vault secrets"]
+      cpe_contains: ["hashicorp:vault"]
+    prevalence_percent: 20
+    confidence: high
+
+  - software: Thales Luna HSM
+    vendor: Thales
+    category: Hardware Security Module
+    platforms: [Appliance]
+    match:
+      vendors: ["thales"]
+      products: ["luna_hsm", "luna_network_hsm", "safenet_luna"]
+      keywords: ["thales luna hsm", "safenet luna"]
+      cpe_contains: ["thales:luna_hsm"]
+    prevalence_percent: 10
+    confidence: medium
+
+  - software: Microsoft Certificate Services
+    vendor: Microsoft
+    category: Certificate Authority
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["active_directory_certificate_services", "ad_cs"]
+      keywords: ["microsoft certificate services", "active directory certificate services", "ad cs"]
+      cpe_contains: ["microsoft:active_directory_certificate_services"]
+    prevalence_percent: 40
+    confidence: high
+
+  - software: GlobalSign
+    vendor: GlobalSign
+    category: Certificate Authority
+    platforms: [Cloud]
+    match:
+      vendors: ["globalsign"]
+      products: ["globalsign", "certificate_services"]
+      keywords: ["globalsign certificate", "globalsign pki"]
+      cpe_contains: ["globalsign:globalsign"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Sectigo
+    vendor: Sectigo
+    category: Certificate Authority
+    platforms: [Cloud]
+    match:
+      vendors: ["sectigo", "comodo"]
+      products: ["certificate_manager", "sectigo"]
+      keywords: ["sectigo certificate", "sectigo pki", "comodo ca"]
+      cpe_contains: ["sectigo:certificate_manager"]
+    prevalence_percent: 8
+    confidence: medium

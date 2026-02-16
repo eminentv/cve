@@ -1,0 +1,325 @@
+software:
+  - software: Windows 10
+    vendor: Microsoft
+    category: Operating System
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["windows_10"]
+      keywords: ["windows 10"]
+      cpe_contains: ["microsoft:windows_10"]
+    prevalence_percent: 62
+    prevalence_metric: global_desktop_os_share
+    confidence: high
+
+  - software: Windows 11
+    vendor: Microsoft
+    category: Operating System
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["windows_11"]
+      keywords: ["windows 11"]
+      cpe_contains: ["microsoft:windows_11"]
+    prevalence_percent: 28
+    prevalence_metric: global_desktop_os_share
+    confidence: high
+
+  - software: Windows Server 2016
+    vendor: Microsoft
+    category: Server Operating System
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["windows_server_2016"]
+      keywords: ["windows server 2016"]
+      cpe_contains: ["microsoft:windows_server_2016"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_server_os_share
+    confidence: high
+
+  - software: Windows Server 2019
+    vendor: Microsoft
+    category: Server Operating System
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["windows_server_2019"]
+      keywords: ["windows server 2019"]
+      cpe_contains: ["microsoft:windows_server_2019"]
+    prevalence_percent: 25
+    prevalence_metric: enterprise_server_os_share
+    confidence: high
+
+  - software: Windows Server 2022
+    vendor: Microsoft
+    category: Server Operating System
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["windows_server_2022"]
+      keywords: ["windows server 2022"]
+      cpe_contains: ["microsoft:windows_server_2022"]
+    prevalence_percent: 18
+    prevalence_metric: enterprise_server_os_share
+    confidence: high
+
+  - software: Windows Server 2025
+    vendor: Microsoft
+    category: Server Operating System
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["windows_server_2025"]
+      keywords: ["windows server 2025"]
+      cpe_contains: ["microsoft:windows_server_2025"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_server_os_share
+    confidence: high
+
+  - software: macOS
+    vendor: Apple
+    category: Operating System
+    platforms: [macOS]
+    match:
+      vendors: ["apple"]
+      products: ["macos", "mac_os_x", "macos_x"]
+      keywords: ["macos", "mac os"]
+      cpe_contains: ["apple:macos", "apple:mac_os_x"]
+    prevalence_percent: 16
+    prevalence_metric: global_desktop_os_share
+    confidence: high
+
+  - software: Ubuntu
+    vendor: Canonical
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["canonical"]
+      products: ["ubuntu_linux"]
+      keywords: ["ubuntu"]
+      cpe_contains: ["canonical:ubuntu_linux"]
+    prevalence_percent: 33
+    prevalence_metric: linux_server_distribution_share
+    confidence: high
+
+  - software: Red Hat Enterprise Linux
+    vendor: Red Hat
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["redhat"]
+      products: ["enterprise_linux"]
+      keywords: ["red hat enterprise linux", "rhel"]
+      cpe_contains: ["redhat:enterprise_linux"]
+    prevalence_percent: 28
+    prevalence_metric: enterprise_linux_distribution_share
+    confidence: high
+
+  - software: CentOS
+    vendor: Red Hat
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["centos"]
+      products: ["centos"]
+      keywords: ["centos"]
+      cpe_contains: ["centos:centos"]
+    prevalence_percent: 10
+    prevalence_metric: linux_server_distribution_share
+    confidence: high
+
+  - software: Debian
+    vendor: Debian
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["debian"]
+      products: ["debian_linux"]
+      keywords: ["debian"]
+      cpe_contains: ["debian:debian_linux"]
+    prevalence_percent: 18
+    prevalence_metric: linux_server_distribution_share
+    confidence: high
+
+  - software: SUSE Linux Enterprise
+    vendor: SUSE
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["suse"]
+      products: ["suse_linux_enterprise_server", "sles"]
+      keywords: ["suse linux enterprise", "sles"]
+      cpe_contains: ["suse:suse_linux_enterprise_server", "suse:linux_enterprise_server"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_linux_distribution_share
+    confidence: high
+
+  - software: Fedora
+    vendor: Red Hat
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["fedoraproject"]
+      products: ["fedora"]
+      keywords: ["fedora"]
+      cpe_contains: ["fedoraproject:fedora"]
+    prevalence_percent: 5
+    prevalence_metric: linux_desktop_distribution_share
+    confidence: high
+
+  - software: Rocky Linux
+    vendor: Rocky Enterprise Software Foundation
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["rockylinux"]
+      products: ["rocky_linux"]
+      keywords: ["rocky linux"]
+      cpe_contains: ["rockylinux:rocky_linux"]
+    prevalence_percent: 6
+    prevalence_metric: linux_server_distribution_share
+    confidence: medium
+
+  - software: AlmaLinux
+    vendor: AlmaLinux OS Foundation
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["almalinux"]
+      products: ["almalinux"]
+      keywords: ["almalinux"]
+      cpe_contains: ["almalinux:almalinux"]
+    prevalence_percent: 5
+    prevalence_metric: linux_server_distribution_share
+    confidence: medium
+
+  - software: FreeBSD
+    vendor: FreeBSD Project
+    category: Operating System
+    platforms: [BSD]
+    match:
+      vendors: ["freebsd"]
+      products: ["freebsd"]
+      keywords: ["freebsd"]
+      cpe_contains: ["freebsd:freebsd"]
+    prevalence_percent: 3
+    prevalence_metric: server_os_share
+    confidence: high
+
+  - software: Oracle Linux
+    vendor: Oracle
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["oracle"]
+      products: ["linux"]
+      keywords: ["oracle linux"]
+      cpe_contains: ["oracle:linux"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_linux_distribution_share
+    confidence: high
+
+  - software: Amazon Linux
+    vendor: Amazon
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["amazon"]
+      products: ["linux"]
+      keywords: ["amazon linux"]
+      cpe_contains: ["amazon:linux"]
+    prevalence_percent: 12
+    prevalence_metric: cloud_linux_distribution_share
+    confidence: high
+
+  - software: Kali Linux
+    vendor: Offensive Security
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["kali"]
+      products: ["kali_linux"]
+      keywords: ["kali linux"]
+      cpe_contains: ["kali:kali_linux"]
+    prevalence_percent: 2
+    prevalence_metric: linux_desktop_distribution_share
+    confidence: medium
+
+  - software: Arch Linux
+    vendor: Arch Linux
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["archlinux"]
+      products: ["arch_linux"]
+      keywords: ["arch linux"]
+      cpe_contains: ["archlinux:arch_linux"]
+    prevalence_percent: 2
+    prevalence_metric: linux_desktop_distribution_share
+    confidence: medium
+
+  - software: openSUSE
+    vendor: SUSE
+    category: Operating System
+    platforms: [Linux]
+    match:
+      vendors: ["opensuse"]
+      products: ["opensuse", "leap"]
+      keywords: ["opensuse"]
+      cpe_contains: ["opensuse:opensuse", "opensuse:leap"]
+    prevalence_percent: 3
+    prevalence_metric: linux_desktop_distribution_share
+    confidence: high
+
+  - software: ChromeOS
+    vendor: Google
+    category: Operating System
+    platforms: [ChromeOS]
+    match:
+      vendors: ["google"]
+      products: ["chrome_os", "chromeos"]
+      keywords: ["chrome os", "chromeos", "chromebook"]
+      cpe_contains: ["google:chrome_os"]
+    prevalence_percent: 4
+    prevalence_metric: global_desktop_os_share
+    confidence: high
+
+  - software: iOS
+    vendor: Apple
+    category: Mobile Operating System
+    platforms: [iOS]
+    match:
+      vendors: ["apple"]
+      products: ["iphone_os"]
+      keywords: ["ios", "iphone os"]
+      cpe_contains: ["apple:iphone_os"]
+    prevalence_percent: 27
+    prevalence_metric: global_mobile_os_share
+    confidence: high
+
+  - software: iPadOS
+    vendor: Apple
+    category: Mobile Operating System
+    platforms: [iPadOS]
+    match:
+      vendors: ["apple"]
+      products: ["ipados"]
+      keywords: ["ipados"]
+      cpe_contains: ["apple:ipados"]
+    prevalence_percent: 53
+    prevalence_metric: global_tablet_os_share
+    confidence: high
+
+  - software: Android
+    vendor: Google
+    category: Mobile Operating System
+    platforms: [Android]
+    match:
+      vendors: ["google"]
+      products: ["android"]
+      keywords: ["android"]
+      cpe_contains: ["google:android"]
+    prevalence_percent: 72
+    prevalence_metric: global_mobile_os_share
+    confidence: high

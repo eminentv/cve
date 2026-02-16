@@ -1,0 +1,130 @@
+software:
+  - software: Salesforce Sales Cloud
+    vendor: Salesforce
+    category: Customer Relationship Management
+    platforms: [Cloud]
+    match:
+      vendors: ["salesforce"]
+      products: ["sales_cloud", "salesforce"]
+      keywords: ["salesforce sales cloud", "salesforce crm"]
+      cpe_contains: ["salesforce:sales_cloud"]
+    prevalence_percent: 23
+    prevalence_metric: crm_market_share
+    confidence: high
+
+  - software: Microsoft Dynamics 365 CRM
+    vendor: Microsoft
+    category: Customer Relationship Management
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["dynamics_365_sales", "dynamics_365_customer_engagement", "dynamics_crm"]
+      keywords: ["microsoft dynamics 365 crm", "dynamics 365 sales", "dynamics crm"]
+      cpe_contains: ["microsoft:dynamics_365_sales", "microsoft:dynamics_crm"]
+    prevalence_percent: 6
+    prevalence_metric: crm_market_share
+    confidence: high
+
+  - software: HubSpot CRM
+    vendor: HubSpot
+    category: Customer Relationship Management
+    platforms: [Cloud]
+    match:
+      vendors: ["hubspot"]
+      products: ["hubspot_crm", "crm"]
+      keywords: ["hubspot crm", "hubspot sales"]
+      cpe_contains: ["hubspot:crm"]
+    prevalence_percent: 6
+    prevalence_metric: crm_market_share
+    confidence: medium
+
+  - software: Zoho CRM
+    vendor: Zoho
+    category: Customer Relationship Management
+    platforms: [Cloud]
+    match:
+      vendors: ["zoho"]
+      products: ["crm", "zoho_crm"]
+      keywords: ["zoho crm", "zoho sales"]
+      cpe_contains: ["zoho:crm"]
+    prevalence_percent: 3
+    prevalence_metric: crm_market_share
+    confidence: medium
+
+  - software: SugarCRM
+    vendor: SugarCRM
+    category: Customer Relationship Management
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["sugarcrm"]
+      products: ["sugarcrm"]
+      keywords: ["sugarcrm", "sugar crm", "sugar sell"]
+      cpe_contains: ["sugarcrm:sugarcrm"]
+    prevalence_percent: 2
+    prevalence_metric: crm_market_share
+    confidence: high
+
+  - software: Oracle Siebel
+    vendor: Oracle
+    category: Customer Relationship Management
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["oracle"]
+      products: ["siebel_crm", "siebel"]
+      keywords: ["oracle siebel", "siebel crm", "siebel application"]
+      cpe_contains: ["oracle:siebel"]
+    prevalence_percent: 3
+    prevalence_metric: crm_market_share
+    confidence: high
+
+  - software: SAP CRM
+    vendor: SAP
+    category: Customer Relationship Management
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["sap"]
+      products: ["crm", "sap_crm", "customer_relationship_management"]
+      keywords: ["sap crm", "sap customer relationship management"]
+      cpe_contains: ["sap:crm"]
+    prevalence_percent: 4
+    prevalence_metric: crm_market_share
+    confidence: high
+
+  - software: Freshsales
+    vendor: Freshworks
+    category: Customer Relationship Management
+    platforms: [Cloud]
+    match:
+      vendors: ["freshworks"]
+      products: ["freshsales", "freshsales_crm"]
+      keywords: ["freshsales", "freshworks crm", "freshsales crm"]
+      cpe_contains: ["freshworks:freshsales"]
+    prevalence_percent: 2
+    prevalence_metric: crm_market_share
+    confidence: medium
+
+  - software: Pipedrive
+    vendor: Pipedrive
+    category: Customer Relationship Management
+    platforms: [Cloud]
+    match:
+      vendors: ["pipedrive"]
+      products: ["pipedrive"]
+      keywords: ["pipedrive", "pipedrive crm"]
+      cpe_contains: ["pipedrive:pipedrive"]
+    prevalence_percent: 2
+    prevalence_metric: crm_market_share
+    confidence: medium
+
+  - software: Vtiger
+    vendor: Vtiger
+    category: Customer Relationship Management
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["vtiger"]
+      products: ["vtiger_crm", "vtiger"]
+      keywords: ["vtiger", "vtiger crm"]
+      cpe_contains: ["vtiger:vtiger_crm"]
+    prevalence_percent: 1
+    prevalence_metric: crm_market_share
+    confidence: high

@@ -1,0 +1,22 @@
+{
+  "cve_id": "CVE-2026-1281",
+  "name": "Ivanti | Endpoint Manager Mobile",
+  "summary": "Ivanti Endpoint Manager Mobile (EPMM) before 12.5.0.0 allows remote unauthenticated attackers to execute arbitrary code via crafted API requests.",
+  "cvss": 9.8,
+  "severity": "CRITICAL",
+  "known_exploited": true,
+  "action": "Apply vendor mitigations immediately or remove exposure.",
+  "alert_type": "global",
+  "matched_software": "Ivanti Endpoint Manager Mobile",
+  "category": "MDM",
+  "platforms": "Windows, Android, iOS",
+  "match_score": 11,
+  "match_signals": "cvss_auto_alert, vendor_match, product_match, cpe_match",
+  "customer_id": "acme-financial",
+  "customer_name": "Acme Financial",
+  "exposure": "internet",
+  "criticality": "high",
+  "priority_score": 100,
+  "priority_band": "urgent",
+  "sources": "NVD, KEV"
+}

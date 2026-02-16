@@ -1,0 +1,156 @@
+software:
+  - software: Microsoft Exchange Server
+    vendor: Microsoft
+    category: Mail Server
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["exchange_server"]
+      keywords: ["microsoft exchange server", "exchange on-premises"]
+      cpe_contains: ["microsoft:exchange_server"]
+    prevalence_percent: 45
+    prevalence_metric: enterprise_mail_server_share
+    confidence: high
+
+  - software: Microsoft Exchange Online
+    vendor: Microsoft
+    category: Cloud Mail Service
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["exchange_online"]
+      keywords: ["exchange online", "microsoft 365 exchange", "office 365 exchange"]
+      cpe_contains: ["microsoft:exchange_online"]
+    prevalence_percent: 40
+    prevalence_metric: cloud_email_market_share
+    confidence: high
+
+  - software: Postfix
+    vendor: Postfix
+    category: Mail Transfer Agent
+    platforms: [Linux, macOS]
+    match:
+      vendors: ["postfix"]
+      products: ["postfix"]
+      keywords: ["postfix mta", "postfix mail"]
+      cpe_contains: ["postfix:postfix"]
+    prevalence_percent: 34
+    prevalence_metric: mta_market_share
+    confidence: high
+
+  - software: Sendmail
+    vendor: Sendmail
+    category: Mail Transfer Agent
+    platforms: [Linux]
+    match:
+      vendors: ["sendmail"]
+      products: ["sendmail"]
+      keywords: ["sendmail mta", "sendmail"]
+      cpe_contains: ["sendmail:sendmail"]
+    prevalence_percent: 4
+    prevalence_metric: mta_market_share
+    confidence: high
+
+  - software: Zimbra Collaboration
+    vendor: Zimbra
+    category: Mail and Collaboration Server
+    platforms: [Linux]
+    match:
+      vendors: ["zimbra"]
+      products: ["collaboration", "zimbra_collaboration_suite"]
+      keywords: ["zimbra collaboration", "zimbra mail"]
+      cpe_contains: ["zimbra:collaboration"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_mail_server_share
+    confidence: high
+
+  - software: hMailServer
+    vendor: hMailServer
+    category: Mail Server
+    platforms: [Windows]
+    match:
+      vendors: ["hmailserver"]
+      products: ["hmailserver"]
+      keywords: ["hmailserver", "hmail server"]
+      cpe_contains: ["hmailserver:hmailserver"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_mail_server_share
+    confidence: medium
+
+  - software: Dovecot
+    vendor: Dovecot
+    category: IMAP/POP3 Server
+    platforms: [Linux]
+    match:
+      vendors: ["dovecot"]
+      products: ["dovecot"]
+      keywords: ["dovecot imap", "dovecot mail"]
+      cpe_contains: ["dovecot:dovecot"]
+    prevalence_percent: 30
+    prevalence_metric: imap_server_share
+    confidence: high
+
+  - software: Exim
+    vendor: Exim
+    category: Mail Transfer Agent
+    platforms: [Linux]
+    match:
+      vendors: ["exim"]
+      products: ["exim"]
+      keywords: ["exim mta", "exim mail"]
+      cpe_contains: ["exim:exim"]
+    prevalence_percent: 28
+    prevalence_metric: mta_market_share
+    confidence: high
+
+  - software: qmail
+    vendor: qmail
+    category: Mail Transfer Agent
+    platforms: [Linux]
+    match:
+      vendors: ["qmail"]
+      products: ["qmail"]
+      keywords: ["qmail mta", "qmail"]
+      cpe_contains: ["qmail:qmail"]
+    prevalence_percent: 2
+    prevalence_metric: mta_market_share
+    confidence: medium
+
+  - software: Kerio Connect
+    vendor: GFI Software
+    category: Mail and Collaboration Server
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["gfi", "kerio"]
+      products: ["kerio_connect"]
+      keywords: ["kerio connect", "kerio mail"]
+      cpe_contains: ["gfi:kerio_connect", "kerio:connect"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_mail_server_share
+    confidence: medium
+
+  - software: MDaemon
+    vendor: MDaemon Technologies
+    category: Mail Server
+    platforms: [Windows]
+    match:
+      vendors: ["mdaemon"]
+      products: ["mdaemon", "mdaemon_email_server"]
+      keywords: ["mdaemon mail server", "mdaemon email"]
+      cpe_contains: ["mdaemon:mdaemon"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_mail_server_share
+    confidence: medium
+
+  - software: MailEnable
+    vendor: MailEnable
+    category: Mail Server
+    platforms: [Windows]
+    match:
+      vendors: ["mailenable"]
+      products: ["mailenable"]
+      keywords: ["mailenable mail server"]
+      cpe_contains: ["mailenable:mailenable"]
+    prevalence_percent: 1
+    prevalence_metric: enterprise_mail_server_share
+    confidence: medium

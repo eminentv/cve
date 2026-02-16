@@ -1,0 +1,234 @@
+software:
+  - software: Cisco AnyConnect
+    vendor: Cisco
+    category: VPN Client
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["cisco"]
+      products: ["anyconnect_secure_mobility_client", "anyconnect"]
+      keywords: ["cisco anyconnect", "anyconnect vpn"]
+      cpe_contains: ["cisco:anyconnect_secure_mobility_client"]
+    prevalence_percent: 30
+    prevalence_metric: enterprise_vpn_share
+    confidence: high
+
+  - software: Palo Alto GlobalProtect
+    vendor: Palo Alto Networks
+    category: VPN Client
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["paloaltonetworks", "palo_alto_networks"]
+      products: ["globalprotect"]
+      keywords: ["globalprotect vpn", "palo alto globalprotect"]
+      cpe_contains: ["paloaltonetworks:globalprotect"]
+    prevalence_percent: 20
+    prevalence_metric: enterprise_vpn_share
+    confidence: high
+
+  - software: Fortinet FortiClient VPN
+    vendor: Fortinet
+    category: VPN Client
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["fortinet"]
+      products: ["forticlient", "forticlient_vpn"]
+      keywords: ["forticlient vpn", "fortinet vpn"]
+      cpe_contains: ["fortinet:forticlient"]
+    prevalence_percent: 18
+    prevalence_metric: enterprise_vpn_share
+    confidence: high
+
+  - software: Ivanti Connect Secure
+    vendor: Ivanti
+    category: SSL VPN Gateway
+    platforms: [Appliance]
+    match:
+      vendors: ["ivanti", "pulsesecure", "pulse_secure"]
+      products: ["connect_secure", "pulse_connect_secure", "policy_secure"]
+      keywords: ["ivanti connect secure", "pulse secure vpn", "pulse connect secure"]
+      cpe_contains: ["ivanti:connect_secure", "pulsesecure:pulse_connect_secure"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_vpn_share
+    confidence: high
+
+  - software: Citrix Gateway
+    vendor: Citrix
+    category: SSL VPN Gateway
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["citrix"]
+      products: ["gateway", "netscaler_gateway", "adc"]
+      keywords: ["citrix gateway", "netscaler gateway", "citrix vpn"]
+      cpe_contains: ["citrix:netscaler_gateway", "citrix:gateway"]
+    prevalence_percent: 15
+    prevalence_metric: enterprise_vpn_share
+    confidence: high
+
+  - software: WireGuard
+    vendor: WireGuard
+    category: VPN Protocol/Client
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["wireguard"]
+      products: ["wireguard"]
+      keywords: ["wireguard vpn"]
+      cpe_contains: ["wireguard:wireguard"]
+    prevalence_percent: 10
+    prevalence_metric: enterprise_vpn_share
+    confidence: high
+
+  - software: OpenVPN
+    vendor: OpenVPN
+    category: VPN Client/Server
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["openvpn"]
+      products: ["openvpn", "openvpn_access_server", "connect"]
+      keywords: ["openvpn", "open vpn"]
+      cpe_contains: ["openvpn:openvpn", "openvpn:openvpn_access_server"]
+    prevalence_percent: 15
+    prevalence_metric: enterprise_vpn_share
+    confidence: high
+
+  - software: NordLayer
+    vendor: Nord Security
+    category: Business VPN
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["nordsecurity", "nord_security"]
+      products: ["nordlayer", "nordvpn_teams"]
+      keywords: ["nordlayer vpn", "nordvpn business"]
+      cpe_contains: ["nordsecurity:nordlayer"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_vpn_share
+    confidence: medium
+
+  - software: Perimeter 81
+    vendor: Check Point (Perimeter 81)
+    category: SASE / Business VPN
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["perimeter81", "perimeter_81"]
+      products: ["perimeter_81"]
+      keywords: ["perimeter 81 vpn"]
+      cpe_contains: ["perimeter81:perimeter_81"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_vpn_share
+    confidence: low
+
+  - software: Zscaler Private Access
+    vendor: Zscaler
+    category: ZTNA / VPN Alternative
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["zscaler"]
+      products: ["private_access", "zpa", "client_connector"]
+      keywords: ["zscaler private access", "zscaler zpa"]
+      cpe_contains: ["zscaler:private_access", "zscaler:client_connector"]
+    prevalence_percent: 10
+    prevalence_metric: ztna_market_share
+    confidence: high
+
+  - software: Cisco Secure Client
+    vendor: Cisco
+    category: VPN Client
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["cisco"]
+      products: ["secure_client"]
+      keywords: ["cisco secure client"]
+      cpe_contains: ["cisco:secure_client"]
+    prevalence_percent: 20
+    prevalence_metric: enterprise_vpn_share
+    confidence: high
+
+  - software: SonicWall NetExtender
+    vendor: SonicWall
+    category: VPN Client
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["sonicwall"]
+      products: ["netextender", "sma_100", "ssl-vpn"]
+      keywords: ["sonicwall netextender", "sonicwall vpn"]
+      cpe_contains: ["sonicwall:netextender"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_vpn_share
+    confidence: high
+
+  - software: Check Point VPN
+    vendor: Check Point
+    category: VPN Client
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["checkpoint", "check_point"]
+      products: ["remote_access_vpn", "endpoint_security_vpn", "mobile_access"]
+      keywords: ["check point vpn", "checkpoint vpn"]
+      cpe_contains: ["checkpoint:remote_access_vpn"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_vpn_share
+    confidence: medium
+
+  - software: Barracuda VPN
+    vendor: Barracuda
+    category: VPN Client
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["barracuda", "barracuda_networks"]
+      products: ["cloudgen_access", "vpn_client"]
+      keywords: ["barracuda vpn", "barracuda cloudgen access"]
+      cpe_contains: ["barracuda_networks:cloudgen_access"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_vpn_share
+    confidence: medium
+
+  - software: F5 BIG-IP APM
+    vendor: F5
+    category: VPN / Access Management
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["f5"]
+      products: ["big-ip_access_policy_manager", "big-ip_apm"]
+      keywords: ["f5 apm", "big-ip apm", "f5 vpn"]
+      cpe_contains: ["f5:big-ip_access_policy_manager"]
+    prevalence_percent: 10
+    prevalence_metric: enterprise_vpn_share
+    confidence: high
+
+  - software: Cloudflare WARP
+    vendor: Cloudflare
+    category: ZTNA / VPN Client
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["cloudflare"]
+      products: ["warp", "cloudflare_one"]
+      keywords: ["cloudflare warp", "cloudflare vpn"]
+      cpe_contains: ["cloudflare:warp"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_vpn_share
+    confidence: medium
+
+  - software: Tailscale
+    vendor: Tailscale
+    category: Mesh VPN
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["tailscale"]
+      products: ["tailscale"]
+      keywords: ["tailscale vpn", "tailscale mesh"]
+      cpe_contains: ["tailscale:tailscale"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_vpn_share
+    confidence: medium
+
+  - software: ZeroTier
+    vendor: ZeroTier
+    category: Mesh VPN / SD-WAN
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["zerotier"]
+      products: ["zerotierone", "zerotier"]
+      keywords: ["zerotier vpn", "zerotier network"]
+      cpe_contains: ["zerotier:zerotierone"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_vpn_share
+    confidence: medium

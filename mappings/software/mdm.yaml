@@ -1,0 +1,181 @@
+software:
+  - software: Microsoft Intune
+    vendor: Microsoft
+    category: MDM
+    platforms: [Windows, macOS, iOS, Android]
+    match:
+      vendors: ["microsoft"]
+      products: ["intune", "endpoint_manager"]
+      keywords: ["microsoft intune", "microsoft endpoint manager"]
+      cpe_contains: ["microsoft:intune"]
+    prevalence_percent: 35
+    confidence: high
+
+  - software: Jamf Pro
+    vendor: Jamf
+    category: MDM
+    platforms: [macOS, iOS]
+    match:
+      vendors: ["jamf"]
+      products: ["jamf_pro", "jamf_now", "jamf_connect"]
+      keywords: ["jamf pro", "jamf mdm"]
+      cpe_contains: ["jamf:jamf_pro"]
+    prevalence_percent: 18
+    confidence: high
+
+  - software: VMware Workspace ONE
+    vendor: VMware
+    category: MDM
+    platforms: [Windows, macOS, iOS, Android]
+    match:
+      vendors: ["vmware"]
+      products: ["workspace_one", "airwatch", "workspace_one_uem"]
+      keywords: ["vmware workspace one", "vmware airwatch", "workspace one uem"]
+      cpe_contains: ["vmware:workspace_one", "vmware:airwatch"]
+    prevalence_percent: 15
+    confidence: high
+
+  - software: Kandji
+    vendor: Kandji
+    category: MDM
+    platforms: [macOS, iOS]
+    match:
+      vendors: ["kandji"]
+      products: ["kandji"]
+      keywords: ["kandji mdm", "kandji apple"]
+      cpe_contains: ["kandji:kandji"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Mosyle
+    vendor: Mosyle
+    category: MDM
+    platforms: [macOS, iOS]
+    match:
+      vendors: ["mosyle"]
+      products: ["mosyle", "mosyle_business"]
+      keywords: ["mosyle mdm", "mosyle business"]
+      cpe_contains: ["mosyle:mosyle"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: SOTI MobiControl
+    vendor: SOTI
+    category: MDM
+    platforms: [Windows, Android, iOS]
+    match:
+      vendors: ["soti"]
+      products: ["mobicontrol"]
+      keywords: ["soti mobicontrol", "soti mdm"]
+      cpe_contains: ["soti:mobicontrol"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Cisco Meraki Systems Manager
+    vendor: Cisco
+    category: MDM
+    platforms: [Windows, macOS, iOS, Android]
+    match:
+      vendors: ["cisco", "meraki"]
+      products: ["meraki_systems_manager", "systems_manager"]
+      keywords: ["meraki systems manager", "cisco meraki mdm"]
+      cpe_contains: ["cisco:meraki_systems_manager"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: IBM MaaS360
+    vendor: IBM
+    category: MDM
+    platforms: [Windows, macOS, iOS, Android]
+    match:
+      vendors: ["ibm"]
+      products: ["maas360"]
+      keywords: ["ibm maas360", "maas360 mdm"]
+      cpe_contains: ["ibm:maas360"]
+    prevalence_percent: 6
+    confidence: high
+
+  - software: Hexnode
+    vendor: Hexnode
+    category: MDM
+    platforms: [Windows, macOS, iOS, Android]
+    match:
+      vendors: ["hexnode", "mitsogo"]
+      products: ["hexnode", "hexnode_uem"]
+      keywords: ["hexnode mdm", "hexnode uem"]
+      cpe_contains: ["hexnode:hexnode"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: ManageEngine Mobile Device Manager Plus
+    vendor: ManageEngine
+    category: MDM
+    platforms: [Windows, macOS, iOS, Android]
+    match:
+      vendors: ["manageengine", "zoho"]
+      products: ["mobile_device_manager_plus", "mdm_plus"]
+      keywords: ["manageengine mobile device manager", "manageengine mdm"]
+      cpe_contains: ["manageengine:mobile_device_manager_plus"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Scalefusion
+    vendor: Scalefusion
+    category: MDM
+    platforms: [Windows, macOS, iOS, Android]
+    match:
+      vendors: ["scalefusion", "mobilock"]
+      products: ["scalefusion"]
+      keywords: ["scalefusion mdm", "scalefusion"]
+      cpe_contains: ["scalefusion:scalefusion"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Samsung Knox
+    vendor: Samsung
+    category: MDM
+    platforms: [Android]
+    match:
+      vendors: ["samsung"]
+      products: ["knox", "knox_manage", "knox_suite"]
+      keywords: ["samsung knox", "knox manage", "knox mdm"]
+      cpe_contains: ["samsung:knox"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Google Endpoint Management
+    vendor: Google
+    category: MDM
+    platforms: [Windows, macOS, iOS, Android, ChromeOS]
+    match:
+      vendors: ["google"]
+      products: ["endpoint_management", "google_endpoint_management"]
+      keywords: ["google endpoint management", "google workspace mdm"]
+      cpe_contains: ["google:endpoint_management"]
+    prevalence_percent: 12
+    confidence: medium
+
+  - software: Addigy
+    vendor: Addigy
+    category: MDM
+    platforms: [macOS, iOS]
+    match:
+      vendors: ["addigy"]
+      products: ["addigy"]
+      keywords: ["addigy mdm", "addigy apple"]
+      cpe_contains: ["addigy:addigy"]
+    prevalence_percent: 2
+    confidence: low
+
+  - software: Ivanti Endpoint Manager Mobile
+    vendor: Ivanti
+    category: MDM
+    platforms: [Windows, Android, iOS]
+    match:
+      vendors: ["ivanti"]
+      products: ["endpoint_manager_mobile", "epmm", "mobileiron"]
+      keywords: ["ivanti endpoint manager", "ivanti epmm"]
+      cpe_contains: ["ivanti:endpoint_manager_mobile"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_mdm_share
+    confidence: high

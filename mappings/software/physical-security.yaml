@@ -1,0 +1,144 @@
+software:
+  - software: Hikvision
+    vendor: Hikvision
+    category: Physical Security
+    platforms: [Appliance]
+    match:
+      vendors: ["hikvision"]
+      products: ["ds-2", "ds-7", "ds-9", "hikcentral"]
+      keywords: ["hikvision camera", "hikvision dvr", "hikvision nvr"]
+      cpe_contains: ["hikvision:"]
+    prevalence_percent: 30
+    confidence: high
+
+  - software: Dahua
+    vendor: Dahua
+    category: Physical Security
+    platforms: [Appliance]
+    match:
+      vendors: ["dahua", "dahuatech"]
+      products: ["dh-", "ipc-", "dhi-", "dss"]
+      keywords: ["dahua camera", "dahua dvr", "dahua nvr"]
+      cpe_contains: ["dahuatech:", "dahua:"]
+    prevalence_percent: 20
+    confidence: high
+
+  - software: Axis Communications
+    vendor: Axis Communications
+    category: Physical Security
+    platforms: [Appliance]
+    match:
+      vendors: ["axis"]
+      products: ["axis_os", "axis_camera"]
+      keywords: ["axis camera", "axis communications", "axis network camera"]
+      cpe_contains: ["axis:axis_os"]
+    prevalence_percent: 15
+    confidence: high
+
+  - software: Milestone XProtect
+    vendor: Milestone Systems
+    category: Physical Security
+    platforms: [Windows]
+    match:
+      vendors: ["milestonesys", "milestone"]
+      products: ["xprotect", "xprotect_corporate", "xprotect_professional"]
+      keywords: ["milestone xprotect", "milestone vms"]
+      cpe_contains: ["milestonesys:xprotect"]
+    prevalence_percent: 12
+    confidence: high
+
+  - software: Genetec Security Center
+    vendor: Genetec
+    category: Physical Security
+    platforms: [Windows]
+    match:
+      vendors: ["genetec"]
+      products: ["security_center", "omnicast", "synergis"]
+      keywords: ["genetec security center", "genetec vms"]
+      cpe_contains: ["genetec:security_center"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Avigilon
+    vendor: Motorola Solutions
+    category: Physical Security
+    platforms: [Windows, Appliance]
+    match:
+      vendors: ["avigilon", "motorola"]
+      products: ["avigilon_control_center", "acc", "avigilon_camera"]
+      keywords: ["avigilon camera", "avigilon control center"]
+      cpe_contains: ["avigilon:control_center"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Hanwha Techwin Wisenet
+    vendor: Hanwha Techwin
+    category: Physical Security
+    platforms: [Appliance]
+    match:
+      vendors: ["hanwha", "hanwha_techwin", "samsungelectronics"]
+      products: ["wisenet", "xnd", "xnv", "pnm"]
+      keywords: ["hanwha wisenet", "hanwha techwin camera", "wisenet camera"]
+      cpe_contains: ["hanwha_techwin:wisenet"]
+    prevalence_percent: 7
+    confidence: medium
+
+  - software: Bosch Video Systems
+    vendor: Bosch
+    category: Physical Security
+    platforms: [Appliance, Windows]
+    match:
+      vendors: ["bosch"]
+      products: ["video_management_system", "divar", "dinion", "flexidome"]
+      keywords: ["bosch video", "bosch camera", "bosch vms"]
+      cpe_contains: ["bosch:video_management_system"]
+    prevalence_percent: 6
+    confidence: medium
+
+  - software: FLIR (Teledyne)
+    vendor: Teledyne FLIR
+    category: Physical Security
+    platforms: [Appliance, Windows]
+    match:
+      vendors: ["flir", "teledyne"]
+      products: ["flir_camera", "united_vms", "latitude"]
+      keywords: ["flir camera", "teledyne flir", "flir security"]
+      cpe_contains: ["flir:", "teledyne:"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Verkada
+    vendor: Verkada
+    category: Physical Security
+    platforms: [Cloud, Appliance]
+    match:
+      vendors: ["verkada"]
+      products: ["verkada", "command"]
+      keywords: ["verkada camera", "verkada command"]
+      cpe_contains: ["verkada:verkada"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Honeywell Security
+    vendor: Honeywell
+    category: Physical Security
+    platforms: [Appliance, Windows]
+    match:
+      vendors: ["honeywell"]
+      products: ["maxpro", "performance_series", "honeywell_nvr"]
+      keywords: ["honeywell security camera", "honeywell maxpro"]
+      cpe_contains: ["honeywell:maxpro"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Pelco
+    vendor: Schneider Electric
+    category: Physical Security
+    platforms: [Appliance, Windows]
+    match:
+      vendors: ["pelco", "schneider_electric"]
+      products: ["pelco", "videoxpert", "sarix"]
+      keywords: ["pelco camera", "pelco videoxpert"]
+      cpe_contains: ["pelco:videoxpert", "pelco:sarix"]
+    prevalence_percent: 4
+    confidence: medium

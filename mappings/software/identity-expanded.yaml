@@ -1,0 +1,264 @@
+software:
+  - software: Okta
+    vendor: Okta
+    category: Identity Provider
+    platforms: [Cloud]
+    match:
+      vendors: ["okta"]
+      products: ["okta", "identity_cloud"]
+      keywords: ["okta identity", "okta sso"]
+      cpe_contains: ["okta:okta"]
+    prevalence_percent: 17
+    confidence: high
+
+  - software: Microsoft Entra ID
+    vendor: Microsoft
+    category: Identity Provider
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["entra_id", "azure_active_directory", "azure_ad"]
+      keywords: ["microsoft entra id", "azure active directory", "azure ad"]
+      cpe_contains: ["microsoft:azure_active_directory", "microsoft:entra_id"]
+    prevalence_percent: 55
+    confidence: high
+
+  - software: Ping Identity
+    vendor: Ping Identity
+    category: Identity Provider
+    platforms: [Cloud, Windows, Linux]
+    match:
+      vendors: ["pingidentity"]
+      products: ["pingfederate", "pingone", "pingaccess"]
+      keywords: ["ping identity", "pingfederate", "pingone"]
+      cpe_contains: ["pingidentity:pingfederate"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: CyberArk Identity
+    vendor: CyberArk
+    category: Identity Provider
+    platforms: [Cloud, Windows]
+    match:
+      vendors: ["cyberark"]
+      products: ["identity", "identity_security_platform"]
+      keywords: ["cyberark identity", "cyberark sso"]
+      cpe_contains: ["cyberark:identity"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: OneLogin
+    vendor: OneLogin
+    category: Identity Provider
+    platforms: [Cloud]
+    match:
+      vendors: ["onelogin"]
+      products: ["onelogin"]
+      keywords: ["onelogin sso", "onelogin identity"]
+      cpe_contains: ["onelogin:onelogin"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Duo Security
+    vendor: Cisco
+    category: Multi-Factor Authentication
+    platforms: [Cloud, Windows, macOS, Linux]
+    match:
+      vendors: ["cisco", "duo"]
+      products: ["duo", "duo_security", "duo_authentication_proxy"]
+      keywords: ["duo security", "cisco duo", "duo mfa"]
+      cpe_contains: ["cisco:duo", "duo:duo_security"]
+    prevalence_percent: 15
+    confidence: high
+
+  - software: Auth0
+    vendor: Okta
+    category: Identity Provider
+    platforms: [Cloud]
+    match:
+      vendors: ["auth0"]
+      products: ["auth0"]
+      keywords: ["auth0 identity", "auth0 authentication"]
+      cpe_contains: ["auth0:auth0"]
+    prevalence_percent: 6
+    confidence: medium
+
+  - software: JumpCloud
+    vendor: JumpCloud
+    category: Identity Provider
+    platforms: [Cloud, Windows, macOS, Linux]
+    match:
+      vendors: ["jumpcloud"]
+      products: ["jumpcloud"]
+      keywords: ["jumpcloud directory", "jumpcloud identity"]
+      cpe_contains: ["jumpcloud:jumpcloud"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: SailPoint IdentityNow
+    vendor: SailPoint
+    category: Identity Governance
+    platforms: [Cloud]
+    match:
+      vendors: ["sailpoint"]
+      products: ["identitynow", "identityiq"]
+      keywords: ["sailpoint identitynow", "sailpoint identity governance"]
+      cpe_contains: ["sailpoint:identitynow"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: ForgeRock
+    vendor: ForgeRock
+    category: Identity Provider
+    platforms: [Cloud, Linux, Windows]
+    match:
+      vendors: ["forgerock"]
+      products: ["openam", "opendj", "openidm", "identity_platform"]
+      keywords: ["forgerock identity", "forgerock openam"]
+      cpe_contains: ["forgerock:openam", "forgerock:identity_platform"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: RSA SecurID
+    vendor: RSA
+    category: Multi-Factor Authentication
+    platforms: [Windows, Linux, Appliance]
+    match:
+      vendors: ["rsa"]
+      products: ["securid", "authentication_manager"]
+      keywords: ["rsa securid", "rsa authentication manager"]
+      cpe_contains: ["rsa:securid", "rsa:authentication_manager"]
+    prevalence_percent: 5
+    confidence: high
+
+  - software: Thales SafeNet
+    vendor: Thales
+    category: Multi-Factor Authentication
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["thales", "safenet"]
+      products: ["safenet_trusted_access", "safenet_authentication_client"]
+      keywords: ["thales safenet", "safenet trusted access"]
+      cpe_contains: ["thales:safenet_trusted_access"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Google Workspace Identity
+    vendor: Google
+    category: Identity Provider
+    platforms: [Cloud]
+    match:
+      vendors: ["google"]
+      products: ["workspace", "google_workspace", "cloud_identity"]
+      keywords: ["google workspace identity", "google cloud identity"]
+      cpe_contains: ["google:workspace", "google:cloud_identity"]
+    prevalence_percent: 12
+    confidence: high
+
+  - software: AWS IAM Identity Center
+    vendor: Amazon
+    category: Identity Provider
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["iam_identity_center", "aws_sso"]
+      keywords: ["aws iam identity center", "aws sso"]
+      cpe_contains: ["amazon:iam_identity_center"]
+    prevalence_percent: 15
+    confidence: high
+
+  - software: Keycloak
+    vendor: Red Hat
+    category: Identity Provider
+    platforms: [Linux, Windows, Cloud]
+    match:
+      vendors: ["redhat"]
+      products: ["keycloak"]
+      keywords: ["keycloak identity", "keycloak sso"]
+      cpe_contains: ["redhat:keycloak"]
+    prevalence_percent: 6
+    confidence: high
+
+  - software: FreeIPA
+    vendor: Red Hat
+    category: Identity Management
+    platforms: [Linux]
+    match:
+      vendors: ["freeipa", "redhat"]
+      products: ["freeipa"]
+      keywords: ["freeipa identity", "freeipa directory"]
+      cpe_contains: ["freeipa:freeipa"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Active Directory
+    vendor: Microsoft
+    category: Identity Management
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["active_directory", "windows_server"]
+      keywords: ["active directory on-prem", "active directory domain services"]
+      cpe_contains: ["microsoft:active_directory"]
+    prevalence_percent: 70
+    confidence: high
+
+  - software: Active Directory Federation Services
+    vendor: Microsoft
+    category: Identity Federation
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["active_directory_federation_services", "adfs"]
+      keywords: ["adfs", "active directory federation services"]
+      cpe_contains: ["microsoft:active_directory_federation_services"]
+    prevalence_percent: 25
+    confidence: high
+
+  - software: Azure AD Connect
+    vendor: Microsoft
+    category: Identity Synchronization
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure_ad_connect", "entra_connect"]
+      keywords: ["azure ad connect", "entra connect", "aad connect"]
+      cpe_contains: ["microsoft:azure_ad_connect"]
+    prevalence_percent: 35
+    confidence: high
+
+  - software: FreeRADIUS
+    vendor: FreeRADIUS
+    category: Network Authentication
+    platforms: [Linux]
+    match:
+      vendors: ["freeradius"]
+      products: ["freeradius"]
+      keywords: ["freeradius", "radius server"]
+      cpe_contains: ["freeradius:freeradius"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Centrify
+    vendor: Delinea
+    category: Identity Provider
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["centrify", "delinea"]
+      products: ["centrify", "server_suite", "authentication_service"]
+      keywords: ["centrify identity", "delinea centrify"]
+      cpe_contains: ["centrify:centrify"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: BeyondTrust Identity Security
+    vendor: BeyondTrust
+    category: Identity Security
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["beyondtrust"]
+      products: ["identity_security", "privilege_management"]
+      keywords: ["beyondtrust identity", "beyondtrust privilege management"]
+      cpe_contains: ["beyondtrust:identity_security"]
+    prevalence_percent: 4
+    confidence: medium

@@ -1,0 +1,130 @@
+software:
+  - software: Cisco Viptela SD-WAN
+    vendor: Cisco
+    category: SD-WAN
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["cisco"]
+      products: ["sd-wan_vmanage", "sd-wan", "vmanage", "vedge", "catalyst_sd-wan_manager"]
+      keywords: ["cisco sd-wan", "cisco viptela", "vmanage", "cisco catalyst sd-wan"]
+      cpe_contains: ["cisco:sd-wan_vmanage", "cisco:sd-wan", "cisco:catalyst_sd-wan_manager"]
+    prevalence_percent: 25
+    prevalence_metric: sd_wan_market_share
+    confidence: high
+
+  - software: VMware VeloCloud SD-WAN
+    vendor: Broadcom (VMware)
+    category: SD-WAN
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["vmware"]
+      products: ["sd-wan", "velocloud", "sd-wan_orchestrator"]
+      keywords: ["vmware sd-wan", "velocloud sd-wan"]
+      cpe_contains: ["vmware:sd-wan_orchestrator", "vmware:velocloud"]
+    prevalence_percent: 15
+    prevalence_metric: sd_wan_market_share
+    confidence: high
+
+  - software: Fortinet Secure SD-WAN
+    vendor: Fortinet
+    category: SD-WAN
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["fortinet"]
+      products: ["fortios", "fortigate"]
+      keywords: ["fortinet sd-wan", "fortigate sd-wan", "fortinet secure sd-wan"]
+      cpe_contains: ["fortinet:fortios"]
+    prevalence_percent: 20
+    prevalence_metric: sd_wan_market_share
+    confidence: high
+
+  - software: Silver Peak EdgeConnect
+    vendor: HPE Aruba (Silver Peak)
+    category: SD-WAN
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["silver-peak", "silver_peak", "arubanetworks"]
+      products: ["unity_edgeconnect", "edgeconnect", "unity_orchestrator"]
+      keywords: ["silver peak sd-wan", "aruba edgeconnect", "silver peak edgeconnect"]
+      cpe_contains: ["silver-peak:unity_edgeconnect", "arubanetworks:edgeconnect"]
+    prevalence_percent: 10
+    prevalence_metric: sd_wan_market_share
+    confidence: high
+
+  - software: Citrix SD-WAN
+    vendor: Citrix
+    category: SD-WAN
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["citrix"]
+      products: ["sd-wan", "netscaler_sd-wan", "citrix_sd-wan"]
+      keywords: ["citrix sd-wan"]
+      cpe_contains: ["citrix:sd-wan"]
+    prevalence_percent: 5
+    prevalence_metric: sd_wan_market_share
+    confidence: medium
+
+  - software: Versa Networks SD-WAN
+    vendor: Versa Networks
+    category: SD-WAN / SASE
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["versa-networks", "versa_networks"]
+      products: ["versa_operating_system", "versa_director", "versa_analytics"]
+      keywords: ["versa networks sd-wan", "versa sd-wan"]
+      cpe_contains: ["versa-networks:versa_operating_system"]
+    prevalence_percent: 5
+    prevalence_metric: sd_wan_market_share
+    confidence: medium
+
+  - software: Cradlepoint
+    vendor: Ericsson (Cradlepoint)
+    category: 5G / LTE SD-WAN
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["cradlepoint"]
+      products: ["netcloud_os", "netcloud", "cor"]
+      keywords: ["cradlepoint sd-wan", "cradlepoint router"]
+      cpe_contains: ["cradlepoint:netcloud_os"]
+    prevalence_percent: 5
+    prevalence_metric: sd_wan_market_share
+    confidence: medium
+
+  - software: Meraki SD-WAN
+    vendor: Cisco
+    category: Cloud-Managed SD-WAN
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["cisco", "meraki"]
+      products: ["meraki_mx"]
+      keywords: ["meraki sd-wan", "meraki mx sd-wan"]
+      cpe_contains: ["cisco:meraki_mx"]
+    prevalence_percent: 10
+    prevalence_metric: sd_wan_market_share
+    confidence: high
+
+  - software: Aryaka SD-WAN
+    vendor: Aryaka
+    category: SD-WAN as a Service
+    platforms: [Cloud]
+    match:
+      vendors: ["aryaka"]
+      products: ["smartconnect", "aryaka"]
+      keywords: ["aryaka sd-wan", "aryaka smartconnect"]
+      cpe_contains: ["aryaka:smartconnect"]
+    prevalence_percent: 3
+    prevalence_metric: sd_wan_market_share
+    confidence: low
+
+  - software: Cato Networks SD-WAN
+    vendor: Cato Networks
+    category: SASE / SD-WAN
+    platforms: [Cloud]
+    match:
+      vendors: ["catonetworks", "cato_networks"]
+      products: ["cato_sase", "cato_sd-wan"]
+      keywords: ["cato networks sd-wan", "cato sase"]
+      cpe_contains: ["catonetworks:cato_sase"]
+    prevalence_percent: 4
+    prevalence_metric: sd_wan_market_share
+    confidence: medium

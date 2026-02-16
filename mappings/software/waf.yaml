@@ -1,0 +1,130 @@
+software:
+  - software: Cloudflare WAF
+    vendor: Cloudflare
+    category: Web Application Firewall
+    platforms: [Cloud]
+    match:
+      vendors: ["cloudflare"]
+      products: ["waf", "cloudflare_waf"]
+      keywords: ["cloudflare waf", "cloudflare web application firewall"]
+      cpe_contains: ["cloudflare:waf"]
+    prevalence_percent: 22
+    prevalence_metric: waf_market_share
+    confidence: high
+
+  - software: AWS WAF
+    vendor: Amazon
+    category: Web Application Firewall
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["aws_waf", "waf"]
+      keywords: ["aws waf", "amazon waf", "aws web application firewall"]
+      cpe_contains: ["amazon:aws_waf"]
+    prevalence_percent: 18
+    prevalence_metric: waf_market_share
+    confidence: high
+
+  - software: Imperva WAF
+    vendor: Imperva
+    category: Web Application Firewall
+    platforms: [Cloud, Appliance]
+    match:
+      vendors: ["imperva"]
+      products: ["web_application_firewall", "securesphere", "cloud_waf"]
+      keywords: ["imperva waf", "imperva securesphere", "imperva cloud waf"]
+      cpe_contains: ["imperva:web_application_firewall", "imperva:securesphere"]
+    prevalence_percent: 10
+    prevalence_metric: waf_market_share
+    confidence: high
+
+  - software: F5 Advanced WAF
+    vendor: F5
+    category: Web Application Firewall
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["f5"]
+      products: ["advanced_waf", "big-ip_application_security_manager", "big-ip_asm"]
+      keywords: ["f5 advanced waf", "f5 asm", "big-ip application security manager"]
+      cpe_contains: ["f5:big-ip_application_security_manager"]
+    prevalence_percent: 12
+    prevalence_metric: waf_market_share
+    confidence: high
+
+  - software: Akamai Kona Site Defender
+    vendor: Akamai
+    category: Web Application Firewall
+    platforms: [Cloud]
+    match:
+      vendors: ["akamai"]
+      products: ["kona_site_defender", "web_application_protector"]
+      keywords: ["akamai kona site defender", "akamai waf", "kona site defender"]
+      cpe_contains: ["akamai:kona_site_defender"]
+    prevalence_percent: 8
+    prevalence_metric: waf_market_share
+    confidence: high
+
+  - software: ModSecurity
+    vendor: Trustwave
+    category: Web Application Firewall
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["trustwave"]
+      products: ["modsecurity"]
+      keywords: ["modsecurity", "mod_security", "mod security"]
+      cpe_contains: ["trustwave:modsecurity"]
+    prevalence_percent: 8
+    prevalence_metric: open_source_waf_market_share
+    confidence: high
+
+  - software: Barracuda WAF
+    vendor: Barracuda
+    category: Web Application Firewall
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["barracuda"]
+      products: ["web_application_firewall"]
+      keywords: ["barracuda waf", "barracuda web application firewall"]
+      cpe_contains: ["barracuda:web_application_firewall"]
+    prevalence_percent: 5
+    prevalence_metric: waf_market_share
+    confidence: high
+
+  - software: Radware AppWall
+    vendor: Radware
+    category: Web Application Firewall
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["radware"]
+      products: ["appwall"]
+      keywords: ["radware appwall", "radware waf"]
+      cpe_contains: ["radware:appwall"]
+    prevalence_percent: 3
+    prevalence_metric: waf_market_share
+    confidence: medium
+
+  - software: Fortinet FortiWeb
+    vendor: Fortinet
+    category: Web Application Firewall
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["fortinet"]
+      products: ["fortiweb"]
+      keywords: ["fortinet fortiweb", "fortiweb waf"]
+      cpe_contains: ["fortinet:fortiweb"]
+    prevalence_percent: 6
+    prevalence_metric: waf_market_share
+    confidence: high
+
+  - software: Sucuri WAF
+    vendor: Sucuri
+    category: Web Application Firewall
+    platforms: [Cloud]
+    match:
+      vendors: ["sucuri"]
+      products: ["sucuri_firewall", "website_firewall"]
+      keywords: ["sucuri waf", "sucuri firewall", "sucuri website firewall"]
+      cpe_contains: ["sucuri:website_firewall"]
+    prevalence_percent: 3
+    prevalence_metric: waf_market_share
+    confidence: medium

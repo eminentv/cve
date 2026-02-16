@@ -1,0 +1,192 @@
+software:
+  - software: "Microsoft Teams"
+    vendor: "Microsoft"
+    category: "Collaboration"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["microsoft"]
+      products: ["teams", "microsoft_teams"]
+      keywords: ["microsoft teams"]
+      cpe_contains: ["microsoft:teams"]
+    prevalence_percent: 55
+    confidence: "high"
+
+  - software: "Slack"
+    vendor: "Salesforce"
+    category: "Collaboration"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["slack"]
+      products: ["slack", "slack_desktop"]
+      keywords: ["slack messaging", "slack app"]
+      cpe_contains: ["slack:slack"]
+    prevalence_percent: 30
+    confidence: "high"
+
+  - software: "Zoom"
+    vendor: "Zoom Video Communications"
+    category: "Video Conferencing"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["zoom"]
+      products: ["zoom", "zoom_client", "meetings"]
+      keywords: ["zoom meetings", "zoom client"]
+      cpe_contains: ["zoom:zoom", "zoom:meetings"]
+    prevalence_percent: 50
+    confidence: "high"
+
+  - software: "Cisco Webex"
+    vendor: "Cisco"
+    category: "Video Conferencing"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["cisco"]
+      products: ["webex", "webex_meetings", "webex_teams"]
+      keywords: ["cisco webex", "webex meetings"]
+      cpe_contains: ["cisco:webex", "cisco:webex_meetings"]
+    prevalence_percent: 20
+    confidence: "high"
+
+  - software: "Google Meet"
+    vendor: "Google"
+    category: "Video Conferencing"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["google"]
+      products: ["meet", "google_meet"]
+      keywords: ["google meet"]
+      cpe_contains: ["google:meet"]
+    prevalence_percent: 35
+    confidence: "medium"
+
+  - software: "Discord"
+    vendor: "Discord"
+    category: "Collaboration"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["discord"]
+      products: ["discord"]
+      keywords: ["discord app", "discord client"]
+      cpe_contains: ["discord:discord"]
+    prevalence_percent: 25
+    confidence: "high"
+
+  - software: "Mattermost"
+    vendor: "Mattermost"
+    category: "Collaboration"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["mattermost"]
+      products: ["mattermost", "mattermost_server", "mattermost_desktop"]
+      keywords: ["mattermost"]
+      cpe_contains: ["mattermost:mattermost"]
+    prevalence_percent: 3
+    confidence: "high"
+
+  - software: "Rocket.Chat"
+    vendor: "Rocket.Chat Technologies"
+    category: "Collaboration"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["rocket.chat"]
+      products: ["rocket.chat", "rocketchat"]
+      keywords: ["rocket.chat", "rocketchat"]
+      cpe_contains: ["rocket.chat:rocket.chat"]
+    prevalence_percent: 2
+    confidence: "medium"
+
+  - software: "GoTo Meeting"
+    vendor: "GoTo"
+    category: "Video Conferencing"
+    platforms: ["Windows", "macOS", "Android", "iOS"]
+    match:
+      vendors: ["goto", "logmein"]
+      products: ["gotomeeting", "goto_meeting"]
+      keywords: ["goto meeting", "gotomeeting"]
+      cpe_contains: ["logmein:gotomeeting", "goto:gotomeeting"]
+    prevalence_percent: 5
+    confidence: "medium"
+
+  - software: "RingCentral Video"
+    vendor: "RingCentral"
+    category: "Video Conferencing"
+    platforms: ["Windows", "macOS", "Android", "iOS"]
+    match:
+      vendors: ["ringcentral"]
+      products: ["ringcentral", "ringcentral_video", "ringcentral_meetings"]
+      keywords: ["ringcentral video", "ringcentral meetings"]
+      cpe_contains: ["ringcentral:ringcentral"]
+    prevalence_percent: 5
+    confidence: "medium"
+
+  - software: "BlueJeans"
+    vendor: "Verizon"
+    category: "Video Conferencing"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["bluejeans", "verizon"]
+      products: ["bluejeans", "blue_jeans"]
+      keywords: ["bluejeans meetings", "bluejeans video"]
+      cpe_contains: ["bluejeans:bluejeans"]
+    prevalence_percent: 2
+    confidence: "medium"
+
+  - software: "Microsoft SharePoint"
+    vendor: "Microsoft"
+    category: "Collaboration Platform"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["microsoft"]
+      products: ["sharepoint", "sharepoint_server", "sharepoint_online"]
+      keywords: ["microsoft sharepoint", "sharepoint server"]
+      cpe_contains: ["microsoft:sharepoint"]
+    prevalence_percent: 40
+    confidence: "high"
+
+  - software: "Confluence"
+    vendor: "Atlassian"
+    category: "Collaboration Platform"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["atlassian"]
+      products: ["confluence", "confluence_server", "confluence_data_center"]
+      keywords: ["atlassian confluence", "confluence wiki"]
+      cpe_contains: ["atlassian:confluence"]
+    prevalence_percent: 25
+    confidence: "high"
+
+  - software: "Notion"
+    vendor: "Notion Labs"
+    category: "Collaboration Platform"
+    platforms: ["Windows", "macOS", "Android", "iOS"]
+    match:
+      vendors: ["notion"]
+      products: ["notion", "notion_desktop"]
+      keywords: ["notion app", "notion workspace"]
+      cpe_contains: ["notion:notion"]
+    prevalence_percent: 15
+    confidence: "medium"
+
+  - software: "Monday.com"
+    vendor: "monday.com"
+    category: "Project Management"
+    platforms: ["Windows", "macOS", "Android", "iOS"]
+    match:
+      vendors: ["monday"]
+      products: ["monday", "monday.com"]
+      keywords: ["monday.com", "monday project management"]
+      cpe_contains: ["monday:monday"]
+    prevalence_percent: 10
+    confidence: "low"
+
+  - software: "Asana"
+    vendor: "Asana"
+    category: "Project Management"
+    platforms: ["Windows", "macOS", "Android", "iOS"]
+    match:
+      vendors: ["asana"]
+      products: ["asana"]
+      keywords: ["asana project management", "asana app"]
+      cpe_contains: ["asana:asana"]
+    prevalence_percent: 8
+    confidence: "low"

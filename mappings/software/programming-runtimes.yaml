@@ -1,0 +1,234 @@
+software:
+  - software: Oracle Java JDK
+    vendor: Oracle
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["oracle"]
+      products: ["jdk", "java_se", "java_development_kit"]
+      keywords: ["oracle java jdk", "java development kit"]
+      cpe_contains: ["oracle:jdk", "oracle:java_se"]
+    prevalence_percent: 45
+    prevalence_metric: enterprise_runtime_adoption
+    confidence: high
+
+  - software: Oracle Java JRE
+    vendor: Oracle
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["oracle"]
+      products: ["jre", "java_runtime_environment"]
+      keywords: ["oracle java jre", "java runtime environment"]
+      cpe_contains: ["oracle:jre"]
+    prevalence_percent: 50
+    prevalence_metric: enterprise_runtime_adoption
+    confidence: high
+
+  - software: OpenJDK
+    vendor: Oracle
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["oracle", "openjdk"]
+      products: ["openjdk"]
+      keywords: ["openjdk", "open jdk"]
+      cpe_contains: ["oracle:openjdk"]
+    prevalence_percent: 60
+    prevalence_metric: java_distribution_share
+    confidence: high
+
+  - software: Microsoft .NET Framework
+    vendor: Microsoft
+    category: Programming Runtime
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: [".net_framework", "dot_net_framework"]
+      keywords: [".net framework", "dotnet framework"]
+      cpe_contains: ["microsoft:.net_framework"]
+    prevalence_percent: 55
+    prevalence_metric: enterprise_runtime_adoption
+    confidence: high
+
+  - software: Microsoft .NET
+    vendor: Microsoft
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["microsoft"]
+      products: [".net", "dotnet"]
+      keywords: [".net core", ".net 5", ".net 6", ".net 7", ".net 8"]
+      cpe_contains: ["microsoft:.net"]
+    prevalence_percent: 40
+    prevalence_metric: enterprise_runtime_adoption
+    confidence: high
+
+  - software: Node.js
+    vendor: OpenJS Foundation
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["nodejs", "openjs_foundation"]
+      products: ["node.js", "nodejs"]
+      keywords: ["node.js", "nodejs"]
+      cpe_contains: ["nodejs:node.js"]
+    prevalence_percent: 55
+    prevalence_metric: developer_runtime_usage
+    confidence: high
+
+  - software: Python
+    vendor: Python Software Foundation
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["python", "python_software_foundation"]
+      products: ["python", "cpython"]
+      keywords: ["python", "cpython"]
+      cpe_contains: ["python:python", "python_software_foundation:cpython"]
+    prevalence_percent: 65
+    prevalence_metric: developer_runtime_usage
+    confidence: high
+
+  - software: PHP
+    vendor: PHP Group
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["php", "php_group"]
+      products: ["php"]
+      keywords: ["php"]
+      cpe_contains: ["php:php"]
+    prevalence_percent: 40
+    prevalence_metric: developer_runtime_usage
+    confidence: high
+
+  - software: Ruby
+    vendor: Ruby Community
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["ruby-lang"]
+      products: ["ruby"]
+      keywords: ["ruby language", "ruby runtime"]
+      cpe_contains: ["ruby-lang:ruby"]
+    prevalence_percent: 12
+    prevalence_metric: developer_runtime_usage
+    confidence: high
+
+  - software: Go
+    vendor: Google
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["golang", "google"]
+      products: ["go", "golang"]
+      keywords: ["golang", "go programming language"]
+      cpe_contains: ["golang:go"]
+    prevalence_percent: 25
+    prevalence_metric: developer_runtime_usage
+    confidence: high
+
+  - software: Rust
+    vendor: Rust Foundation
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["rust-lang"]
+      products: ["rust"]
+      keywords: ["rust programming language", "rust-lang"]
+      cpe_contains: ["rust-lang:rust"]
+    prevalence_percent: 12
+    prevalence_metric: developer_runtime_usage
+    confidence: high
+
+  - software: Perl
+    vendor: Perl Foundation
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["perl"]
+      products: ["perl"]
+      keywords: ["perl"]
+      cpe_contains: ["perl:perl"]
+    prevalence_percent: 8
+    prevalence_metric: developer_runtime_usage
+    confidence: high
+
+  - software: Microsoft PowerShell
+    vendor: Microsoft
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["microsoft"]
+      products: ["powershell"]
+      keywords: ["powershell"]
+      cpe_contains: ["microsoft:powershell"]
+    prevalence_percent: 45
+    prevalence_metric: scripting_runtime_usage
+    confidence: high
+
+  - software: Eclipse Adoptium Temurin
+    vendor: Eclipse Foundation
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["eclipse", "adoptium"]
+      products: ["temurin", "adoptium"]
+      keywords: ["eclipse temurin", "adoptium", "eclipse adoptium"]
+      cpe_contains: ["eclipse:temurin"]
+    prevalence_percent: 25
+    prevalence_metric: java_distribution_share
+    confidence: medium
+
+  - software: GraalVM
+    vendor: Oracle
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["oracle"]
+      products: ["graalvm"]
+      keywords: ["graalvm", "graal vm"]
+      cpe_contains: ["oracle:graalvm"]
+    prevalence_percent: 5
+    prevalence_metric: java_distribution_share
+    confidence: high
+
+  - software: Lua
+    vendor: PUC-Rio
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["lua"]
+      products: ["lua"]
+      keywords: ["lua programming language"]
+      cpe_contains: ["lua:lua"]
+    prevalence_percent: 5
+    prevalence_metric: developer_runtime_usage
+    confidence: medium
+
+  - software: R
+    vendor: R Foundation
+    category: Programming Runtime
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["r_project", "r-project"]
+      products: ["r"]
+      keywords: ["r language", "r project"]
+      cpe_contains: ["r_project:r"]
+    prevalence_percent: 8
+    prevalence_metric: developer_runtime_usage
+    confidence: medium
+
+  - software: Swift
+    vendor: Apple
+    category: Programming Runtime
+    platforms: [macOS, Linux]
+    match:
+      vendors: ["apple"]
+      products: ["swift"]
+      keywords: ["swift programming language", "apple swift"]
+      cpe_contains: ["apple:swift"]
+    prevalence_percent: 18
+    prevalence_metric: developer_runtime_usage
+    confidence: high

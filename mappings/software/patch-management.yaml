@@ -1,0 +1,156 @@
+software:
+  - software: Microsoft WSUS
+    vendor: Microsoft
+    category: Patch Management
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["windows_server_update_services", "wsus"]
+      keywords: ["wsus", "windows server update services"]
+      cpe_contains: ["microsoft:windows_server_update_services"]
+    prevalence_percent: 55
+    prevalence_metric: enterprise_patch_management_share
+    confidence: high
+
+  - software: Microsoft SCCM/MECM
+    vendor: Microsoft
+    category: Patch Management
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["endpoint_configuration_manager", "system_center_configuration_manager", "sccm", "mecm"]
+      keywords: ["sccm", "mecm", "endpoint configuration manager", "system center configuration manager"]
+      cpe_contains: ["microsoft:endpoint_configuration_manager", "microsoft:system_center_configuration_manager"]
+    prevalence_percent: 45
+    prevalence_metric: enterprise_patch_management_share
+    confidence: high
+
+  - software: Ivanti Patch for Windows
+    vendor: Ivanti
+    category: Patch Management
+    platforms: [Windows]
+    match:
+      vendors: ["ivanti"]
+      products: ["patch_for_windows_servers", "patch_for_mecm", "security_controls"]
+      keywords: ["ivanti patch", "ivanti security controls"]
+      cpe_contains: ["ivanti:patch_for_windows_servers", "ivanti:security_controls"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_patch_management_share
+    confidence: high
+
+  - software: ManageEngine Patch Manager Plus
+    vendor: Zoho
+    category: Patch Management
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["zohocorp", "manageengine"]
+      products: ["patch_manager_plus", "manageengine_patch_manager_plus"]
+      keywords: ["manageengine patch manager plus"]
+      cpe_contains: ["zohocorp:manageengine_patch_manager_plus"]
+    prevalence_percent: 7
+    prevalence_metric: enterprise_patch_management_share
+    confidence: high
+
+  - software: Automox
+    vendor: Automox
+    category: Patch Management
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["automox"]
+      products: ["automox"]
+      keywords: ["automox patch management", "automox"]
+      cpe_contains: ["automox:automox"]
+    prevalence_percent: 6
+    prevalence_metric: enterprise_patch_management_share
+    confidence: high
+
+  - software: PDQ Deploy
+    vendor: PDQ
+    category: Patch Management
+    platforms: [Windows]
+    match:
+      vendors: ["pdq"]
+      products: ["pdq_deploy", "deploy"]
+      keywords: ["pdq deploy"]
+      cpe_contains: ["pdq:deploy"]
+    prevalence_percent: 10
+    prevalence_metric: smb_patch_management_share
+    confidence: high
+
+  - software: GFI LanGuard
+    vendor: GFI Software
+    category: Patch Management
+    platforms: [Windows]
+    match:
+      vendors: ["gfi"]
+      products: ["languard"]
+      keywords: ["gfi languard"]
+      cpe_contains: ["gfi:languard"]
+    prevalence_percent: 4
+    prevalence_metric: enterprise_patch_management_share
+    confidence: high
+
+  - software: SolarWinds Patch Manager
+    vendor: SolarWinds
+    category: Patch Management
+    platforms: [Windows]
+    match:
+      vendors: ["solarwinds"]
+      products: ["patch_manager"]
+      keywords: ["solarwinds patch manager"]
+      cpe_contains: ["solarwinds:patch_manager"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_patch_management_share
+    confidence: high
+
+  - software: BatchPatch
+    vendor: BatchPatch
+    category: Patch Management
+    platforms: [Windows]
+    match:
+      vendors: ["batchpatch"]
+      products: ["batchpatch"]
+      keywords: ["batchpatch"]
+      cpe_contains: ["batchpatch:batchpatch"]
+    prevalence_percent: 2
+    prevalence_metric: smb_patch_management_share
+    confidence: medium
+
+  - software: Heimdal Patch Management
+    vendor: Heimdal Security
+    category: Patch Management
+    platforms: [Windows]
+    match:
+      vendors: ["heimdal", "heimdal_security"]
+      products: ["patch_management", "patch_and_asset_management"]
+      keywords: ["heimdal patch management"]
+      cpe_contains: ["heimdal:patch_management"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_patch_management_share
+    confidence: medium
+
+  - software: Action1 Patch Management
+    vendor: Action1
+    category: Patch Management
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["action1"]
+      products: ["patch_management", "action1"]
+      keywords: ["action1 patch management"]
+      cpe_contains: ["action1:patch_management"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_patch_management_share
+    confidence: medium
+
+  - software: NinjaOne Patch Management
+    vendor: NinjaOne
+    category: Patch Management
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["ninjarmm", "ninjaone"]
+      products: ["patch_management", "ninjaone"]
+      keywords: ["ninjaone patch management", "ninjarmm patching"]
+      cpe_contains: ["ninjaone:patch_management"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_patch_management_share
+    confidence: medium

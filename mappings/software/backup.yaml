@@ -1,0 +1,216 @@
+software:
+  - software: Veeam Backup & Replication
+    vendor: Veeam
+    category: Backup
+    platforms: [Windows]
+    match:
+      vendors: ["veeam"]
+      products: ["backup_and_replication", "backup_%26_replication", "veeam_backup"]
+      keywords: ["veeam backup", "veeam backup and replication"]
+      cpe_contains: ["veeam:backup_and_replication"]
+    prevalence_percent: 30
+    confidence: high
+
+  - software: Acronis Cyber Protect
+    vendor: Acronis
+    category: Backup
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["acronis"]
+      products: ["cyber_protect", "true_image", "acronis_backup"]
+      keywords: ["acronis cyber protect", "acronis backup", "acronis true image"]
+      cpe_contains: ["acronis:cyber_protect", "acronis:true_image"]
+    prevalence_percent: 12
+    confidence: high
+
+  - software: Commvault Complete
+    vendor: Commvault
+    category: Backup
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["commvault"]
+      products: ["commvault", "complete_backup_and_recovery", "commcell"]
+      keywords: ["commvault complete", "commvault backup"]
+      cpe_contains: ["commvault:commvault", "commvault:complete_backup_and_recovery"]
+    prevalence_percent: 14
+    confidence: high
+
+  - software: Veritas NetBackup
+    vendor: Veritas
+    category: Backup
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["veritas"]
+      products: ["netbackup"]
+      keywords: ["veritas netbackup", "netbackup"]
+      cpe_contains: ["veritas:netbackup"]
+    prevalence_percent: 15
+    confidence: high
+
+  - software: Veritas Backup Exec
+    vendor: Veritas
+    category: Backup
+    platforms: [Windows]
+    match:
+      vendors: ["veritas"]
+      products: ["backup_exec"]
+      keywords: ["veritas backup exec", "backup exec"]
+      cpe_contains: ["veritas:backup_exec"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Cohesity DataProtect
+    vendor: Cohesity
+    category: Backup
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["cohesity"]
+      products: ["dataprotect", "cohesity_dataplatform"]
+      keywords: ["cohesity dataprotect", "cohesity backup"]
+      cpe_contains: ["cohesity:dataprotect"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Rubrik
+    vendor: Rubrik
+    category: Backup
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["rubrik"]
+      products: ["rubrik", "cloud_data_management"]
+      keywords: ["rubrik backup", "rubrik cdm"]
+      cpe_contains: ["rubrik:rubrik"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Barracuda Backup
+    vendor: Barracuda
+    category: Backup
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["barracuda", "barracuda_networks"]
+      products: ["barracuda_backup", "backup_server"]
+      keywords: ["barracuda backup"]
+      cpe_contains: ["barracuda_networks:barracuda_backup"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Datto BCDR
+    vendor: Datto
+    category: Backup
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["datto"]
+      products: ["bcdr", "siris", "alto"]
+      keywords: ["datto bcdr", "datto backup", "datto siris"]
+      cpe_contains: ["datto:siris", "datto:bcdr"]
+    prevalence_percent: 7
+    confidence: high
+
+  - software: NAKIVO Backup
+    vendor: NAKIVO
+    category: Backup
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["nakivo"]
+      products: ["backup_and_replication", "backup_%26_replication"]
+      keywords: ["nakivo backup", "nakivo backup and replication"]
+      cpe_contains: ["nakivo:backup_and_replication"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Arcserve UDP
+    vendor: Arcserve
+    category: Backup
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["arcserve"]
+      products: ["udp", "unified_data_protection"]
+      keywords: ["arcserve udp", "arcserve backup"]
+      cpe_contains: ["arcserve:udp", "arcserve:unified_data_protection"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: MSP360 Backup
+    vendor: MSP360
+    category: Backup
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["msp360", "cloudberry"]
+      products: ["msp360_backup", "cloudberry_backup"]
+      keywords: ["msp360 backup", "cloudberry backup"]
+      cpe_contains: ["msp360:backup", "cloudberry:backup"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Druva
+    vendor: Druva
+    category: Backup
+    platforms: [Cloud]
+    match:
+      vendors: ["druva"]
+      products: ["druva", "insync", "phoenix"]
+      keywords: ["druva backup", "druva insync", "druva phoenix"]
+      cpe_contains: ["druva:insync", "druva:phoenix"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Carbonite
+    vendor: Carbonite
+    category: Backup
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["carbonite"]
+      products: ["carbonite", "carbonite_server"]
+      keywords: ["carbonite backup", "carbonite server"]
+      cpe_contains: ["carbonite:carbonite"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: CrashPlan
+    vendor: CrashPlan
+    category: Backup
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["crashplan", "code42"]
+      products: ["crashplan", "code42"]
+      keywords: ["crashplan backup", "code42 crashplan"]
+      cpe_contains: ["crashplan:crashplan", "code42:crashplan"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Unitrends
+    vendor: Unitrends
+    category: Backup
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["unitrends"]
+      products: ["unitrends_backup", "unitrends_recovery"]
+      keywords: ["unitrends backup", "unitrends recovery"]
+      cpe_contains: ["unitrends:unitrends_backup"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Altaro VM Backup
+    vendor: Hornetsecurity
+    category: Backup
+    platforms: [Windows]
+    match:
+      vendors: ["altaro", "hornetsecurity"]
+      products: ["vm_backup", "altaro_vm_backup"]
+      keywords: ["altaro vm backup", "hornetsecurity vm backup"]
+      cpe_contains: ["altaro:vm_backup"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Cobian Backup
+    vendor: Cobian
+    category: Backup
+    platforms: [Windows]
+    match:
+      vendors: ["cobian"]
+      products: ["cobian_backup", "cobian_reflector"]
+      keywords: ["cobian backup", "cobian reflector"]
+      cpe_contains: ["cobian:backup"]
+    prevalence_percent: 1
+    confidence: low

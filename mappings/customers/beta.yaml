@@ -1,0 +1,25 @@
+customer:
+  id: beta-tech
+  name: Beta Technologies
+  criticality: medium
+
+alert_rules:
+  min_cvss: 9.0
+  require_exploited: true
+
+tech_stack:
+  - software: Google Chrome
+    exposure: endpoint
+    critical: false
+
+  - software: Microsoft 365
+    exposure: saas
+    critical: true
+
+  - software: Mozilla Firefox
+    exposure: endpoint
+    critical: false
+
+  - software: Okta Identity Cloud
+    exposure: saas
+    critical: true

@@ -1,0 +1,192 @@
+software:
+  - software: QNAP QTS
+    vendor: QNAP
+    category: NAS
+    platforms: [Appliance]
+    match:
+      vendors: ["qnap"]
+      products: ["qts", "quts_hero", "qutscloud"]
+      keywords: ["qnap nas", "qnap qts", "quts hero"]
+      cpe_contains: ["qnap:qts", "qnap:quts_hero"]
+    prevalence_percent: 25
+    confidence: high
+
+  - software: Synology DSM
+    vendor: Synology
+    category: NAS
+    platforms: [Appliance]
+    match:
+      vendors: ["synology"]
+      products: ["diskstation_manager", "dsm", "diskstation"]
+      keywords: ["synology nas", "synology dsm", "diskstation manager"]
+      cpe_contains: ["synology:diskstation_manager", "synology:dsm"]
+    prevalence_percent: 28
+    confidence: high
+
+  - software: NetApp ONTAP
+    vendor: NetApp
+    category: Enterprise Storage
+    platforms: [Appliance]
+    match:
+      vendors: ["netapp"]
+      products: ["ontap", "clustered_data_ontap", "data_ontap"]
+      keywords: ["netapp ontap", "netapp storage", "data ontap"]
+      cpe_contains: ["netapp:ontap", "netapp:clustered_data_ontap"]
+    prevalence_percent: 22
+    confidence: high
+
+  - software: Dell EMC Unity
+    vendor: Dell
+    category: Enterprise Storage
+    platforms: [Appliance]
+    match:
+      vendors: ["dell", "emc"]
+      products: ["unity", "unity_operating_environment", "unity_xt"]
+      keywords: ["dell emc unity", "emc unity storage"]
+      cpe_contains: ["dell:unity_operating_environment", "emc:unity"]
+    prevalence_percent: 12
+    confidence: high
+
+  - software: Dell EMC PowerStore
+    vendor: Dell
+    category: Enterprise Storage
+    platforms: [Appliance]
+    match:
+      vendors: ["dell"]
+      products: ["powerstore", "powerstore_os"]
+      keywords: ["dell emc powerstore", "dell powerstore"]
+      cpe_contains: ["dell:powerstore"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Pure Storage FlashArray
+    vendor: Pure Storage
+    category: Enterprise Storage
+    platforms: [Appliance]
+    match:
+      vendors: ["purestorage", "pure_storage"]
+      products: ["flasharray", "purity"]
+      keywords: ["pure storage flasharray", "purity flasharray"]
+      cpe_contains: ["purestorage:purity", "purestorage:flasharray"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: TrueNAS
+    vendor: iXsystems
+    category: NAS
+    platforms: [Appliance, Linux]
+    match:
+      vendors: ["ixsystems"]
+      products: ["truenas", "truenas_core", "truenas_scale"]
+      keywords: ["truenas", "ixsystems truenas"]
+      cpe_contains: ["ixsystems:truenas"]
+    prevalence_percent: 6
+    confidence: medium
+
+  - software: FreeNAS
+    vendor: iXsystems
+    category: NAS
+    platforms: [Appliance, Linux]
+    match:
+      vendors: ["ixsystems", "freenas"]
+      products: ["freenas"]
+      keywords: ["freenas", "ixsystems freenas"]
+      cpe_contains: ["ixsystems:freenas", "freenas:freenas"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Western Digital My Cloud
+    vendor: Western Digital
+    category: NAS
+    platforms: [Appliance]
+    match:
+      vendors: ["western_digital", "westerndigital"]
+      products: ["my_cloud", "my_cloud_os", "my_cloud_pro"]
+      keywords: ["western digital my cloud", "wd my cloud"]
+      cpe_contains: ["westerndigital:my_cloud", "western_digital:my_cloud"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Drobo
+    vendor: Drobo
+    category: NAS
+    platforms: [Appliance]
+    match:
+      vendors: ["drobo"]
+      products: ["drobo", "drobo_5n2", "droboos"]
+      keywords: ["drobo nas", "drobo storage"]
+      cpe_contains: ["drobo:drobo"]
+    prevalence_percent: 2
+    confidence: medium
+
+  - software: Buffalo TeraStation
+    vendor: Buffalo
+    category: NAS
+    platforms: [Appliance]
+    match:
+      vendors: ["buffalo", "buffalotech"]
+      products: ["terastation", "terastation_firmware"]
+      keywords: ["buffalo terastation", "buffalo nas"]
+      cpe_contains: ["buffalotech:terastation", "buffalo:terastation"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: HPE Nimble Storage
+    vendor: Hewlett Packard Enterprise
+    category: Enterprise Storage
+    platforms: [Appliance]
+    match:
+      vendors: ["hpe", "hp", "nimble"]
+      products: ["nimble_storage", "nimbleos"]
+      keywords: ["hpe nimble storage", "nimble storage"]
+      cpe_contains: ["hpe:nimble_storage", "hpe:nimbleos"]
+    prevalence_percent: 7
+    confidence: high
+
+  - software: Hitachi Vantara
+    vendor: Hitachi
+    category: Enterprise Storage
+    platforms: [Appliance]
+    match:
+      vendors: ["hitachi"]
+      products: ["vantara", "virtual_storage_platform", "nas_platform"]
+      keywords: ["hitachi vantara", "hitachi storage"]
+      cpe_contains: ["hitachi:virtual_storage_platform", "hitachi:nas_platform"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: MinIO
+    vendor: MinIO
+    category: Object Storage
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["minio"]
+      products: ["minio"]
+      keywords: ["minio object storage", "minio server"]
+      cpe_contains: ["minio:minio"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Ceph
+    vendor: Red Hat
+    category: Distributed Storage
+    platforms: [Linux]
+    match:
+      vendors: ["redhat", "ceph"]
+      products: ["ceph", "ceph_storage"]
+      keywords: ["ceph storage", "ceph distributed storage"]
+      cpe_contains: ["redhat:ceph_storage", "ceph:ceph"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: GlusterFS
+    vendor: Red Hat
+    category: Distributed Storage
+    platforms: [Linux]
+    match:
+      vendors: ["redhat", "gluster"]
+      products: ["glusterfs", "gluster_storage"]
+      keywords: ["glusterfs", "gluster storage"]
+      cpe_contains: ["redhat:gluster_storage", "gluster:glusterfs"]
+    prevalence_percent: 5
+    confidence: medium

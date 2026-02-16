@@ -1,0 +1,130 @@
+software:
+  - software: Git
+    vendor: Git Project
+    category: Source Control
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["git", "git-scm"]
+      products: ["git"]
+      keywords: ["git"]
+      cpe_contains: ["git:git", "git-scm:git"]
+    prevalence_percent: 93
+    prevalence_metric: version_control_system_usage
+    confidence: high
+
+  - software: GitHub Enterprise Server
+    vendor: GitHub
+    category: Source Control Platform
+    platforms: [Linux]
+    match:
+      vendors: ["github"]
+      products: ["enterprise_server", "github_enterprise_server"]
+      keywords: ["github enterprise server", "github enterprise"]
+      cpe_contains: ["github:enterprise_server"]
+    prevalence_percent: 30
+    prevalence_metric: enterprise_scm_platform_share
+    confidence: high
+
+  - software: GitLab
+    vendor: GitLab
+    category: Source Control Platform
+    platforms: [Linux]
+    match:
+      vendors: ["gitlab"]
+      products: ["gitlab"]
+      keywords: ["gitlab self-hosted", "gitlab self-managed"]
+      cpe_contains: ["gitlab:gitlab"]
+    prevalence_percent: 25
+    prevalence_metric: enterprise_scm_platform_share
+    confidence: high
+
+  - software: Bitbucket Server
+    vendor: Atlassian
+    category: Source Control Platform
+    platforms: [Linux]
+    match:
+      vendors: ["atlassian"]
+      products: ["bitbucket", "bitbucket_server"]
+      keywords: ["bitbucket server", "bitbucket data center"]
+      cpe_contains: ["atlassian:bitbucket"]
+    prevalence_percent: 15
+    prevalence_metric: enterprise_scm_platform_share
+    confidence: high
+
+  - software: Azure DevOps Server
+    vendor: Microsoft
+    category: Source Control Platform
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure_devops_server", "team_foundation_server"]
+      keywords: ["azure devops server", "team foundation server", "tfs"]
+      cpe_contains: ["microsoft:azure_devops_server", "microsoft:team_foundation_server"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_scm_platform_share
+    confidence: high
+
+  - software: Gitea
+    vendor: Gitea
+    category: Source Control Platform
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["gitea"]
+      products: ["gitea"]
+      keywords: ["gitea"]
+      cpe_contains: ["gitea:gitea"]
+    prevalence_percent: 5
+    prevalence_metric: self_hosted_scm_share
+    confidence: high
+
+  - software: Apache Subversion
+    vendor: Apache
+    category: Source Control
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["apache"]
+      products: ["subversion"]
+      keywords: ["subversion", "svn", "apache subversion"]
+      cpe_contains: ["apache:subversion"]
+    prevalence_percent: 8
+    prevalence_metric: version_control_system_usage
+    confidence: high
+
+  - software: Mercurial
+    vendor: Mercurial Project
+    category: Source Control
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["mercurial"]
+      products: ["mercurial"]
+      keywords: ["mercurial", "hg"]
+      cpe_contains: ["mercurial:mercurial"]
+    prevalence_percent: 2
+    prevalence_metric: version_control_system_usage
+    confidence: medium
+
+  - software: Perforce Helix Core
+    vendor: Perforce
+    category: Source Control
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["perforce"]
+      products: ["helix_core", "perforce"]
+      keywords: ["perforce helix core", "perforce"]
+      cpe_contains: ["perforce:helix_core"]
+    prevalence_percent: 6
+    prevalence_metric: enterprise_scm_platform_share
+    confidence: high
+
+  - software: AWS CodeCommit
+    vendor: Amazon
+    category: Source Control Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["codecommit"]
+      keywords: ["aws codecommit", "amazon codecommit"]
+      cpe_contains: ["amazon:codecommit"]
+    prevalence_percent: 4
+    prevalence_metric: cloud_scm_platform_share
+    confidence: medium

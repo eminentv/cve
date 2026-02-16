@@ -1,0 +1,208 @@
+software:
+  - software: WordPress
+    vendor: WordPress
+    category: Content Management System
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["wordpress", "automattic"]
+      products: ["wordpress"]
+      keywords: ["wordpress", "wordpress cms"]
+      cpe_contains: ["wordpress:wordpress"]
+    prevalence_percent: 43
+    prevalence_metric: cms_market_share
+    confidence: high
+
+  - software: Drupal
+    vendor: Drupal
+    category: Content Management System
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["drupal"]
+      products: ["drupal"]
+      keywords: ["drupal", "drupal cms"]
+      cpe_contains: ["drupal:drupal"]
+    prevalence_percent: 2
+    prevalence_metric: cms_market_share
+    confidence: high
+
+  - software: Joomla
+    vendor: Joomla
+    category: Content Management System
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["joomla"]
+      products: ["joomla\\!"]
+      keywords: ["joomla", "joomla cms"]
+      cpe_contains: ["joomla:joomla\\!"]
+    prevalence_percent: 3
+    prevalence_metric: cms_market_share
+    confidence: high
+
+  - software: Adobe Experience Manager
+    vendor: Adobe
+    category: Content Management System
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["adobe"]
+      products: ["experience_manager", "aem"]
+      keywords: ["adobe experience manager", "adobe aem"]
+      cpe_contains: ["adobe:experience_manager"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_cms_market_share
+    confidence: high
+
+  - software: Sitecore
+    vendor: Sitecore
+    category: Content Management System
+    platforms: [Windows]
+    match:
+      vendors: ["sitecore"]
+      products: ["experience_platform", "sitecore"]
+      keywords: ["sitecore", "sitecore cms"]
+      cpe_contains: ["sitecore:experience_platform"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_cms_market_share
+    confidence: high
+
+  - software: Kentico
+    vendor: Kentico
+    category: Content Management System
+    platforms: [Windows]
+    match:
+      vendors: ["kentico"]
+      products: ["kentico", "kentico_cms", "xperience"]
+      keywords: ["kentico", "kentico cms", "kentico xperience"]
+      cpe_contains: ["kentico:kentico"]
+    prevalence_percent: 1
+    prevalence_metric: cms_market_share
+    confidence: high
+
+  - software: Umbraco
+    vendor: Umbraco
+    category: Content Management System
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["umbraco"]
+      products: ["umbraco_cms", "umbraco"]
+      keywords: ["umbraco", "umbraco cms"]
+      cpe_contains: ["umbraco:umbraco_cms"]
+    prevalence_percent: 1
+    prevalence_metric: cms_market_share
+    confidence: high
+
+  - software: TYPO3
+    vendor: TYPO3
+    category: Content Management System
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["typo3"]
+      products: ["typo3"]
+      keywords: ["typo3", "typo3 cms"]
+      cpe_contains: ["typo3:typo3"]
+    prevalence_percent: 1
+    prevalence_metric: cms_market_share
+    confidence: high
+
+  - software: Ghost
+    vendor: Ghost Foundation
+    category: Content Management System
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["ghost"]
+      products: ["ghost"]
+      keywords: ["ghost cms", "ghost blogging"]
+      cpe_contains: ["ghost:ghost"]
+    prevalence_percent: 1
+    prevalence_metric: cms_market_share
+    confidence: medium
+
+  - software: Contentful
+    vendor: Contentful
+    category: Headless Content Management System
+    platforms: [Cloud]
+    match:
+      vendors: ["contentful"]
+      products: ["contentful"]
+      keywords: ["contentful", "contentful cms"]
+      cpe_contains: ["contentful:contentful"]
+    prevalence_percent: 1
+    prevalence_metric: headless_cms_market_share
+    confidence: medium
+
+  - software: Strapi
+    vendor: Strapi
+    category: Headless Content Management System
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["strapi"]
+      products: ["strapi"]
+      keywords: ["strapi", "strapi cms"]
+      cpe_contains: ["strapi:strapi"]
+    prevalence_percent: 1
+    prevalence_metric: headless_cms_market_share
+    confidence: medium
+
+  - software: DNN (DotNetNuke)
+    vendor: DNN
+    category: Content Management System
+    platforms: [Windows]
+    match:
+      vendors: ["dnnsoftware", "dotnetnuke"]
+      products: ["dotnetnuke", "dnn"]
+      keywords: ["dotnetnuke", "dnn platform", "dnn cms"]
+      cpe_contains: ["dnnsoftware:dotnetnuke"]
+    prevalence_percent: 1
+    prevalence_metric: cms_market_share
+    confidence: high
+
+  - software: concrete5
+    vendor: concrete5
+    category: Content Management System
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["concretecms", "concrete5"]
+      products: ["concrete5", "concrete_cms"]
+      keywords: ["concrete5", "concrete cms"]
+      cpe_contains: ["concretecms:concrete_cms", "concrete5:concrete5"]
+    prevalence_percent: 1
+    prevalence_metric: cms_market_share
+    confidence: high
+
+  - software: Craft CMS
+    vendor: Pixel & Tonic
+    category: Content Management System
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["craftcms"]
+      products: ["craft_cms"]
+      keywords: ["craft cms", "craftcms"]
+      cpe_contains: ["craftcms:craft_cms"]
+    prevalence_percent: 1
+    prevalence_metric: cms_market_share
+    confidence: high
+
+  - software: Hugo
+    vendor: Hugo
+    category: Static Site Generator
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["gohugo"]
+      products: ["hugo"]
+      keywords: ["hugo", "hugo static site"]
+      cpe_contains: ["gohugo:hugo"]
+    prevalence_percent: 1
+    prevalence_metric: static_site_generator_share
+    confidence: medium
+
+  - software: Jekyll
+    vendor: Jekyll
+    category: Static Site Generator
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["jekyllrb"]
+      products: ["jekyll"]
+      keywords: ["jekyll", "jekyll static site"]
+      cpe_contains: ["jekyllrb:jekyll"]
+    prevalence_percent: 1
+    prevalence_metric: static_site_generator_share
+    confidence: medium

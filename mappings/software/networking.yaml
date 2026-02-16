@@ -1,0 +1,390 @@
+software:
+  - software: Cisco IOS
+    vendor: Cisco
+    category: Network Operating System
+    platforms: [Appliance]
+    match:
+      vendors: ["cisco"]
+      products: ["ios"]
+      keywords: ["cisco ios"]
+      cpe_contains: ["cisco:ios"]
+    prevalence_percent: 40
+    prevalence_metric: enterprise_network_os_share
+    confidence: high
+
+  - software: Cisco IOS-XE
+    vendor: Cisco
+    category: Network Operating System
+    platforms: [Appliance]
+    match:
+      vendors: ["cisco"]
+      products: ["ios_xe"]
+      keywords: ["cisco ios-xe", "cisco ios xe"]
+      cpe_contains: ["cisco:ios_xe"]
+    prevalence_percent: 35
+    prevalence_metric: enterprise_network_os_share
+    confidence: high
+
+  - software: Cisco NX-OS
+    vendor: Cisco
+    category: Data Center Network OS
+    platforms: [Appliance]
+    match:
+      vendors: ["cisco"]
+      products: ["nx-os", "nx_os"]
+      keywords: ["cisco nx-os", "cisco nexus"]
+      cpe_contains: ["cisco:nx-os"]
+    prevalence_percent: 28
+    prevalence_metric: data_center_switch_share
+    confidence: high
+
+  - software: Cisco Catalyst
+    vendor: Cisco
+    category: Enterprise Switch
+    platforms: [Appliance]
+    match:
+      vendors: ["cisco"]
+      products: ["catalyst", "catalyst_sd-wan"]
+      keywords: ["cisco catalyst switch"]
+      cpe_contains: ["cisco:catalyst"]
+    prevalence_percent: 35
+    prevalence_metric: enterprise_switch_share
+    confidence: high
+
+  - software: Cisco Meraki MS
+    vendor: Cisco
+    category: Cloud-Managed Switch
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["cisco", "meraki"]
+      products: ["meraki_ms", "meraki"]
+      keywords: ["meraki ms", "meraki switch"]
+      cpe_contains: ["cisco:meraki_ms"]
+    prevalence_percent: 10
+    prevalence_metric: enterprise_switch_share
+    confidence: high
+
+  - software: Aruba CX Switches
+    vendor: HPE Aruba
+    category: Enterprise Switch
+    platforms: [Appliance]
+    match:
+      vendors: ["arubanetworks", "hpe"]
+      products: ["arubaos-cx", "cx_switch"]
+      keywords: ["aruba cx switch", "aruba cx"]
+      cpe_contains: ["arubanetworks:arubaos-cx"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_switch_share
+    confidence: high
+
+  - software: Aruba ClearPass
+    vendor: HPE Aruba
+    category: Network Access Control
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["arubanetworks"]
+      products: ["clearpass_policy_manager", "clearpass"]
+      keywords: ["aruba clearpass", "clearpass policy manager"]
+      cpe_contains: ["arubanetworks:clearpass_policy_manager"]
+    prevalence_percent: 15
+    prevalence_metric: nac_market_share
+    confidence: high
+
+  - software: HPE ProCurve
+    vendor: HPE
+    category: Enterprise Switch
+    platforms: [Appliance]
+    match:
+      vendors: ["hp", "hpe", "hewlett_packard_enterprise"]
+      products: ["procurve", "procurve_switch"]
+      keywords: ["hpe procurve", "hp procurve"]
+      cpe_contains: ["hp:procurve"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_switch_share
+    confidence: medium
+
+  - software: Juniper Junos
+    vendor: Juniper Networks
+    category: Network Operating System
+    platforms: [Appliance]
+    match:
+      vendors: ["juniper", "juniper_networks"]
+      products: ["junos", "junos_os"]
+      keywords: ["juniper junos", "junos os"]
+      cpe_contains: ["juniper:junos"]
+    prevalence_percent: 15
+    prevalence_metric: enterprise_network_os_share
+    confidence: high
+
+  - software: MikroTik RouterOS
+    vendor: MikroTik
+    category: Network Operating System
+    platforms: [Appliance]
+    match:
+      vendors: ["mikrotik"]
+      products: ["routeros", "router_os"]
+      keywords: ["mikrotik routeros", "mikrotik router"]
+      cpe_contains: ["mikrotik:routeros"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_network_os_share
+    confidence: high
+
+  - software: Ubiquiti UniFi
+    vendor: Ubiquiti
+    category: Network Management
+    platforms: [Appliance, Linux, Cloud]
+    match:
+      vendors: ["ui", "ubiquiti"]
+      products: ["unifi", "unifi_network_application", "unifi_controller"]
+      keywords: ["ubiquiti unifi", "unifi network"]
+      cpe_contains: ["ui:unifi"]
+    prevalence_percent: 12
+    prevalence_metric: smb_network_share
+    confidence: high
+
+  - software: Ubiquiti EdgeRouter
+    vendor: Ubiquiti
+    category: Router
+    platforms: [Appliance]
+    match:
+      vendors: ["ui", "ubiquiti"]
+      products: ["edgeos", "edgerouter", "er-x"]
+      keywords: ["ubiquiti edgerouter", "edgeos"]
+      cpe_contains: ["ui:edgeos", "ui:edgerouter"]
+    prevalence_percent: 6
+    prevalence_metric: smb_router_share
+    confidence: high
+
+  - software: Dell PowerSwitch OS10
+    vendor: Dell
+    category: Data Center Switch
+    platforms: [Appliance]
+    match:
+      vendors: ["dell"]
+      products: ["os10_enterprise", "smartfabric_os10", "networking_os10"]
+      keywords: ["dell powerswitch", "dell os10"]
+      cpe_contains: ["dell:os10_enterprise", "dell:smartfabric_os10"]
+    prevalence_percent: 8
+    prevalence_metric: data_center_switch_share
+    confidence: medium
+
+  - software: Extreme Networks EXOS
+    vendor: Extreme Networks
+    category: Network Operating System
+    platforms: [Appliance]
+    match:
+      vendors: ["extremenetworks", "extreme_networks"]
+      products: ["exos", "extremexos"]
+      keywords: ["extreme networks exos", "extremexos"]
+      cpe_contains: ["extremenetworks:exos"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_switch_share
+    confidence: medium
+
+  - software: Ruckus SmartZone
+    vendor: CommScope (Ruckus)
+    category: Network Management
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["ruckuswireless", "commscope", "ruckus"]
+      products: ["smartzone", "smartzone_controller"]
+      keywords: ["ruckus smartzone", "ruckus controller"]
+      cpe_contains: ["ruckuswireless:smartzone"]
+    prevalence_percent: 5
+    prevalence_metric: wireless_controller_share
+    confidence: medium
+
+  - software: Arista EOS
+    vendor: Arista Networks
+    category: Data Center Network OS
+    platforms: [Appliance]
+    match:
+      vendors: ["arista", "arista_networks"]
+      products: ["eos"]
+      keywords: ["arista eos", "arista networks"]
+      cpe_contains: ["arista:eos"]
+    prevalence_percent: 12
+    prevalence_metric: data_center_switch_share
+    confidence: high
+
+  - software: Brocade Fabric OS
+    vendor: Broadcom (Brocade)
+    category: SAN Switch OS
+    platforms: [Appliance]
+    match:
+      vendors: ["brocade", "broadcom"]
+      products: ["fabric_os", "fabricos"]
+      keywords: ["brocade fabric os", "brocade switch"]
+      cpe_contains: ["brocade:fabric_os", "broadcom:fabric_operating_system"]
+    prevalence_percent: 30
+    prevalence_metric: san_switch_share
+    confidence: high
+
+  - software: TP-Link Business
+    vendor: TP-Link
+    category: SMB Networking
+    platforms: [Appliance]
+    match:
+      vendors: ["tp-link"]
+      products: ["jetstream", "omada_controller", "tl-sg"]
+      keywords: ["tp-link business switch", "tp-link managed switch"]
+      cpe_contains: ["tp-link:jetstream"]
+    prevalence_percent: 5
+    prevalence_metric: smb_network_share
+    confidence: medium
+
+  - software: NETGEAR ProSafe
+    vendor: NETGEAR
+    category: SMB Networking
+    platforms: [Appliance]
+    match:
+      vendors: ["netgear"]
+      products: ["prosafe", "gs108", "gs110", "gs308", "gs724"]
+      keywords: ["netgear prosafe", "netgear managed switch"]
+      cpe_contains: ["netgear:prosafe"]
+    prevalence_percent: 4
+    prevalence_metric: smb_network_share
+    confidence: medium
+
+  - software: Cambium Networks
+    vendor: Cambium Networks
+    category: Wireless ISP / Enterprise
+    platforms: [Appliance]
+    match:
+      vendors: ["cambiumnetworks", "cambium_networks"]
+      products: ["cnmaestro", "cnpilot", "epmp"]
+      keywords: ["cambium networks", "cnmaestro"]
+      cpe_contains: ["cambiumnetworks:cnmaestro"]
+    prevalence_percent: 3
+    prevalence_metric: wireless_infrastructure_share
+    confidence: medium
+
+  - software: Cisco DNA Center
+    vendor: Cisco
+    category: Network Management
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["cisco"]
+      products: ["dna_center", "catalyst_center", "dnac"]
+      keywords: ["cisco dna center", "cisco catalyst center"]
+      cpe_contains: ["cisco:dna_center", "cisco:catalyst_center"]
+    prevalence_percent: 18
+    prevalence_metric: network_management_share
+    confidence: high
+
+  - software: Cisco ISE
+    vendor: Cisco
+    category: Network Access Control
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["cisco"]
+      products: ["identity_services_engine", "ise"]
+      keywords: ["cisco ise", "identity services engine"]
+      cpe_contains: ["cisco:identity_services_engine"]
+    prevalence_percent: 25
+    prevalence_metric: nac_market_share
+    confidence: high
+
+  - software: SolarWinds Network Performance Monitor
+    vendor: SolarWinds
+    category: Network Monitoring
+    platforms: [Windows]
+    match:
+      vendors: ["solarwinds"]
+      products: ["network_performance_monitor", "npm", "orion"]
+      keywords: ["solarwinds npm", "solarwinds network performance monitor", "solarwinds orion"]
+      cpe_contains: ["solarwinds:orion_platform", "solarwinds:network_performance_monitor"]
+    prevalence_percent: 15
+    prevalence_metric: network_monitoring_share
+    confidence: high
+
+  - software: PRTG Network Monitor
+    vendor: Paessler
+    category: Network Monitoring
+    platforms: [Windows]
+    match:
+      vendors: ["paessler"]
+      products: ["prtg_network_monitor", "prtg"]
+      keywords: ["prtg network monitor", "paessler prtg"]
+      cpe_contains: ["paessler:prtg_network_monitor"]
+    prevalence_percent: 10
+    prevalence_metric: network_monitoring_share
+    confidence: high
+
+  - software: Nagios
+    vendor: Nagios
+    category: Network Monitoring
+    platforms: [Linux]
+    match:
+      vendors: ["nagios"]
+      products: ["nagios", "nagios_xi", "nagios_core"]
+      keywords: ["nagios monitoring", "nagios xi"]
+      cpe_contains: ["nagios:nagios", "nagios:nagios_xi"]
+    prevalence_percent: 8
+    prevalence_metric: network_monitoring_share
+    confidence: high
+
+  - software: Zabbix
+    vendor: Zabbix
+    category: Network Monitoring
+    platforms: [Linux, Windows]
+    match:
+      vendors: ["zabbix"]
+      products: ["zabbix"]
+      keywords: ["zabbix monitoring"]
+      cpe_contains: ["zabbix:zabbix"]
+    prevalence_percent: 10
+    prevalence_metric: network_monitoring_share
+    confidence: high
+
+  - software: LibreNMS
+    vendor: LibreNMS
+    category: Network Monitoring
+    platforms: [Linux]
+    match:
+      vendors: ["librenms"]
+      products: ["librenms"]
+      keywords: ["librenms monitoring"]
+      cpe_contains: ["librenms:librenms"]
+    prevalence_percent: 4
+    prevalence_metric: network_monitoring_share
+    confidence: medium
+
+  - software: Datadog Network Monitoring
+    vendor: Datadog
+    category: Network Monitoring
+    platforms: [Cloud]
+    match:
+      vendors: ["datadog"]
+      products: ["datadog", "agent"]
+      keywords: ["datadog network monitoring", "datadog npm"]
+      cpe_contains: ["datadog:agent"]
+    prevalence_percent: 12
+    prevalence_metric: network_monitoring_share
+    confidence: medium
+
+  - software: Auvik
+    vendor: Auvik
+    category: Network Management
+    platforms: [Cloud]
+    match:
+      vendors: ["auvik"]
+      products: ["auvik"]
+      keywords: ["auvik network management"]
+      cpe_contains: ["auvik:auvik"]
+    prevalence_percent: 5
+    prevalence_metric: msp_network_management_share
+    confidence: medium
+
+  - software: Domotz
+    vendor: Domotz
+    category: Network Monitoring
+    platforms: [Cloud, Linux]
+    match:
+      vendors: ["domotz"]
+      products: ["domotz"]
+      keywords: ["domotz network monitoring"]
+      cpe_contains: ["domotz:domotz"]
+    prevalence_percent: 3
+    prevalence_metric: msp_network_management_share
+    confidence: low

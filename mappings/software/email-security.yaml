@@ -1,0 +1,144 @@
+software:
+  - software: Proofpoint Email Protection
+    vendor: Proofpoint
+    category: Email Security
+    platforms: [Cloud, Appliance]
+    match:
+      vendors: ["proofpoint"]
+      products: ["email_protection", "proofpoint_email_security"]
+      keywords: ["proofpoint email protection", "proofpoint email security"]
+      cpe_contains: ["proofpoint:email_protection"]
+    prevalence_percent: 20
+    confidence: high
+
+  - software: Mimecast Email Security
+    vendor: Mimecast
+    category: Email Security
+    platforms: [Cloud]
+    match:
+      vendors: ["mimecast"]
+      products: ["email_security", "mimecast"]
+      keywords: ["mimecast email security", "mimecast gateway"]
+      cpe_contains: ["mimecast:email_security"]
+    prevalence_percent: 12
+    confidence: high
+
+  - software: Barracuda Email Security Gateway
+    vendor: Barracuda Networks
+    category: Email Security
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["barracuda", "barracuda_networks"]
+      products: ["email_security_gateway", "spam_firewall"]
+      keywords: ["barracuda email security", "barracuda spam firewall"]
+      cpe_contains: ["barracuda:email_security_gateway", "barracuda_networks:email_security_gateway"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Microsoft Defender for Office 365
+    vendor: Microsoft
+    category: Email Security
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["defender_for_office_365", "office_365_advanced_threat_protection"]
+      keywords: ["defender for office 365", "office 365 atp"]
+      cpe_contains: ["microsoft:defender_for_office_365"]
+    prevalence_percent: 35
+    confidence: high
+
+  - software: Cisco Secure Email
+    vendor: Cisco
+    category: Email Security
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["cisco"]
+      products: ["secure_email", "email_security_appliance", "ironport"]
+      keywords: ["cisco secure email", "cisco ironport", "cisco email security"]
+      cpe_contains: ["cisco:email_security_appliance", "cisco:secure_email"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Trend Micro Email Security
+    vendor: Trend Micro
+    category: Email Security
+    platforms: [Cloud, Appliance]
+    match:
+      vendors: ["trendmicro", "trend_micro"]
+      products: ["email_security", "interscan_messaging_security"]
+      keywords: ["trend micro email security", "interscan messaging"]
+      cpe_contains: ["trendmicro:email_security"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Forcepoint Email Security
+    vendor: Forcepoint
+    category: Email Security
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["forcepoint"]
+      products: ["email_security"]
+      keywords: ["forcepoint email security"]
+      cpe_contains: ["forcepoint:email_security"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: SpamTitan
+    vendor: TitanHQ
+    category: Email Security
+    platforms: [Cloud, Appliance]
+    match:
+      vendors: ["titanhq", "spamtitan"]
+      products: ["spamtitan"]
+      keywords: ["spamtitan email security", "spamtitan gateway"]
+      cpe_contains: ["titanhq:spamtitan"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Abnormal Security
+    vendor: Abnormal Security
+    category: Email Security
+    platforms: [Cloud]
+    match:
+      vendors: ["abnormal_security", "abnormalsecurity"]
+      products: ["abnormal_security", "email_protection"]
+      keywords: ["abnormal security email", "abnormal security"]
+      cpe_contains: ["abnormalsecurity:abnormal_security"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Ironscales
+    vendor: Ironscales
+    category: Email Security
+    platforms: [Cloud]
+    match:
+      vendors: ["ironscales"]
+      products: ["ironscales"]
+      keywords: ["ironscales email security", "ironscales phishing"]
+      cpe_contains: ["ironscales:ironscales"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Tessian
+    vendor: Proofpoint
+    category: Email Security
+    platforms: [Cloud]
+    match:
+      vendors: ["tessian"]
+      products: ["tessian"]
+      keywords: ["tessian email security", "tessian human layer"]
+      cpe_contains: ["tessian:tessian"]
+    prevalence_percent: 2
+    confidence: low
+
+  - software: Agari
+    vendor: HelpSystems
+    category: Email Security
+    platforms: [Cloud]
+    match:
+      vendors: ["agari"]
+      products: ["agari", "phishing_defense", "brand_protection"]
+      keywords: ["agari email security", "agari phishing defense"]
+      cpe_contains: ["agari:agari"]
+    prevalence_percent: 2
+    confidence: low

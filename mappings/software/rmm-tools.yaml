@@ -1,0 +1,273 @@
+software:
+  - software: ConnectWise Automate
+    vendor: ConnectWise
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["connectwise", "labtech"]
+      products: ["automate", "labtech"]
+      keywords: ["connectwise automate", "labtech"]
+      cpe_contains: ["connectwise:automate", "labtech:labtech"]
+    prevalence_percent: 18
+    prevalence_metric: msp_rmm_market_share
+    confidence: high
+
+  - software: ConnectWise RMM
+    vendor: ConnectWise
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["connectwise"]
+      products: ["rmm", "connectwise_rmm"]
+      keywords: ["connectwise rmm"]
+      cpe_contains: ["connectwise:rmm"]
+    prevalence_percent: 8
+    prevalence_metric: msp_rmm_market_share
+    confidence: medium
+
+  - software: Datto RMM
+    vendor: Datto
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["datto"]
+      products: ["rmm", "datto_rmm"]
+      keywords: ["datto rmm"]
+      cpe_contains: ["datto:rmm"]
+    prevalence_percent: 14
+    prevalence_metric: msp_rmm_market_share
+    confidence: high
+
+  - software: NinjaOne
+    vendor: NinjaOne
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["ninjarmm", "ninjaone"]
+      products: ["ninjarmm", "ninjaone"]
+      keywords: ["ninjarmm", "ninjaone", "ninja rmm"]
+      cpe_contains: ["ninjarmm:ninjarmm", "ninjaone:ninjaone"]
+    prevalence_percent: 15
+    prevalence_metric: msp_rmm_market_share
+    confidence: high
+
+  - software: Atera
+    vendor: Atera
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["atera"]
+      products: ["atera"]
+      keywords: ["atera rmm"]
+      cpe_contains: ["atera:atera"]
+    prevalence_percent: 8
+    prevalence_metric: msp_rmm_market_share
+    confidence: medium
+
+  - software: N-able N-central
+    vendor: N-able
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["n-able", "solarwinds"]
+      products: ["n-central", "n_central"]
+      keywords: ["n-able n-central", "n-central"]
+      cpe_contains: ["n-able:n-central", "solarwinds:n-central"]
+    prevalence_percent: 10
+    prevalence_metric: msp_rmm_market_share
+    confidence: high
+
+  - software: N-able N-sight
+    vendor: N-able
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["n-able", "solarwinds"]
+      products: ["n-sight", "n_sight", "remote_monitoring_and_management"]
+      keywords: ["n-able n-sight", "solarwinds msp", "n-sight rmm"]
+      cpe_contains: ["n-able:n-sight", "solarwinds:remote_monitoring_and_management"]
+    prevalence_percent: 6
+    prevalence_metric: msp_rmm_market_share
+    confidence: medium
+
+  - software: Kaseya VSA
+    vendor: Kaseya
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["kaseya"]
+      products: ["vsa", "virtual_system_administrator"]
+      keywords: ["kaseya vsa"]
+      cpe_contains: ["kaseya:vsa", "kaseya:virtual_system_administrator"]
+    prevalence_percent: 12
+    prevalence_metric: msp_rmm_market_share
+    confidence: high
+
+  - software: Syncro
+    vendor: Syncro
+    category: RMM
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["syncro"]
+      products: ["syncro", "syncro_rmm"]
+      keywords: ["syncro rmm", "syncro msp"]
+      cpe_contains: ["syncro:syncro"]
+    prevalence_percent: 5
+    prevalence_metric: msp_rmm_market_share
+    confidence: medium
+
+  - software: Pulseway
+    vendor: Pulseway
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["pulseway", "mmsoft_design"]
+      products: ["pulseway"]
+      keywords: ["pulseway rmm"]
+      cpe_contains: ["pulseway:pulseway", "mmsoft_design:pulseway"]
+    prevalence_percent: 4
+    prevalence_metric: msp_rmm_market_share
+    confidence: medium
+
+  - software: Action1
+    vendor: Action1
+    category: RMM
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["action1"]
+      products: ["action1", "action1_rmm"]
+      keywords: ["action1 rmm"]
+      cpe_contains: ["action1:action1"]
+    prevalence_percent: 3
+    prevalence_metric: msp_rmm_market_share
+    confidence: medium
+
+  - software: ManageEngine Desktop Central
+    vendor: Zoho
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["zohocorp", "manageengine"]
+      products: ["desktop_central", "manageengine_desktop_central"]
+      keywords: ["manageengine desktop central"]
+      cpe_contains: ["zohocorp:manageengine_desktop_central"]
+    prevalence_percent: 10
+    prevalence_metric: enterprise_uem_share
+    confidence: high
+
+  - software: ManageEngine Endpoint Central
+    vendor: Zoho
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["zohocorp", "manageengine"]
+      products: ["endpoint_central", "manageengine_endpoint_central"]
+      keywords: ["manageengine endpoint central"]
+      cpe_contains: ["zohocorp:manageengine_endpoint_central"]
+    prevalence_percent: 10
+    prevalence_metric: enterprise_uem_share
+    confidence: high
+
+  - software: TeamViewer
+    vendor: TeamViewer
+    category: RMM
+    platforms: [Windows, macOS, Linux, Android, iOS]
+    match:
+      vendors: ["teamviewer"]
+      products: ["teamviewer"]
+      keywords: ["teamviewer"]
+      cpe_contains: ["teamviewer:teamviewer"]
+    prevalence_percent: 45
+    prevalence_metric: remote_access_tool_share
+    confidence: high
+
+  - software: AnyDesk
+    vendor: AnyDesk
+    category: RMM
+    platforms: [Windows, macOS, Linux, Android, iOS]
+    match:
+      vendors: ["anydesk"]
+      products: ["anydesk"]
+      keywords: ["anydesk"]
+      cpe_contains: ["anydesk:anydesk"]
+    prevalence_percent: 20
+    prevalence_metric: remote_access_tool_share
+    confidence: high
+
+  - software: LogMeIn
+    vendor: GoTo
+    category: RMM
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["logmein", "goto"]
+      products: ["logmein", "goto"]
+      keywords: ["logmein", "goto remote"]
+      cpe_contains: ["logmein:logmein"]
+    prevalence_percent: 12
+    prevalence_metric: remote_access_tool_share
+    confidence: high
+
+  - software: Level.io
+    vendor: Level
+    category: RMM
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["level"]
+      products: ["level", "level_rmm"]
+      keywords: ["level rmm", "level.io"]
+      cpe_contains: ["level:level"]
+    prevalence_percent: 2
+    prevalence_metric: msp_rmm_market_share
+    confidence: low
+
+  - software: Continuum
+    vendor: ConnectWise
+    category: RMM
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["continuum", "connectwise"]
+      products: ["continuum", "continuum_rmm"]
+      keywords: ["continuum rmm", "continuum managed services"]
+      cpe_contains: ["continuum:continuum"]
+    prevalence_percent: 3
+    prevalence_metric: msp_rmm_market_share
+    confidence: medium
+
+  - software: SuperOps.ai
+    vendor: SuperOps
+    category: RMM
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["superops"]
+      products: ["superops", "superops_rmm"]
+      keywords: ["superops rmm", "superops.ai"]
+      cpe_contains: ["superops:superops"]
+    prevalence_percent: 1
+    prevalence_metric: msp_rmm_market_share
+    confidence: low
+
+  - software: Naverisk
+    vendor: Naverisk
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["naverisk"]
+      products: ["naverisk"]
+      keywords: ["naverisk rmm"]
+      cpe_contains: ["naverisk:naverisk"]
+    prevalence_percent: 1
+    prevalence_metric: msp_rmm_market_share
+    confidence: low
+
+  - software: Comodo One
+    vendor: Comodo
+    category: RMM
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["comodo", "itarian"]
+      products: ["comodo_one", "itarian", "comodo_rmm"]
+      keywords: ["comodo one", "itarian rmm", "comodo rmm"]
+      cpe_contains: ["comodo:one", "itarian:itarian"]
+    prevalence_percent: 2
+    prevalence_metric: msp_rmm_market_share
+    confidence: medium

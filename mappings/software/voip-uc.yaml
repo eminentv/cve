@@ -1,0 +1,168 @@
+software:
+  - software: Cisco Unified Communications Manager
+    vendor: Cisco
+    category: VoIP/UC
+    platforms: [Appliance, Linux]
+    match:
+      vendors: ["cisco"]
+      products: ["unified_communications_manager", "cucm", "callmanager"]
+      keywords: ["cisco unified communications", "cisco cucm", "cisco callmanager"]
+      cpe_contains: ["cisco:unified_communications_manager"]
+    prevalence_percent: 25
+    confidence: high
+
+  - software: Avaya Aura
+    vendor: Avaya
+    category: VoIP/UC
+    platforms: [Appliance, Linux]
+    match:
+      vendors: ["avaya"]
+      products: ["aura_communication_manager", "aura", "ip_office"]
+      keywords: ["avaya aura", "avaya communication manager", "avaya ip office"]
+      cpe_contains: ["avaya:aura_communication_manager", "avaya:ip_office"]
+    prevalence_percent: 15
+    confidence: high
+
+  - software: RingCentral
+    vendor: RingCentral
+    category: VoIP/UC
+    platforms: [Windows, macOS, iOS, Android, Cloud]
+    match:
+      vendors: ["ringcentral"]
+      products: ["ringcentral", "ringcentral_mvp"]
+      keywords: ["ringcentral", "ringcentral mvp", "ringcentral phone"]
+      cpe_contains: ["ringcentral:ringcentral"]
+    prevalence_percent: 12
+    confidence: high
+
+  - software: 8x8
+    vendor: 8x8
+    category: VoIP/UC
+    platforms: [Windows, macOS, iOS, Android, Cloud]
+    match:
+      vendors: ["8x8"]
+      products: ["8x8", "virtual_office", "x_series"]
+      keywords: ["8x8 voip", "8x8 communications"]
+      cpe_contains: ["8x8:8x8"]
+    prevalence_percent: 6
+    confidence: medium
+
+  - software: Mitel MiVoice
+    vendor: Mitel
+    category: VoIP/UC
+    platforms: [Appliance, Linux]
+    match:
+      vendors: ["mitel"]
+      products: ["mivoice", "mivoice_business", "micollab"]
+      keywords: ["mitel mivoice", "mitel micollab", "mitel phone system"]
+      cpe_contains: ["mitel:mivoice", "mitel:micollab"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Asterisk
+    vendor: Sangoma
+    category: VoIP/UC
+    platforms: [Linux]
+    match:
+      vendors: ["digium", "sangoma", "asterisk"]
+      products: ["asterisk"]
+      keywords: ["asterisk pbx", "asterisk voip"]
+      cpe_contains: ["digium:asterisk", "sangoma:asterisk"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: FreePBX
+    vendor: Sangoma
+    category: VoIP/UC
+    platforms: [Linux]
+    match:
+      vendors: ["sangoma", "freepbx"]
+      products: ["freepbx"]
+      keywords: ["freepbx", "sangoma freepbx"]
+      cpe_contains: ["sangoma:freepbx", "freepbx:freepbx"]
+    prevalence_percent: 7
+    confidence: high
+
+  - software: 3CX Phone System
+    vendor: 3CX
+    category: VoIP/UC
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["3cx"]
+      products: ["3cx", "phone_system"]
+      keywords: ["3cx phone system", "3cx pbx"]
+      cpe_contains: ["3cx:3cx", "3cx:phone_system"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Genesys Cloud
+    vendor: Genesys
+    category: VoIP/UC
+    platforms: [Cloud]
+    match:
+      vendors: ["genesys"]
+      products: ["genesys_cloud", "purecloud", "genesys_cloud_cx"]
+      keywords: ["genesys cloud", "genesys purecloud"]
+      cpe_contains: ["genesys:genesys_cloud"]
+    prevalence_percent: 7
+    confidence: medium
+
+  - software: Vonage Business
+    vendor: Vonage
+    category: VoIP/UC
+    platforms: [Windows, macOS, iOS, Android, Cloud]
+    match:
+      vendors: ["vonage"]
+      products: ["vonage_business", "vonage_business_communications"]
+      keywords: ["vonage business", "vonage voip"]
+      cpe_contains: ["vonage:vonage_business"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Poly VoIP
+    vendor: HP
+    category: VoIP/UC
+    platforms: [Appliance]
+    match:
+      vendors: ["poly", "polycom", "hp"]
+      products: ["poly_voip", "vvx", "trio", "rp_group"]
+      keywords: ["poly voip", "polycom phone", "poly phone"]
+      cpe_contains: ["polycom:vvx", "poly:vvx"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Zoom Phone
+    vendor: Zoom
+    category: VoIP/UC
+    platforms: [Windows, macOS, iOS, Android, Cloud]
+    match:
+      vendors: ["zoom"]
+      products: ["zoom_phone"]
+      keywords: ["zoom phone", "zoom voip"]
+      cpe_contains: ["zoom:zoom_phone"]
+    prevalence_percent: 10
+    confidence: medium
+
+  - software: Microsoft Teams Phone
+    vendor: Microsoft
+    category: VoIP/UC
+    platforms: [Windows, macOS, iOS, Android, Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["teams_phone", "teams_calling", "skype_for_business"]
+      keywords: ["microsoft teams phone", "teams calling", "skype for business"]
+      cpe_contains: ["microsoft:teams", "microsoft:skype_for_business"]
+    prevalence_percent: 20
+    confidence: high
+
+  - software: Grandstream
+    vendor: Grandstream
+    category: VoIP/UC
+    platforms: [Appliance]
+    match:
+      vendors: ["grandstream"]
+      products: ["grandstream", "ucm", "gxp", "grp"]
+      keywords: ["grandstream pbx", "grandstream phone", "grandstream ucm"]
+      cpe_contains: ["grandstream:ucm", "grandstream:gxp"]
+    prevalence_percent: 5
+    confidence: medium

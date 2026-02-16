@@ -1,0 +1,364 @@
+software:
+  - software: Palo Alto PAN-OS
+    vendor: Palo Alto Networks
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["paloaltonetworks", "palo_alto_networks"]
+      products: ["pan-os", "panos"]
+      keywords: ["pan-os", "palo alto firewall"]
+      cpe_contains: ["paloaltonetworks:pan-os"]
+    prevalence_percent: 30
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: Fortinet FortiGate
+    vendor: Fortinet
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["fortinet"]
+      products: ["fortios", "fortigate"]
+      keywords: ["fortigate", "fortios", "fortinet firewall"]
+      cpe_contains: ["fortinet:fortios", "fortinet:fortigate"]
+    prevalence_percent: 35
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: Cisco ASA
+    vendor: Cisco
+    category: Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["cisco"]
+      products: ["adaptive_security_appliance", "adaptive_security_appliance_software", "asa"]
+      keywords: ["cisco asa", "adaptive security appliance"]
+      cpe_contains: ["cisco:adaptive_security_appliance", "cisco:adaptive_security_appliance_software"]
+    prevalence_percent: 25
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: Cisco Firepower Threat Defense
+    vendor: Cisco
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["cisco"]
+      products: ["firepower_threat_defense", "ftd"]
+      keywords: ["cisco firepower", "firepower threat defense", "cisco ftd"]
+      cpe_contains: ["cisco:firepower_threat_defense"]
+    prevalence_percent: 18
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: Check Point Security Gateway
+    vendor: Check Point
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["checkpoint", "check_point"]
+      products: ["security_gateway", "gaia_os", "quantum_security_gateway"]
+      keywords: ["check point firewall", "check point security gateway"]
+      cpe_contains: ["checkpoint:security_gateway", "checkpoint:gaia_os"]
+    prevalence_percent: 15
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: SonicWall
+    vendor: SonicWall
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["sonicwall"]
+      products: ["sonicos", "sma_100", "sma_1000", "nsa", "tz"]
+      keywords: ["sonicwall firewall", "sonicos"]
+      cpe_contains: ["sonicwall:sonicos"]
+    prevalence_percent: 10
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: Sophos XGS Firewall
+    vendor: Sophos
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["sophos"]
+      products: ["sfos", "xg_firewall", "xgs_firewall"]
+      keywords: ["sophos firewall", "sophos xgs", "sophos sfos"]
+      cpe_contains: ["sophos:sfos", "sophos:xg_firewall"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: pfSense
+    vendor: Netgate
+    category: Open Source Firewall
+    platforms: [Appliance, Linux]
+    match:
+      vendors: ["netgate", "pfsense"]
+      products: ["pfsense"]
+      keywords: ["pfsense", "pf sense firewall"]
+      cpe_contains: ["pfsense:pfsense", "netgate:pfsense"]
+    prevalence_percent: 6
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: OPNsense
+    vendor: Deciso
+    category: Open Source Firewall
+    platforms: [Appliance, Linux]
+    match:
+      vendors: ["opnsense", "deciso"]
+      products: ["opnsense"]
+      keywords: ["opnsense firewall"]
+      cpe_contains: ["opnsense:opnsense"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_firewall_share
+    confidence: medium
+
+  - software: WatchGuard Firebox
+    vendor: WatchGuard
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["watchguard"]
+      products: ["firebox", "fireware"]
+      keywords: ["watchguard firebox", "watchguard fireware"]
+      cpe_contains: ["watchguard:fireware", "watchguard:firebox"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: Barracuda CloudGen Firewall
+    vendor: Barracuda
+    category: Next-Gen Firewall
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["barracuda", "barracuda_networks"]
+      products: ["cloudgen_firewall", "barracuda_firewall"]
+      keywords: ["barracuda cloudgen firewall", "barracuda firewall"]
+      cpe_contains: ["barracuda_networks:cloudgen_firewall"]
+    prevalence_percent: 4
+    prevalence_metric: enterprise_firewall_share
+    confidence: medium
+
+  - software: Juniper SRX
+    vendor: Juniper Networks
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["juniper", "juniper_networks"]
+      products: ["srx", "junos"]
+      keywords: ["juniper srx", "srx firewall"]
+      cpe_contains: ["juniper:srx", "juniper:junos"]
+    prevalence_percent: 10
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: Forcepoint NGFW
+    vendor: Forcepoint
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["forcepoint"]
+      products: ["ngfw", "next_generation_firewall", "stonesoft"]
+      keywords: ["forcepoint ngfw", "forcepoint firewall"]
+      cpe_contains: ["forcepoint:ngfw"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_firewall_share
+    confidence: medium
+
+  - software: Untangle NG Firewall
+    vendor: Arista
+    category: Next-Gen Firewall
+    platforms: [Appliance, Linux]
+    match:
+      vendors: ["untangle"]
+      products: ["ng_firewall", "untangle"]
+      keywords: ["untangle ng firewall", "untangle firewall"]
+      cpe_contains: ["untangle:ng_firewall"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_firewall_share
+    confidence: medium
+
+  - software: Hillstone Networks
+    vendor: Hillstone Networks
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["hillstonenet", "hillstone_networks"]
+      products: ["stoneos", "sg-6000"]
+      keywords: ["hillstone firewall", "hillstone networks"]
+      cpe_contains: ["hillstonenet:stoneos"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_firewall_share
+    confidence: medium
+
+  - software: Huawei USG
+    vendor: Huawei
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["huawei"]
+      products: ["usg", "usg6000", "usg9500"]
+      keywords: ["huawei usg", "huawei firewall"]
+      cpe_contains: ["huawei:usg6300", "huawei:usg6500", "huawei:usg9500"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_firewall_share
+    confidence: medium
+
+  - software: ZyXEL ZyWALL
+    vendor: ZyXEL
+    category: Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["zyxel"]
+      products: ["zywall", "usg_flex", "atp", "vpn_firewall"]
+      keywords: ["zyxel zywall", "zyxel firewall", "zyxel usg"]
+      cpe_contains: ["zyxel:zywall", "zyxel:usg_flex"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_firewall_share
+    confidence: medium
+
+  - software: Stormshield
+    vendor: Stormshield
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["stormshield"]
+      products: ["stormshield_network_security", "sns"]
+      keywords: ["stormshield firewall", "stormshield sns"]
+      cpe_contains: ["stormshield:stormshield_network_security"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_firewall_share
+    confidence: medium
+
+  - software: Clavister
+    vendor: Clavister
+    category: Next-Gen Firewall
+    platforms: [Appliance]
+    match:
+      vendors: ["clavister"]
+      products: ["clavister_netwall", "netwall", "cos"]
+      keywords: ["clavister firewall", "clavister netwall"]
+      cpe_contains: ["clavister:netwall"]
+    prevalence_percent: 1
+    prevalence_metric: enterprise_firewall_share
+    confidence: low
+
+  - software: Cisco Meraki MX
+    vendor: Cisco
+    category: Cloud-Managed Firewall
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["cisco", "meraki"]
+      products: ["meraki_mx", "meraki"]
+      keywords: ["meraki mx", "meraki firewall"]
+      cpe_contains: ["cisco:meraki_mx"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_firewall_share
+    confidence: high
+
+  - software: Fortinet FortiManager
+    vendor: Fortinet
+    category: Firewall Management
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["fortinet"]
+      products: ["fortimanager"]
+      keywords: ["fortimanager", "fortinet fortimanager"]
+      cpe_contains: ["fortinet:fortimanager"]
+    prevalence_percent: 25
+    prevalence_metric: firewall_management_share
+    confidence: high
+
+  - software: Fortinet FortiAnalyzer
+    vendor: Fortinet
+    category: Firewall Analytics
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["fortinet"]
+      products: ["fortianalyzer"]
+      keywords: ["fortianalyzer", "fortinet fortianalyzer"]
+      cpe_contains: ["fortinet:fortianalyzer"]
+    prevalence_percent: 20
+    prevalence_metric: firewall_analytics_share
+    confidence: high
+
+  - software: Palo Alto Panorama
+    vendor: Palo Alto Networks
+    category: Firewall Management
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["paloaltonetworks", "palo_alto_networks"]
+      products: ["panorama"]
+      keywords: ["palo alto panorama", "panorama management"]
+      cpe_contains: ["paloaltonetworks:panorama"]
+    prevalence_percent: 22
+    prevalence_metric: firewall_management_share
+    confidence: high
+
+  - software: Palo Alto Cortex XSOAR
+    vendor: Palo Alto Networks
+    category: Security Orchestration
+    platforms: [Cloud, Linux]
+    match:
+      vendors: ["paloaltonetworks", "palo_alto_networks"]
+      products: ["cortex_xsoar"]
+      keywords: ["cortex xsoar", "palo alto xsoar", "demisto"]
+      cpe_contains: ["paloaltonetworks:cortex_xsoar"]
+    prevalence_percent: 10
+    prevalence_metric: soar_market_share
+    confidence: high
+
+  - software: Check Point SmartConsole
+    vendor: Check Point
+    category: Firewall Management
+    platforms: [Windows]
+    match:
+      vendors: ["checkpoint", "check_point"]
+      products: ["smartconsole", "smart_console", "security_management"]
+      keywords: ["check point smartconsole", "check point management"]
+      cpe_contains: ["checkpoint:security_management"]
+    prevalence_percent: 12
+    prevalence_metric: firewall_management_share
+    confidence: high
+
+  - software: Cisco Firepower Management Center
+    vendor: Cisco
+    category: Firewall Management
+    platforms: [Appliance]
+    match:
+      vendors: ["cisco"]
+      products: ["firepower_management_center", "secure_firewall_management_center"]
+      keywords: ["cisco fmc", "firepower management center"]
+      cpe_contains: ["cisco:firepower_management_center", "cisco:secure_firewall_management_center"]
+    prevalence_percent: 15
+    prevalence_metric: firewall_management_share
+    confidence: high
+
+  - software: Barracuda Web Application Firewall
+    vendor: Barracuda
+    category: Web Application Firewall
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["barracuda", "barracuda_networks"]
+      products: ["web_application_firewall", "waf"]
+      keywords: ["barracuda waf", "barracuda web application firewall"]
+      cpe_contains: ["barracuda_networks:web_application_firewall"]
+    prevalence_percent: 5
+    prevalence_metric: waf_market_share
+    confidence: medium
+
+  - software: Imperva WAF
+    vendor: Imperva
+    category: Web Application Firewall
+    platforms: [Cloud, Appliance]
+    match:
+      vendors: ["imperva"]
+      products: ["web_application_firewall", "securesphere", "incapsula"]
+      keywords: ["imperva waf", "imperva web application firewall", "incapsula"]
+      cpe_contains: ["imperva:securesphere", "imperva:web_application_firewall"]
+    prevalence_percent: 8
+    prevalence_metric: waf_market_share
+    confidence: high

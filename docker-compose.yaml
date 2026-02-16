@@ -1,0 +1,17 @@
+services:
+  cve-collector:
+    build: .
+    restart: unless-stopped
+    environment:
+      - NVD_API_KEY=${NVD_API_KEY}
+      - WEBHOOK_URL=${WEBHOOK_URL}
+      - WEBHOOK_HMAC_SECRET=${WEBHOOK_HMAC_SECRET}
+      - RUST_LOG=info
+    volumes:
+      - ./state:/app/state
+      - ./out:/app/out
+      - ./config:/app/config:ro
+      - ./mappings:/app/mappings:ro
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1

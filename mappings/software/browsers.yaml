@@ -1,0 +1,120 @@
+software:
+  - software: "Google Chrome"
+    vendor: "Google"
+    category: "Web Browser"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["google"]
+      products: ["chrome", "google_chrome"]
+      keywords: ["chrome browser", "google chrome"]
+      cpe_contains: ["google:chrome"]
+    prevalence_percent: 65
+    confidence: "high"
+
+  - software: "Mozilla Firefox"
+    vendor: "Mozilla"
+    category: "Web Browser"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["mozilla"]
+      products: ["firefox"]
+      keywords: ["firefox browser", "mozilla firefox"]
+      cpe_contains: ["mozilla:firefox"]
+    prevalence_percent: 8
+    confidence: "high"
+
+  - software: "Microsoft Edge"
+    vendor: "Microsoft"
+    category: "Web Browser"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["microsoft"]
+      products: ["edge", "edge_chromium"]
+      keywords: ["microsoft edge", "edge browser"]
+      cpe_contains: ["microsoft:edge"]
+    prevalence_percent: 13
+    confidence: "high"
+
+  - software: "Apple Safari"
+    vendor: "Apple"
+    category: "Web Browser"
+    platforms: ["macOS", "iOS"]
+    match:
+      vendors: ["apple"]
+      products: ["safari"]
+      keywords: ["apple safari", "safari browser"]
+      cpe_contains: ["apple:safari"]
+    prevalence_percent: 18
+    confidence: "high"
+
+  - software: "Opera"
+    vendor: "Opera Software"
+    category: "Web Browser"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["opera"]
+      products: ["opera", "opera_browser"]
+      keywords: ["opera browser"]
+      cpe_contains: ["opera:opera_browser"]
+    prevalence_percent: 3
+    confidence: "high"
+
+  - software: "Brave Browser"
+    vendor: "Brave Software"
+    category: "Web Browser"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["brave"]
+      products: ["brave", "brave_browser"]
+      keywords: ["brave browser"]
+      cpe_contains: ["brave:brave"]
+    prevalence_percent: 2
+    confidence: "medium"
+
+  - software: "Vivaldi"
+    vendor: "Vivaldi Technologies"
+    category: "Web Browser"
+    platforms: ["Windows", "macOS", "Linux", "Android"]
+    match:
+      vendors: ["vivaldi"]
+      products: ["vivaldi", "vivaldi_browser"]
+      keywords: ["vivaldi browser"]
+      cpe_contains: ["vivaldi:vivaldi"]
+    prevalence_percent: 1
+    confidence: "medium"
+
+  - software: "Tor Browser"
+    vendor: "The Tor Project"
+    category: "Web Browser"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["torproject"]
+      products: ["tor_browser", "tor"]
+      keywords: ["tor browser"]
+      cpe_contains: ["torproject:tor_browser"]
+    prevalence_percent: 1
+    confidence: "high"
+
+  - software: "Chromium"
+    vendor: "Google"
+    category: "Web Browser"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["chromium"]
+      products: ["chromium"]
+      keywords: ["chromium browser", "chromium open source"]
+      cpe_contains: ["chromium:chromium"]
+    prevalence_percent: 2
+    confidence: "medium"
+
+  - software: "Samsung Internet Browser"
+    vendor: "Samsung"
+    category: "Web Browser"
+    platforms: ["Android"]
+    match:
+      vendors: ["samsung"]
+      products: ["samsung_internet", "samsung_internet_browser"]
+      keywords: ["samsung internet browser", "samsung browser"]
+      cpe_contains: ["samsung:samsung_internet"]
+    prevalence_percent: 5
+    confidence: "medium"

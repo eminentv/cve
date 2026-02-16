@@ -1,0 +1,195 @@
+software:
+  - software: Amazon Web Services
+    vendor: Amazon
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon", "aws"]
+      products: ["aws", "amazon_web_services"]
+      keywords: ["amazon web services", "aws"]
+      cpe_contains: ["amazon:aws"]
+    prevalence_percent: 31
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: high
+
+  - software: Microsoft Azure
+    vendor: Microsoft
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure"]
+      keywords: ["microsoft azure", "azure cloud"]
+      cpe_contains: ["microsoft:azure"]
+    prevalence_percent: 25
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: high
+
+  - software: Google Cloud Platform
+    vendor: Google
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["google"]
+      products: ["cloud_platform", "google_cloud_platform"]
+      keywords: ["google cloud platform", "gcp"]
+      cpe_contains: ["google:cloud_platform"]
+    prevalence_percent: 11
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: high
+
+  - software: Oracle Cloud Infrastructure
+    vendor: Oracle
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["oracle"]
+      products: ["cloud_infrastructure"]
+      keywords: ["oracle cloud infrastructure", "oci"]
+      cpe_contains: ["oracle:cloud_infrastructure"]
+    prevalence_percent: 4
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: high
+
+  - software: IBM Cloud
+    vendor: IBM
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["ibm"]
+      products: ["cloud", "ibm_cloud"]
+      keywords: ["ibm cloud"]
+      cpe_contains: ["ibm:cloud"]
+    prevalence_percent: 3
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: high
+
+  - software: DigitalOcean
+    vendor: DigitalOcean
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["digitalocean"]
+      products: ["digitalocean", "droplet"]
+      keywords: ["digitalocean"]
+      cpe_contains: ["digitalocean:digitalocean"]
+    prevalence_percent: 3
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: medium
+
+  - software: Linode
+    vendor: Akamai
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["linode", "akamai"]
+      products: ["linode"]
+      keywords: ["linode", "akamai cloud"]
+      cpe_contains: ["linode:linode"]
+    prevalence_percent: 1
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: medium
+
+  - software: Cloudflare
+    vendor: Cloudflare
+    category: Cloud Services
+    platforms: [Cloud]
+    match:
+      vendors: ["cloudflare"]
+      products: ["cloudflare"]
+      keywords: ["cloudflare"]
+      cpe_contains: ["cloudflare:cloudflare"]
+    prevalence_percent: 20
+    prevalence_metric: cdn_and_edge_services_share
+    confidence: high
+
+  - software: Alibaba Cloud
+    vendor: Alibaba
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["alibaba", "alibabacloud"]
+      products: ["alibaba_cloud", "apsara"]
+      keywords: ["alibaba cloud", "aliyun"]
+      cpe_contains: ["alibaba:alibaba_cloud"]
+    prevalence_percent: 4
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: medium
+
+  - software: Heroku
+    vendor: Salesforce
+    category: Platform as a Service
+    platforms: [Cloud]
+    match:
+      vendors: ["heroku", "salesforce"]
+      products: ["heroku"]
+      keywords: ["heroku"]
+      cpe_contains: ["heroku:heroku"]
+    prevalence_percent: 3
+    prevalence_metric: paas_market_share
+    confidence: medium
+
+  - software: Vultr
+    vendor: Vultr
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["vultr"]
+      products: ["vultr"]
+      keywords: ["vultr"]
+      cpe_contains: ["vultr:vultr"]
+    prevalence_percent: 1
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: low
+
+  - software: OVHcloud
+    vendor: OVH
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["ovh"]
+      products: ["ovhcloud", "ovh_cloud"]
+      keywords: ["ovhcloud", "ovh cloud"]
+      cpe_contains: ["ovh:ovhcloud"]
+    prevalence_percent: 2
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: medium
+
+  - software: Hetzner Cloud
+    vendor: Hetzner
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["hetzner"]
+      products: ["cloud", "hetzner_cloud"]
+      keywords: ["hetzner cloud"]
+      cpe_contains: ["hetzner:cloud"]
+    prevalence_percent: 2
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: low
+
+  - software: Rackspace
+    vendor: Rackspace
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["rackspace"]
+      products: ["rackspace", "openstack"]
+      keywords: ["rackspace cloud"]
+      cpe_contains: ["rackspace:rackspace"]
+    prevalence_percent: 1
+    prevalence_metric: cloud_infrastructure_market_share
+    confidence: medium
+
+  - software: VMware Cloud
+    vendor: VMware
+    category: Cloud Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["vmware"]
+      products: ["cloud", "vmware_cloud", "cloud_foundation"]
+      keywords: ["vmware cloud", "vmware cloud foundation"]
+      cpe_contains: ["vmware:cloud_foundation"]
+    prevalence_percent: 4
+    prevalence_metric: hybrid_cloud_market_share
+    confidence: medium

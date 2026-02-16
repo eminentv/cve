@@ -1,0 +1,234 @@
+software:
+  - software: React
+    vendor: Meta
+    category: JavaScript Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["facebook", "meta"]
+      products: ["react"]
+      keywords: ["react", "reactjs", "react framework"]
+      cpe_contains: ["facebook:react"]
+    prevalence_percent: 40
+    prevalence_metric: frontend_framework_market_share
+    confidence: high
+
+  - software: Angular
+    vendor: Google
+    category: JavaScript Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["google"]
+      products: ["angular"]
+      keywords: ["angular", "angularjs", "angular framework"]
+      cpe_contains: ["google:angular"]
+    prevalence_percent: 18
+    prevalence_metric: frontend_framework_market_share
+    confidence: high
+
+  - software: Vue.js
+    vendor: Vue.js
+    category: JavaScript Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["vuejs"]
+      products: ["vue.js", "vue"]
+      keywords: ["vue.js", "vuejs", "vue framework"]
+      cpe_contains: ["vuejs:vue.js"]
+    prevalence_percent: 15
+    prevalence_metric: frontend_framework_market_share
+    confidence: high
+
+  - software: Django
+    vendor: Django Software Foundation
+    category: Python Web Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["djangoproject"]
+      products: ["django"]
+      keywords: ["django", "django framework", "python django"]
+      cpe_contains: ["djangoproject:django"]
+    prevalence_percent: 14
+    prevalence_metric: backend_framework_market_share
+    confidence: high
+
+  - software: Flask
+    vendor: Pallets Projects
+    category: Python Web Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["palletsprojects"]
+      products: ["flask"]
+      keywords: ["flask", "python flask", "flask framework"]
+      cpe_contains: ["palletsprojects:flask"]
+    prevalence_percent: 10
+    prevalence_metric: backend_framework_market_share
+    confidence: high
+
+  - software: Spring Framework
+    vendor: VMware
+    category: Java Web Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["vmware", "springsource", "pivotal_software"]
+      products: ["spring_framework"]
+      keywords: ["spring framework", "vmware spring", "spring java"]
+      cpe_contains: ["vmware:spring_framework", "springsource:spring_framework"]
+    prevalence_percent: 30
+    prevalence_metric: java_framework_market_share
+    confidence: high
+
+  - software: Spring Boot
+    vendor: VMware
+    category: Java Application Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["vmware", "pivotal_software"]
+      products: ["spring_boot"]
+      keywords: ["spring boot", "springboot"]
+      cpe_contains: ["vmware:spring_boot"]
+    prevalence_percent: 25
+    prevalence_metric: java_framework_market_share
+    confidence: high
+
+  - software: Laravel
+    vendor: Laravel
+    category: PHP Web Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["laravel"]
+      products: ["laravel", "laravel_framework"]
+      keywords: ["laravel", "laravel framework", "php laravel"]
+      cpe_contains: ["laravel:laravel"]
+    prevalence_percent: 12
+    prevalence_metric: backend_framework_market_share
+    confidence: high
+
+  - software: Ruby on Rails
+    vendor: Rails
+    category: Ruby Web Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["rubyonrails"]
+      products: ["rails", "ruby_on_rails"]
+      keywords: ["ruby on rails", "rails framework", "rubyonrails"]
+      cpe_contains: ["rubyonrails:rails"]
+    prevalence_percent: 7
+    prevalence_metric: backend_framework_market_share
+    confidence: high
+
+  - software: Express.js
+    vendor: OpenJS Foundation
+    category: Node.js Web Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["expressjs", "openjsf"]
+      products: ["express"]
+      keywords: ["express.js", "expressjs", "express node.js"]
+      cpe_contains: ["expressjs:express"]
+    prevalence_percent: 22
+    prevalence_metric: backend_framework_market_share
+    confidence: high
+
+  - software: Next.js
+    vendor: Vercel
+    category: React Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["vercel"]
+      products: ["next.js", "nextjs"]
+      keywords: ["next.js", "nextjs", "vercel next"]
+      cpe_contains: ["vercel:next.js"]
+    prevalence_percent: 15
+    prevalence_metric: react_framework_market_share
+    confidence: high
+
+  - software: ASP.NET Core
+    vendor: Microsoft
+    category: Web Application Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["microsoft"]
+      products: ["asp.net_core"]
+      keywords: ["asp.net core", "aspnet core", "dotnet core web"]
+      cpe_contains: ["microsoft:asp.net_core"]
+    prevalence_percent: 18
+    prevalence_metric: backend_framework_market_share
+    confidence: high
+
+  - software: FastAPI
+    vendor: FastAPI
+    category: Python Web Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["tiangolo"]
+      products: ["fastapi"]
+      keywords: ["fastapi", "fast api python"]
+      cpe_contains: ["tiangolo:fastapi"]
+    prevalence_percent: 6
+    prevalence_metric: python_framework_market_share
+    confidence: medium
+
+  - software: Symfony
+    vendor: Symfony
+    category: PHP Web Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["sensiolabs", "symfony"]
+      products: ["symfony"]
+      keywords: ["symfony", "symfony framework", "php symfony"]
+      cpe_contains: ["sensiolabs:symfony"]
+    prevalence_percent: 5
+    prevalence_metric: php_framework_market_share
+    confidence: high
+
+  - software: Svelte
+    vendor: Svelte
+    category: JavaScript Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["svelte"]
+      products: ["svelte"]
+      keywords: ["svelte", "svelte framework", "sveltekit"]
+      cpe_contains: ["svelte:svelte"]
+    prevalence_percent: 5
+    prevalence_metric: frontend_framework_market_share
+    confidence: medium
+
+  - software: NestJS
+    vendor: NestJS
+    category: Node.js Web Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["nestjs"]
+      products: ["nestjs"]
+      keywords: ["nestjs", "nest.js", "nest framework"]
+      cpe_contains: ["nestjs:nestjs"]
+    prevalence_percent: 5
+    prevalence_metric: nodejs_framework_market_share
+    confidence: medium
+
+  - software: Nuxt.js
+    vendor: Nuxt
+    category: Vue.js Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["nuxt", "nuxtjs"]
+      products: ["nuxt.js", "nuxt"]
+      keywords: ["nuxt.js", "nuxtjs", "nuxt framework"]
+      cpe_contains: ["nuxt:nuxt.js"]
+    prevalence_percent: 4
+    prevalence_metric: vue_framework_market_share
+    confidence: medium
+
+  - software: Gin
+    vendor: Gin
+    category: Go Web Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["gin-gonic"]
+      products: ["gin"]
+      keywords: ["gin framework", "gin golang", "gin-gonic"]
+      cpe_contains: ["gin-gonic:gin"]
+    prevalence_percent: 8
+    prevalence_metric: go_framework_market_share
+    confidence: medium

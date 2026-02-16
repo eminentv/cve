@@ -1,0 +1,130 @@
+software:
+  - software: Kong Gateway
+    vendor: Kong
+    category: API Gateway
+    platforms: [Linux, Cloud]
+    match:
+      vendors: ["kong"]
+      products: ["kong", "kong_gateway"]
+      keywords: ["kong gateway", "kong api gateway"]
+      cpe_contains: ["kong:kong"]
+    prevalence_percent: 20
+    prevalence_metric: api_gateway_market_share
+    confidence: high
+
+  - software: Apigee
+    vendor: Google
+    category: API Gateway
+    platforms: [Cloud]
+    match:
+      vendors: ["google", "apigee"]
+      products: ["apigee"]
+      keywords: ["apigee", "google apigee"]
+      cpe_contains: ["google:apigee"]
+    prevalence_percent: 15
+    prevalence_metric: api_gateway_market_share
+    confidence: high
+
+  - software: AWS API Gateway
+    vendor: Amazon
+    category: API Gateway
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["api_gateway"]
+      keywords: ["aws api gateway", "amazon api gateway"]
+      cpe_contains: ["amazon:api_gateway"]
+    prevalence_percent: 30
+    prevalence_metric: api_gateway_market_share
+    confidence: high
+
+  - software: Azure API Management
+    vendor: Microsoft
+    category: API Gateway
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure_api_management"]
+      keywords: ["azure api management"]
+      cpe_contains: ["microsoft:azure_api_management"]
+    prevalence_percent: 18
+    prevalence_metric: api_gateway_market_share
+    confidence: high
+
+  - software: MuleSoft Anypoint
+    vendor: Salesforce
+    category: API Gateway
+    platforms: [Cloud, Linux]
+    match:
+      vendors: ["mulesoft", "salesforce"]
+      products: ["anypoint", "mule"]
+      keywords: ["mulesoft anypoint", "mulesoft"]
+      cpe_contains: ["mulesoft:anypoint"]
+    prevalence_percent: 10
+    prevalence_metric: api_gateway_market_share
+    confidence: high
+
+  - software: Tyk
+    vendor: Tyk
+    category: API Gateway
+    platforms: [Linux, Cloud]
+    match:
+      vendors: ["tyk"]
+      products: ["tyk", "tyk_gateway"]
+      keywords: ["tyk gateway", "tyk api gateway"]
+      cpe_contains: ["tyk:tyk"]
+    prevalence_percent: 5
+    prevalence_metric: api_gateway_market_share
+    confidence: medium
+
+  - software: Apache APISIX
+    vendor: Apache
+    category: API Gateway
+    platforms: [Linux]
+    match:
+      vendors: ["apache"]
+      products: ["apisix"]
+      keywords: ["apache apisix", "apisix"]
+      cpe_contains: ["apache:apisix"]
+    prevalence_percent: 6
+    prevalence_metric: api_gateway_market_share
+    confidence: high
+
+  - software: WSO2 API Manager
+    vendor: WSO2
+    category: API Gateway
+    platforms: [Linux, Windows]
+    match:
+      vendors: ["wso2"]
+      products: ["api_manager"]
+      keywords: ["wso2 api manager", "wso2"]
+      cpe_contains: ["wso2:api_manager"]
+    prevalence_percent: 4
+    prevalence_metric: api_gateway_market_share
+    confidence: medium
+
+  - software: KrakenD
+    vendor: KrakenD
+    category: API Gateway
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["krakend"]
+      products: ["krakend"]
+      keywords: ["krakend"]
+      cpe_contains: ["krakend:krakend"]
+    prevalence_percent: 3
+    prevalence_metric: api_gateway_market_share
+    confidence: medium
+
+  - software: Gravitee
+    vendor: Gravitee
+    category: API Gateway
+    platforms: [Linux, Cloud]
+    match:
+      vendors: ["gravitee"]
+      products: ["gravitee", "api_management"]
+      keywords: ["gravitee", "gravitee api management"]
+      cpe_contains: ["gravitee:api_management"]
+    prevalence_percent: 2
+    prevalence_metric: api_gateway_market_share
+    confidence: medium

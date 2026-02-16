@@ -1,0 +1,195 @@
+software:
+  - software: Docker Engine
+    vendor: Docker
+    category: Container Runtime
+    platforms: [Linux, Windows]
+    match:
+      vendors: ["docker"]
+      products: ["docker", "docker_engine"]
+      keywords: ["docker engine"]
+      cpe_contains: ["docker:docker"]
+    prevalence_percent: 65
+    prevalence_metric: container_runtime_share
+    confidence: high
+
+  - software: Docker Desktop
+    vendor: Docker
+    category: Container Development
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["docker"]
+      products: ["docker_desktop"]
+      keywords: ["docker desktop"]
+      cpe_contains: ["docker:docker_desktop"]
+    prevalence_percent: 58
+    prevalence_metric: developer_container_tooling_share
+    confidence: high
+
+  - software: Kubernetes
+    vendor: Kubernetes
+    category: Container Orchestration
+    platforms: [Linux, Windows]
+    match:
+      vendors: ["kubernetes"]
+      products: ["kubernetes"]
+      keywords: ["kubernetes", "k8s"]
+      cpe_contains: ["kubernetes:kubernetes"]
+    prevalence_percent: 72
+    prevalence_metric: container_orchestration_share
+    confidence: high
+
+  - software: containerd
+    vendor: Linux Foundation
+    category: Container Runtime
+    platforms: [Linux, Windows]
+    match:
+      vendors: ["linuxfoundation"]
+      products: ["containerd"]
+      keywords: ["containerd"]
+      cpe_contains: ["linuxfoundation:containerd"]
+    prevalence_percent: 55
+    prevalence_metric: container_runtime_share
+    confidence: high
+
+  - software: Podman
+    vendor: Red Hat
+    category: Container Runtime
+    platforms: [Linux, macOS, Windows]
+    match:
+      vendors: ["redhat"]
+      products: ["podman"]
+      keywords: ["podman"]
+      cpe_contains: ["redhat:podman"]
+    prevalence_percent: 15
+    prevalence_metric: container_runtime_share
+    confidence: high
+
+  - software: Red Hat OpenShift
+    vendor: Red Hat
+    category: Container Platform
+    platforms: [Linux]
+    match:
+      vendors: ["redhat"]
+      products: ["openshift", "openshift_container_platform"]
+      keywords: ["openshift", "red hat openshift"]
+      cpe_contains: ["redhat:openshift", "redhat:openshift_container_platform"]
+    prevalence_percent: 18
+    prevalence_metric: enterprise_container_platform_share
+    confidence: high
+
+  - software: Rancher
+    vendor: SUSE
+    category: Container Management
+    platforms: [Linux]
+    match:
+      vendors: ["suse"]
+      products: ["rancher"]
+      keywords: ["rancher"]
+      cpe_contains: ["suse:rancher"]
+    prevalence_percent: 10
+    prevalence_metric: container_management_share
+    confidence: high
+
+  - software: Docker Compose
+    vendor: Docker
+    category: Container Orchestration
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["docker"]
+      products: ["docker_compose", "compose"]
+      keywords: ["docker compose", "docker-compose"]
+      cpe_contains: ["docker:docker_compose"]
+    prevalence_percent: 48
+    prevalence_metric: developer_container_tooling_share
+    confidence: high
+
+  - software: Helm
+    vendor: Helm
+    category: Kubernetes Package Manager
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["helm"]
+      products: ["helm"]
+      keywords: ["helm chart", "helm"]
+      cpe_contains: ["helm:helm"]
+    prevalence_percent: 60
+    prevalence_metric: kubernetes_tooling_share
+    confidence: high
+
+  - software: CRI-O
+    vendor: Kubernetes
+    category: Container Runtime
+    platforms: [Linux]
+    match:
+      vendors: ["kubernetes"]
+      products: ["cri-o"]
+      keywords: ["cri-o"]
+      cpe_contains: ["kubernetes:cri-o"]
+    prevalence_percent: 12
+    prevalence_metric: container_runtime_share
+    confidence: high
+
+  - software: LXC/LXD
+    vendor: Canonical
+    category: System Containers
+    platforms: [Linux]
+    match:
+      vendors: ["canonical", "linuxcontainers"]
+      products: ["lxc", "lxd"]
+      keywords: ["lxc", "lxd", "linux containers"]
+      cpe_contains: ["canonical:lxd", "linuxcontainers:lxc"]
+    prevalence_percent: 5
+    prevalence_metric: container_runtime_share
+    confidence: medium
+
+  - software: HashiCorp Nomad
+    vendor: HashiCorp
+    category: Workload Orchestration
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["hashicorp"]
+      products: ["nomad"]
+      keywords: ["hashicorp nomad", "nomad"]
+      cpe_contains: ["hashicorp:nomad"]
+    prevalence_percent: 4
+    prevalence_metric: container_orchestration_share
+    confidence: high
+
+  - software: Amazon ECS
+    vendor: Amazon
+    category: Container Orchestration
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["elastic_container_service"]
+      keywords: ["amazon ecs", "elastic container service"]
+      cpe_contains: ["amazon:elastic_container_service"]
+    prevalence_percent: 20
+    prevalence_metric: managed_container_service_share
+    confidence: medium
+
+  - software: Amazon EKS
+    vendor: Amazon
+    category: Managed Kubernetes
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["elastic_kubernetes_service"]
+      keywords: ["amazon eks", "elastic kubernetes service"]
+      cpe_contains: ["amazon:elastic_kubernetes_service"]
+    prevalence_percent: 28
+    prevalence_metric: managed_kubernetes_share
+    confidence: medium
+
+  - software: Azure Kubernetes Service
+    vendor: Microsoft
+    category: Managed Kubernetes
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure_kubernetes_service"]
+      keywords: ["azure kubernetes service", "aks"]
+      cpe_contains: ["microsoft:azure_kubernetes_service"]
+    prevalence_percent: 22
+    prevalence_metric: managed_kubernetes_share
+    confidence: medium

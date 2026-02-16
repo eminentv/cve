@@ -1,0 +1,195 @@
+software:
+  - software: npm
+    vendor: npm
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["npmjs", "npm"]
+      products: ["npm"]
+      keywords: ["npm", "node package manager"]
+      cpe_contains: ["npmjs:npm"]
+    prevalence_percent: 65
+    prevalence_metric: developer_package_manager_usage
+    confidence: high
+
+  - software: pip
+    vendor: Python Packaging Authority
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["pypa", "python"]
+      products: ["pip"]
+      keywords: ["pip", "python pip"]
+      cpe_contains: ["pypa:pip"]
+    prevalence_percent: 60
+    prevalence_metric: developer_package_manager_usage
+    confidence: high
+
+  - software: Apache Maven
+    vendor: Apache
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["apache"]
+      products: ["maven"]
+      keywords: ["apache maven", "maven"]
+      cpe_contains: ["apache:maven"]
+    prevalence_percent: 40
+    prevalence_metric: java_build_tool_share
+    confidence: high
+
+  - software: NuGet
+    vendor: Microsoft
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["microsoft"]
+      products: ["nuget"]
+      keywords: ["nuget", ".net package manager"]
+      cpe_contains: ["microsoft:nuget"]
+    prevalence_percent: 35
+    prevalence_metric: developer_package_manager_usage
+    confidence: high
+
+  - software: Composer
+    vendor: Composer
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["getcomposer"]
+      products: ["composer"]
+      keywords: ["composer", "php composer"]
+      cpe_contains: ["getcomposer:composer"]
+    prevalence_percent: 30
+    prevalence_metric: developer_package_manager_usage
+    confidence: high
+
+  - software: RubyGems
+    vendor: Ruby Community
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["rubygems"]
+      products: ["rubygems"]
+      keywords: ["rubygems", "ruby gems"]
+      cpe_contains: ["rubygems:rubygems"]
+    prevalence_percent: 12
+    prevalence_metric: developer_package_manager_usage
+    confidence: high
+
+  - software: Cargo
+    vendor: Rust Foundation
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["rust-lang"]
+      products: ["cargo"]
+      keywords: ["cargo", "rust cargo"]
+      cpe_contains: ["rust-lang:cargo"]
+    prevalence_percent: 10
+    prevalence_metric: developer_package_manager_usage
+    confidence: high
+
+  - software: Go Modules
+    vendor: Google
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["golang"]
+      products: ["go_modules", "go"]
+      keywords: ["go modules", "go mod"]
+      cpe_contains: ["golang:go"]
+    prevalence_percent: 22
+    prevalence_metric: developer_package_manager_usage
+    confidence: medium
+
+  - software: Yarn
+    vendor: Yarn
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["yarnpkg"]
+      products: ["yarn"]
+      keywords: ["yarn", "yarnpkg"]
+      cpe_contains: ["yarnpkg:yarn"]
+    prevalence_percent: 30
+    prevalence_metric: javascript_package_manager_share
+    confidence: high
+
+  - software: pnpm
+    vendor: pnpm
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["pnpm"]
+      products: ["pnpm"]
+      keywords: ["pnpm"]
+      cpe_contains: ["pnpm:pnpm"]
+    prevalence_percent: 12
+    prevalence_metric: javascript_package_manager_share
+    confidence: medium
+
+  - software: Gradle
+    vendor: Gradle
+    category: Build Tool
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["gradle"]
+      products: ["gradle"]
+      keywords: ["gradle"]
+      cpe_contains: ["gradle:gradle"]
+    prevalence_percent: 38
+    prevalence_metric: java_build_tool_share
+    confidence: high
+
+  - software: Apache Ivy
+    vendor: Apache
+    category: Dependency Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["apache"]
+      products: ["ivy"]
+      keywords: ["apache ivy"]
+      cpe_contains: ["apache:ivy"]
+    prevalence_percent: 4
+    prevalence_metric: java_build_tool_share
+    confidence: medium
+
+  - software: Homebrew
+    vendor: Homebrew
+    category: Package Manager
+    platforms: [macOS, Linux]
+    match:
+      vendors: ["homebrew"]
+      products: ["homebrew"]
+      keywords: ["homebrew", "brew"]
+      cpe_contains: ["homebrew:homebrew"]
+    prevalence_percent: 40
+    prevalence_metric: macos_developer_tooling_usage
+    confidence: medium
+
+  - software: Chocolatey
+    vendor: Chocolatey Software
+    category: Package Manager
+    platforms: [Windows]
+    match:
+      vendors: ["chocolatey"]
+      products: ["chocolatey"]
+      keywords: ["chocolatey", "choco"]
+      cpe_contains: ["chocolatey:chocolatey"]
+    prevalence_percent: 18
+    prevalence_metric: windows_package_manager_usage
+    confidence: medium
+
+  - software: Conda
+    vendor: Anaconda
+    category: Package Manager
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["anaconda"]
+      products: ["conda", "anaconda"]
+      keywords: ["conda", "anaconda"]
+      cpe_contains: ["anaconda:conda"]
+    prevalence_percent: 20
+    prevalence_metric: data_science_tooling_usage
+    confidence: medium

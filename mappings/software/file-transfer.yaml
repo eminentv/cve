@@ -1,0 +1,195 @@
+software:
+  - software: Progress MOVEit Transfer
+    vendor: Progress Software
+    category: Managed File Transfer
+    platforms: [Windows]
+    match:
+      vendors: ["progress"]
+      products: ["moveit_transfer", "moveit_cloud"]
+      keywords: ["moveit transfer", "progress moveit"]
+      cpe_contains: ["progress:moveit_transfer"]
+    prevalence_percent: 15
+    prevalence_metric: managed_file_transfer_share
+    confidence: high
+
+  - software: Fortra GoAnywhere MFT
+    vendor: Fortra
+    category: Managed File Transfer
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["fortra", "helpsystems"]
+      products: ["goanywhere_managed_file_transfer", "goanywhere_mft"]
+      keywords: ["goanywhere mft", "fortra goanywhere"]
+      cpe_contains: ["fortra:goanywhere_managed_file_transfer"]
+    prevalence_percent: 10
+    prevalence_metric: managed_file_transfer_share
+    confidence: high
+
+  - software: SolarWinds Serv-U
+    vendor: SolarWinds
+    category: FTP/MFT Server
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["solarwinds"]
+      products: ["serv-u", "serv-u_managed_file_transfer"]
+      keywords: ["solarwinds serv-u", "serv-u ftp"]
+      cpe_contains: ["solarwinds:serv-u"]
+    prevalence_percent: 8
+    prevalence_metric: managed_file_transfer_share
+    confidence: high
+
+  - software: Cerberus FTP Server
+    vendor: Cerberus
+    category: FTP Server
+    platforms: [Windows]
+    match:
+      vendors: ["cerberus"]
+      products: ["ftp_server"]
+      keywords: ["cerberus ftp", "cerberus ftp server"]
+      cpe_contains: ["cerberus:ftp_server"]
+    prevalence_percent: 3
+    prevalence_metric: ftp_server_share
+    confidence: medium
+
+  - software: FileZilla Server
+    vendor: FileZilla
+    category: FTP Server
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["filezilla"]
+      products: ["filezilla_server"]
+      keywords: ["filezilla server", "filezilla ftp server"]
+      cpe_contains: ["filezilla:filezilla_server"]
+    prevalence_percent: 8
+    prevalence_metric: ftp_server_share
+    confidence: high
+
+  - software: FileZilla Client
+    vendor: FileZilla
+    category: FTP Client
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["filezilla"]
+      products: ["filezilla_client"]
+      keywords: ["filezilla client", "filezilla ftp client"]
+      cpe_contains: ["filezilla:filezilla_client"]
+    prevalence_percent: 25
+    prevalence_metric: ftp_client_share
+    confidence: high
+
+  - software: WinSCP
+    vendor: WinSCP
+    category: SFTP/SCP Client
+    platforms: [Windows]
+    match:
+      vendors: ["winscp"]
+      products: ["winscp"]
+      keywords: ["winscp", "winscp sftp"]
+      cpe_contains: ["winscp:winscp"]
+    prevalence_percent: 20
+    prevalence_metric: ftp_client_share
+    confidence: high
+
+  - software: Globalscape EFT
+    vendor: Globalscape
+    category: Managed File Transfer
+    platforms: [Windows]
+    match:
+      vendors: ["globalscape"]
+      products: ["eft_server", "enhanced_file_transfer"]
+      keywords: ["globalscape eft", "globalscape enhanced file transfer"]
+      cpe_contains: ["globalscape:eft_server"]
+    prevalence_percent: 5
+    prevalence_metric: managed_file_transfer_share
+    confidence: medium
+
+  - software: IBM Aspera
+    vendor: IBM
+    category: High-Speed File Transfer
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["ibm"]
+      products: ["aspera", "aspera_faspex", "aspera_shares", "aspera_console"]
+      keywords: ["ibm aspera", "aspera file transfer", "aspera faspex"]
+      cpe_contains: ["ibm:aspera_faspex", "ibm:aspera"]
+    prevalence_percent: 5
+    prevalence_metric: managed_file_transfer_share
+    confidence: high
+
+  - software: Citrix ShareFile
+    vendor: Citrix
+    category: Cloud File Sharing
+    platforms: [Windows, macOS, Cloud]
+    match:
+      vendors: ["citrix"]
+      products: ["sharefile"]
+      keywords: ["citrix sharefile", "sharefile"]
+      cpe_contains: ["citrix:sharefile"]
+    prevalence_percent: 6
+    prevalence_metric: enterprise_file_sharing_share
+    confidence: high
+
+  - software: Kiteworks
+    vendor: Kiteworks
+    category: Managed File Transfer
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["kiteworks", "accellion"]
+      products: ["kiteworks", "fta"]
+      keywords: ["kiteworks", "accellion fta", "accellion kiteworks"]
+      cpe_contains: ["accellion:fta", "kiteworks:kiteworks"]
+    prevalence_percent: 4
+    prevalence_metric: managed_file_transfer_share
+    confidence: high
+
+  - software: vsftpd
+    vendor: vsftpd
+    category: FTP Server
+    platforms: [Linux]
+    match:
+      vendors: ["vsftpd"]
+      products: ["vsftpd"]
+      keywords: ["vsftpd", "very secure ftp daemon"]
+      cpe_contains: ["vsftpd:vsftpd"]
+    prevalence_percent: 15
+    prevalence_metric: linux_ftp_server_share
+    confidence: high
+
+  - software: ProFTPD
+    vendor: ProFTPD
+    category: FTP Server
+    platforms: [Linux]
+    match:
+      vendors: ["proftpd"]
+      products: ["proftpd"]
+      keywords: ["proftpd", "pro ftp daemon"]
+      cpe_contains: ["proftpd:proftpd"]
+    prevalence_percent: 8
+    prevalence_metric: linux_ftp_server_share
+    confidence: high
+
+  - software: Pure-FTPd
+    vendor: Pure-FTPd
+    category: FTP Server
+    platforms: [Linux]
+    match:
+      vendors: ["pureftpd"]
+      products: ["pure-ftpd"]
+      keywords: ["pure-ftpd", "pureftpd"]
+      cpe_contains: ["pureftpd:pure-ftpd"]
+    prevalence_percent: 6
+    prevalence_metric: linux_ftp_server_share
+    confidence: high
+
+  - software: Cleo Harmony
+    vendor: Cleo
+    category: Managed File Transfer
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["cleo"]
+      products: ["harmony", "vltrader", "lexicom"]
+      keywords: ["cleo harmony", "cleo vltrader", "cleo managed file transfer"]
+      cpe_contains: ["cleo:harmony", "cleo:vltrader"]
+    prevalence_percent: 5
+    prevalence_metric: managed_file_transfer_share
+    confidence: high

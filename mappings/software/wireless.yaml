@@ -1,0 +1,195 @@
+software:
+  - software: Cisco Meraki MR
+    vendor: Cisco
+    category: Cloud-Managed Wireless AP
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["cisco", "meraki"]
+      products: ["meraki_mr", "meraki"]
+      keywords: ["meraki mr", "meraki access point", "meraki wireless"]
+      cpe_contains: ["cisco:meraki_mr"]
+    prevalence_percent: 18
+    prevalence_metric: enterprise_wireless_share
+    confidence: high
+
+  - software: Aruba Instant AP
+    vendor: HPE Aruba
+    category: Wireless Access Point
+    platforms: [Appliance]
+    match:
+      vendors: ["arubanetworks"]
+      products: ["arubaos", "instant", "aruba_instant"]
+      keywords: ["aruba instant ap", "aruba access point"]
+      cpe_contains: ["arubanetworks:arubaos", "arubanetworks:instant"]
+    prevalence_percent: 22
+    prevalence_metric: enterprise_wireless_share
+    confidence: high
+
+  - software: Ubiquiti UniFi AP
+    vendor: Ubiquiti
+    category: Wireless Access Point
+    platforms: [Appliance]
+    match:
+      vendors: ["ui", "ubiquiti"]
+      products: ["unifi_ap", "unifi", "unifi_access_point"]
+      keywords: ["ubiquiti unifi ap", "unifi access point"]
+      cpe_contains: ["ui:unifi_ap"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_wireless_share
+    confidence: high
+
+  - software: Ruckus Wireless
+    vendor: CommScope (Ruckus)
+    category: Wireless Access Point
+    platforms: [Appliance]
+    match:
+      vendors: ["ruckuswireless", "commscope"]
+      products: ["ruckus_ap", "unleashed", "zoneflex"]
+      keywords: ["ruckus wireless", "ruckus access point"]
+      cpe_contains: ["ruckuswireless:unleashed", "ruckuswireless:zoneflex"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_wireless_share
+    confidence: high
+
+  - software: Fortinet FortiAP
+    vendor: Fortinet
+    category: Wireless Access Point
+    platforms: [Appliance]
+    match:
+      vendors: ["fortinet"]
+      products: ["fortiap", "fortiap-s", "fortiap-w2"]
+      keywords: ["fortinet fortiap", "fortiap wireless"]
+      cpe_contains: ["fortinet:fortiap"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_wireless_share
+    confidence: high
+
+  - software: Extreme Networks ExtremeCloud
+    vendor: Extreme Networks
+    category: Cloud-Managed Wireless
+    platforms: [Cloud, Appliance]
+    match:
+      vendors: ["extremenetworks", "extreme_networks"]
+      products: ["extremecloud_iq", "extremecloud", "ap3000"]
+      keywords: ["extremecloud iq", "extreme networks wireless"]
+      cpe_contains: ["extremenetworks:extremecloud_iq"]
+    prevalence_percent: 4
+    prevalence_metric: enterprise_wireless_share
+    confidence: medium
+
+  - software: Juniper Mist AI
+    vendor: Juniper Networks
+    category: AI-Driven Wireless
+    platforms: [Cloud, Appliance]
+    match:
+      vendors: ["juniper", "juniper_networks", "mist"]
+      products: ["mist", "mist_access_point"]
+      keywords: ["juniper mist", "mist ai wireless"]
+      cpe_contains: ["juniper:mist"]
+    prevalence_percent: 6
+    prevalence_metric: enterprise_wireless_share
+    confidence: medium
+
+  - software: Cisco Catalyst Wi-Fi 6
+    vendor: Cisco
+    category: Wireless Access Point
+    platforms: [Appliance]
+    match:
+      vendors: ["cisco"]
+      products: ["catalyst_9100", "catalyst_9120", "catalyst_9130"]
+      keywords: ["cisco catalyst wi-fi", "cisco catalyst wireless"]
+      cpe_contains: ["cisco:catalyst_9100"]
+    prevalence_percent: 15
+    prevalence_metric: enterprise_wireless_share
+    confidence: high
+
+  - software: Cambium cnPilot
+    vendor: Cambium Networks
+    category: Wireless Access Point
+    platforms: [Appliance]
+    match:
+      vendors: ["cambiumnetworks", "cambium_networks"]
+      products: ["cnpilot", "cnpilot_e"]
+      keywords: ["cambium cnpilot", "cnpilot wireless"]
+      cpe_contains: ["cambiumnetworks:cnpilot"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_wireless_share
+    confidence: medium
+
+  - software: TP-Link Omada
+    vendor: TP-Link
+    category: SMB Wireless
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["tp-link"]
+      products: ["omada", "omada_controller", "eap"]
+      keywords: ["tp-link omada", "omada wireless"]
+      cpe_contains: ["tp-link:omada_controller", "tp-link:eap"]
+    prevalence_percent: 5
+    prevalence_metric: smb_wireless_share
+    confidence: medium
+
+  - software: EnGenius Cloud
+    vendor: EnGenius
+    category: Cloud-Managed Wireless
+    platforms: [Cloud, Appliance]
+    match:
+      vendors: ["engenius"]
+      products: ["engenius_cloud", "ecs", "ecw"]
+      keywords: ["engenius cloud wireless", "engenius access point"]
+      cpe_contains: ["engenius:cloud"]
+    prevalence_percent: 2
+    prevalence_metric: enterprise_wireless_share
+    confidence: low
+
+  - software: Cisco Wireless LAN Controller
+    vendor: Cisco
+    category: Wireless Controller
+    platforms: [Appliance]
+    match:
+      vendors: ["cisco"]
+      products: ["wireless_lan_controller", "wlc", "aireos"]
+      keywords: ["cisco wlc", "cisco wireless lan controller"]
+      cpe_contains: ["cisco:wireless_lan_controller_software"]
+    prevalence_percent: 20
+    prevalence_metric: wireless_controller_share
+    confidence: high
+
+  - software: HPE Aruba Central
+    vendor: HPE Aruba
+    category: Cloud Network Management
+    platforms: [Cloud]
+    match:
+      vendors: ["arubanetworks"]
+      products: ["aruba_central", "central"]
+      keywords: ["aruba central", "hpe aruba central"]
+      cpe_contains: ["arubanetworks:aruba_central"]
+    prevalence_percent: 15
+    prevalence_metric: wireless_management_share
+    confidence: high
+
+  - software: Aerohive
+    vendor: Extreme Networks (Aerohive)
+    category: Wireless Access Point
+    platforms: [Appliance]
+    match:
+      vendors: ["aerohive", "extremenetworks"]
+      products: ["hivemanager", "hiveos", "aerohive"]
+      keywords: ["aerohive wireless", "aerohive access point"]
+      cpe_contains: ["aerohive:hiveos"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_wireless_share
+    confidence: medium
+
+  - software: NETGEAR WAC
+    vendor: NETGEAR
+    category: SMB Wireless AP
+    platforms: [Appliance]
+    match:
+      vendors: ["netgear"]
+      products: ["wac510", "wac720", "wac740", "wac"]
+      keywords: ["netgear wac", "netgear wireless access point"]
+      cpe_contains: ["netgear:wac510", "netgear:wac720"]
+    prevalence_percent: 2
+    prevalence_metric: smb_wireless_share
+    confidence: low

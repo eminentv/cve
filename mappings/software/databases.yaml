@@ -1,0 +1,364 @@
+software:
+  - software: Microsoft SQL Server
+    vendor: Microsoft
+    category: Relational Database
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["microsoft"]
+      products: ["sql_server"]
+      keywords: ["microsoft sql server", "mssql"]
+      cpe_contains: ["microsoft:sql_server"]
+    prevalence_percent: 28
+    prevalence_metric: enterprise_database_market_share
+    confidence: high
+
+  - software: MySQL
+    vendor: Oracle
+    category: Relational Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["oracle", "mysql"]
+      products: ["mysql"]
+      keywords: ["mysql database", "mysql server"]
+      cpe_contains: ["oracle:mysql", "mysql:mysql"]
+    prevalence_percent: 39
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: PostgreSQL
+    vendor: PostgreSQL
+    category: Relational Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["postgresql"]
+      products: ["postgresql"]
+      keywords: ["postgresql", "postgres"]
+      cpe_contains: ["postgresql:postgresql"]
+    prevalence_percent: 28
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: Oracle Database
+    vendor: Oracle
+    category: Relational Database
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["oracle"]
+      products: ["database_server", "database"]
+      keywords: ["oracle database", "oracle db"]
+      cpe_contains: ["oracle:database_server"]
+    prevalence_percent: 22
+    prevalence_metric: enterprise_database_market_share
+    confidence: high
+
+  - software: MongoDB
+    vendor: MongoDB
+    category: Document Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["mongodb"]
+      products: ["mongodb"]
+      keywords: ["mongodb", "mongo database"]
+      cpe_contains: ["mongodb:mongodb"]
+    prevalence_percent: 25
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: Redis
+    vendor: Redis
+    category: In-Memory Data Store
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["redis"]
+      products: ["redis"]
+      keywords: ["redis server", "redis database"]
+      cpe_contains: ["redis:redis"]
+    prevalence_percent: 22
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: Elasticsearch
+    vendor: Elastic
+    category: Search Engine Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["elastic"]
+      products: ["elasticsearch"]
+      keywords: ["elasticsearch", "elastic search"]
+      cpe_contains: ["elastic:elasticsearch"]
+    prevalence_percent: 18
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: MariaDB
+    vendor: MariaDB
+    category: Relational Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["mariadb"]
+      products: ["mariadb"]
+      keywords: ["mariadb", "maria database"]
+      cpe_contains: ["mariadb:mariadb"]
+    prevalence_percent: 12
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: SQLite
+    vendor: SQLite
+    category: Embedded Database
+    platforms: [Windows, Linux, macOS, Android, iOS]
+    match:
+      vendors: ["sqlite"]
+      products: ["sqlite"]
+      keywords: ["sqlite", "sqlite3"]
+      cpe_contains: ["sqlite:sqlite"]
+    prevalence_percent: 35
+    prevalence_metric: embedded_database_share
+    confidence: high
+
+  - software: Apache CouchDB
+    vendor: Apache Software Foundation
+    category: Document Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["apache"]
+      products: ["couchdb"]
+      keywords: ["apache couchdb", "couchdb"]
+      cpe_contains: ["apache:couchdb"]
+    prevalence_percent: 2
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: Apache Cassandra
+    vendor: Apache Software Foundation
+    category: Wide-Column Database
+    platforms: [Linux]
+    match:
+      vendors: ["apache"]
+      products: ["cassandra"]
+      keywords: ["apache cassandra", "cassandra database"]
+      cpe_contains: ["apache:cassandra"]
+    prevalence_percent: 5
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: Amazon DynamoDB
+    vendor: Amazon
+    category: NoSQL Database
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["dynamodb"]
+      keywords: ["amazon dynamodb", "aws dynamodb"]
+      cpe_contains: ["amazon:dynamodb"]
+    prevalence_percent: 10
+    prevalence_metric: cloud_database_market_share
+    confidence: medium
+
+  - software: Azure Cosmos DB
+    vendor: Microsoft
+    category: Multi-Model Database
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure_cosmos_db"]
+      keywords: ["azure cosmos db", "cosmos database"]
+      cpe_contains: ["microsoft:azure_cosmos_db"]
+    prevalence_percent: 6
+    prevalence_metric: cloud_database_market_share
+    confidence: medium
+
+  - software: Google Cloud Spanner
+    vendor: Google
+    category: Distributed Relational Database
+    platforms: [Cloud]
+    match:
+      vendors: ["google"]
+      products: ["cloud_spanner"]
+      keywords: ["google cloud spanner", "cloud spanner"]
+      cpe_contains: ["google:cloud_spanner"]
+    prevalence_percent: 3
+    prevalence_metric: cloud_database_market_share
+    confidence: medium
+
+  - software: IBM Db2
+    vendor: IBM
+    category: Relational Database
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["ibm"]
+      products: ["db2"]
+      keywords: ["ibm db2", "db2 database"]
+      cpe_contains: ["ibm:db2"]
+    prevalence_percent: 5
+    prevalence_metric: enterprise_database_market_share
+    confidence: high
+
+  - software: SAP HANA
+    vendor: SAP
+    category: In-Memory Database
+    platforms: [Linux]
+    match:
+      vendors: ["sap"]
+      products: ["hana"]
+      keywords: ["sap hana", "hana database"]
+      cpe_contains: ["sap:hana"]
+    prevalence_percent: 6
+    prevalence_metric: enterprise_database_market_share
+    confidence: high
+
+  - software: CockroachDB
+    vendor: Cockroach Labs
+    category: Distributed SQL Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["cockroachlabs"]
+      products: ["cockroachdb"]
+      keywords: ["cockroachdb", "cockroach database"]
+      cpe_contains: ["cockroachlabs:cockroachdb"]
+    prevalence_percent: 2
+    prevalence_metric: database_popularity_share
+    confidence: medium
+
+  - software: InfluxDB
+    vendor: InfluxData
+    category: Time Series Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["influxdata"]
+      products: ["influxdb"]
+      keywords: ["influxdb", "influx database"]
+      cpe_contains: ["influxdata:influxdb"]
+    prevalence_percent: 5
+    prevalence_metric: time_series_database_share
+    confidence: high
+
+  - software: TimescaleDB
+    vendor: Timescale
+    category: Time Series Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["timescale"]
+      products: ["timescaledb"]
+      keywords: ["timescaledb", "timescale database"]
+      cpe_contains: ["timescale:timescaledb"]
+    prevalence_percent: 3
+    prevalence_metric: time_series_database_share
+    confidence: medium
+
+  - software: Neo4j
+    vendor: Neo4j
+    category: Graph Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["neo4j"]
+      products: ["neo4j"]
+      keywords: ["neo4j", "neo4j database"]
+      cpe_contains: ["neo4j:neo4j"]
+    prevalence_percent: 4
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: Couchbase
+    vendor: Couchbase
+    category: Document Database
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["couchbase"]
+      products: ["couchbase_server"]
+      keywords: ["couchbase", "couchbase server"]
+      cpe_contains: ["couchbase:couchbase_server"]
+    prevalence_percent: 2
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: Apache HBase
+    vendor: Apache Software Foundation
+    category: Wide-Column Database
+    platforms: [Linux]
+    match:
+      vendors: ["apache"]
+      products: ["hbase"]
+      keywords: ["apache hbase", "hbase"]
+      cpe_contains: ["apache:hbase"]
+    prevalence_percent: 3
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: ClickHouse
+    vendor: ClickHouse
+    category: Column-Oriented Database
+    platforms: [Linux, macOS]
+    match:
+      vendors: ["clickhouse"]
+      products: ["clickhouse"]
+      keywords: ["clickhouse", "clickhouse database"]
+      cpe_contains: ["clickhouse:clickhouse"]
+    prevalence_percent: 4
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: Percona Server
+    vendor: Percona
+    category: Relational Database
+    platforms: [Linux]
+    match:
+      vendors: ["percona"]
+      products: ["percona_server", "percona_server_for_mysql", "xtradb_cluster"]
+      keywords: ["percona server", "percona mysql"]
+      cpe_contains: ["percona:percona_server"]
+    prevalence_percent: 4
+    prevalence_metric: database_popularity_share
+    confidence: high
+
+  - software: Amazon Aurora
+    vendor: Amazon
+    category: Cloud Relational Database
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["aurora"]
+      keywords: ["amazon aurora", "aws aurora"]
+      cpe_contains: ["amazon:aurora"]
+    prevalence_percent: 8
+    prevalence_metric: cloud_database_market_share
+    confidence: medium
+
+  - software: Azure SQL Database
+    vendor: Microsoft
+    category: Cloud Relational Database
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure_sql_database"]
+      keywords: ["azure sql database", "azure sql"]
+      cpe_contains: ["microsoft:azure_sql_database"]
+    prevalence_percent: 7
+    prevalence_metric: cloud_database_market_share
+    confidence: medium
+
+  - software: Memcached
+    vendor: Memcached
+    category: In-Memory Cache
+    platforms: [Linux, macOS]
+    match:
+      vendors: ["memcached"]
+      products: ["memcached"]
+      keywords: ["memcached", "memcache"]
+      cpe_contains: ["memcached:memcached"]
+    prevalence_percent: 10
+    prevalence_metric: caching_layer_share
+    confidence: high
+
+  - software: etcd
+    vendor: etcd
+    category: Distributed Key-Value Store
+    platforms: [Linux, macOS]
+    match:
+      vendors: ["etcd"]
+      products: ["etcd"]
+      keywords: ["etcd", "etcd database"]
+      cpe_contains: ["etcd:etcd"]
+    prevalence_percent: 15
+    prevalence_metric: kubernetes_component_share
+    confidence: high

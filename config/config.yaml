@@ -1,0 +1,52 @@
+service:
+  poll_interval_seconds: 300
+  http_timeout_seconds: 30
+  max_concurrency: 8
+  log_level: info
+
+feeds:
+  nvd:
+    enabled: true
+    api_base: "https://services.nvd.nist.gov/rest/json/cves/2.0"
+    page_size: 200
+    api_key_env: "NVD_API_KEY"
+    first_run_lookback_days: 7
+  cisa_kev:
+    enabled: true
+    url: "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+  rss:
+    - name: "ZDI Published"
+      url: "https://www.zerodayinitiative.com/rss/published/"
+      enabled: true
+    - name: "ZDI Upcoming"
+      url: "https://www.zerodayinitiative.com/rss/upcoming/"
+      enabled: true
+
+mappings:
+  root_dir: "mappings"
+  recursive: true
+  software_dir: "software"
+  customers_dir: "customers"
+  duplicate_policy: "allow"
+
+alerts:
+  min_cvss_auto_alert: 9.3      # CVEs at/above this CVSS auto-send to all customers
+
+state:
+  backend: "duckdb"
+  duckdb_path: "state/state.duckdb"
+  parquet_path: "state/seen_cves.parquet"
+  suppression_hours: 24
+
+output:
+  webhook:
+    enabled: true
+    url_env: "WEBHOOK_URL"
+    mode: "batch"
+    batch_max_items: 50
+    hmac:
+      enabled: false
+      secret_env: "WEBHOOK_HMAC_SECRET"
+  parquet:
+    enabled: true
+    out_dir: "out"

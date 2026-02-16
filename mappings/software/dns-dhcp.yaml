@@ -1,0 +1,130 @@
+software:
+  - software: ISC BIND
+    vendor: Internet Systems Consortium
+    category: DNS Server
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["isc"]
+      products: ["bind"]
+      keywords: ["isc bind", "bind dns", "bind9", "named"]
+      cpe_contains: ["isc:bind"]
+    prevalence_percent: 35
+    prevalence_metric: dns_server_market_share
+    confidence: high
+
+  - software: Microsoft DNS Server
+    vendor: Microsoft
+    category: DNS Server
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["windows_server_dns", "dns_server"]
+      keywords: ["microsoft dns server", "windows dns", "active directory dns"]
+      cpe_contains: ["microsoft:windows_server"]
+    prevalence_percent: 30
+    prevalence_metric: enterprise_dns_market_share
+    confidence: high
+
+  - software: Infoblox NIOS
+    vendor: Infoblox
+    category: DDI (DNS/DHCP/IPAM)
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["infoblox"]
+      products: ["nios", "infoblox_nios"]
+      keywords: ["infoblox nios", "infoblox ddi", "infoblox dns"]
+      cpe_contains: ["infoblox:nios"]
+    prevalence_percent: 20
+    prevalence_metric: enterprise_ddi_market_share
+    confidence: high
+
+  - software: BlueCat Address Manager
+    vendor: BlueCat
+    category: DDI (DNS/DHCP/IPAM)
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["bluecat"]
+      products: ["address_manager", "bluecat_address_manager"]
+      keywords: ["bluecat address manager", "bluecat dns", "bluecat ddi"]
+      cpe_contains: ["bluecat:address_manager"]
+    prevalence_percent: 8
+    prevalence_metric: enterprise_ddi_market_share
+    confidence: medium
+
+  - software: PowerDNS
+    vendor: PowerDNS
+    category: DNS Server
+    platforms: [Linux]
+    match:
+      vendors: ["powerdns"]
+      products: ["authoritative_server", "recursor"]
+      keywords: ["powerdns", "power dns", "powerdns authoritative"]
+      cpe_contains: ["powerdns:authoritative_server", "powerdns:recursor"]
+    prevalence_percent: 5
+    prevalence_metric: dns_server_market_share
+    confidence: high
+
+  - software: Cloudflare DNS
+    vendor: Cloudflare
+    category: Managed DNS Service
+    platforms: [Cloud]
+    match:
+      vendors: ["cloudflare"]
+      products: ["dns"]
+      keywords: ["cloudflare dns", "cloudflare authoritative dns"]
+      cpe_contains: ["cloudflare:dns"]
+    prevalence_percent: 15
+    prevalence_metric: managed_dns_market_share
+    confidence: medium
+
+  - software: Unbound
+    vendor: NLnet Labs
+    category: DNS Resolver
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["nlnetlabs"]
+      products: ["unbound"]
+      keywords: ["unbound dns", "unbound resolver", "nlnet unbound"]
+      cpe_contains: ["nlnetlabs:unbound"]
+    prevalence_percent: 8
+    prevalence_metric: dns_resolver_market_share
+    confidence: high
+
+  - software: dnsmasq
+    vendor: dnsmasq
+    category: DNS/DHCP Server
+    platforms: [Linux]
+    match:
+      vendors: ["thekelleys"]
+      products: ["dnsmasq"]
+      keywords: ["dnsmasq", "dns masq"]
+      cpe_contains: ["thekelleys:dnsmasq"]
+    prevalence_percent: 12
+    prevalence_metric: lightweight_dns_market_share
+    confidence: high
+
+  - software: Technitium DNS
+    vendor: Technitium
+    category: DNS Server
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["technitium"]
+      products: ["dns_server"]
+      keywords: ["technitium dns", "technitium dns server"]
+      cpe_contains: ["technitium:dns_server"]
+    prevalence_percent: 2
+    prevalence_metric: dns_server_market_share
+    confidence: medium
+
+  - software: Men & Mice
+    vendor: Men & Mice
+    category: DDI (DNS/DHCP/IPAM)
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["menandmice"]
+      products: ["micetro", "men_and_mice_suite"]
+      keywords: ["men and mice", "micetro", "men mice ddi"]
+      cpe_contains: ["menandmice:micetro"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_ddi_market_share
+    confidence: medium

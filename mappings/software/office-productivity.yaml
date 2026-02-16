@@ -1,0 +1,216 @@
+software:
+  - software: "Microsoft Office 365"
+    vendor: "Microsoft"
+    category: "Office Suite"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["microsoft"]
+      products: ["office", "office_365", "365_apps", "microsoft_365_apps"]
+      keywords: ["microsoft 365", "office 365", "m365 apps"]
+      cpe_contains: ["microsoft:office", "microsoft:365_apps"]
+    prevalence_percent: 75
+    confidence: "high"
+
+  - software: "Microsoft Word"
+    vendor: "Microsoft"
+    category: "Word Processor"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["microsoft"]
+      products: ["word", "microsoft_word"]
+      keywords: ["microsoft word"]
+      cpe_contains: ["microsoft:word"]
+    prevalence_percent: 70
+    confidence: "high"
+
+  - software: "Microsoft Excel"
+    vendor: "Microsoft"
+    category: "Spreadsheet"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["microsoft"]
+      products: ["excel", "microsoft_excel"]
+      keywords: ["microsoft excel"]
+      cpe_contains: ["microsoft:excel"]
+    prevalence_percent: 70
+    confidence: "high"
+
+  - software: "Microsoft PowerPoint"
+    vendor: "Microsoft"
+    category: "Presentation"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["microsoft"]
+      products: ["powerpoint", "microsoft_powerpoint"]
+      keywords: ["microsoft powerpoint"]
+      cpe_contains: ["microsoft:powerpoint"]
+    prevalence_percent: 60
+    confidence: "high"
+
+  - software: "Microsoft Outlook"
+    vendor: "Microsoft"
+    category: "Email Client"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["microsoft"]
+      products: ["outlook", "microsoft_outlook"]
+      keywords: ["microsoft outlook"]
+      cpe_contains: ["microsoft:outlook"]
+    prevalence_percent: 60
+    confidence: "high"
+
+  - software: "Microsoft Access"
+    vendor: "Microsoft"
+    category: "Database"
+    platforms: ["Windows"]
+    match:
+      vendors: ["microsoft"]
+      products: ["access", "microsoft_access"]
+      keywords: ["microsoft access"]
+      cpe_contains: ["microsoft:access"]
+    prevalence_percent: 15
+    confidence: "high"
+
+  - software: "Microsoft OneNote"
+    vendor: "Microsoft"
+    category: "Note Taking"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["microsoft"]
+      products: ["onenote", "microsoft_onenote"]
+      keywords: ["microsoft onenote"]
+      cpe_contains: ["microsoft:onenote"]
+    prevalence_percent: 25
+    confidence: "high"
+
+  - software: "LibreOffice"
+    vendor: "The Document Foundation"
+    category: "Office Suite"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["libreoffice", "the_document_foundation"]
+      products: ["libreoffice"]
+      keywords: ["libreoffice"]
+      cpe_contains: ["libreoffice:libreoffice"]
+    prevalence_percent: 10
+    confidence: "high"
+
+  - software: "Apache OpenOffice"
+    vendor: "Apache Software Foundation"
+    category: "Office Suite"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["apache"]
+      products: ["openoffice", "open_office"]
+      keywords: ["apache openoffice", "openoffice"]
+      cpe_contains: ["apache:openoffice"]
+    prevalence_percent: 3
+    confidence: "high"
+
+  - software: "Google Docs"
+    vendor: "Google"
+    category: "Office Suite"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["google"]
+      products: ["workspace", "google_docs", "google_workspace"]
+      keywords: ["google docs", "google workspace", "google sheets", "google slides"]
+      cpe_contains: ["google:workspace"]
+    prevalence_percent: 40
+    confidence: "medium"
+
+  - software: "Apple iWork"
+    vendor: "Apple"
+    category: "Office Suite"
+    platforms: ["macOS", "iOS"]
+    match:
+      vendors: ["apple"]
+      products: ["pages", "numbers", "keynote", "iwork"]
+      keywords: ["apple pages", "apple numbers", "apple keynote", "iwork"]
+      cpe_contains: ["apple:pages", "apple:numbers", "apple:keynote"]
+    prevalence_percent: 10
+    confidence: "medium"
+
+  - software: "WPS Office"
+    vendor: "Kingsoft"
+    category: "Office Suite"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["kingsoft"]
+      products: ["wps_office"]
+      keywords: ["wps office", "kingsoft office"]
+      cpe_contains: ["kingsoft:wps_office"]
+    prevalence_percent: 8
+    confidence: "medium"
+
+  - software: "Adobe Acrobat Pro"
+    vendor: "Adobe"
+    category: "PDF Editor"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["adobe"]
+      products: ["acrobat", "acrobat_pro", "acrobat_dc"]
+      keywords: ["adobe acrobat pro", "acrobat pro"]
+      cpe_contains: ["adobe:acrobat"]
+    prevalence_percent: 35
+    confidence: "high"
+
+  - software: "Adobe Acrobat Reader"
+    vendor: "Adobe"
+    category: "PDF Reader"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["adobe"]
+      products: ["acrobat_reader", "acrobat_reader_dc"]
+      keywords: ["adobe acrobat reader", "acrobat reader"]
+      cpe_contains: ["adobe:acrobat_reader", "adobe:acrobat_reader_dc"]
+    prevalence_percent: 55
+    confidence: "high"
+
+  - software: "Foxit PDF Reader"
+    vendor: "Foxit"
+    category: "PDF Reader"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["foxit"]
+      products: ["pdf_reader", "foxit_reader", "foxit_pdf_reader"]
+      keywords: ["foxit reader", "foxit pdf reader"]
+      cpe_contains: ["foxit:pdf_reader", "foxit:foxit_reader"]
+    prevalence_percent: 10
+    confidence: "high"
+
+  - software: "Foxit PDF Editor"
+    vendor: "Foxit"
+    category: "PDF Editor"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["foxit"]
+      products: ["pdf_editor", "foxit_pdf_editor", "phantompdf"]
+      keywords: ["foxit pdf editor", "foxit phantompdf"]
+      cpe_contains: ["foxit:pdf_editor", "foxit:phantompdf"]
+    prevalence_percent: 5
+    confidence: "high"
+
+  - software: "Nitro PDF"
+    vendor: "Nitro Software"
+    category: "PDF Editor"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["nitro_software", "gonitro"]
+      products: ["nitro_pdf", "nitro_pro", "nitro_pdf_pro"]
+      keywords: ["nitro pdf", "nitro pro"]
+      cpe_contains: ["gonitro:nitro_pro", "nitro_software:nitro_pdf"]
+    prevalence_percent: 4
+    confidence: "medium"
+
+  - software: "Sumatra PDF"
+    vendor: "Krzysztof Kowalczyk"
+    category: "PDF Reader"
+    platforms: ["Windows"]
+    match:
+      vendors: ["sumatrapdfreader"]
+      products: ["sumatrapdf", "sumatra_pdf"]
+      keywords: ["sumatra pdf", "sumatrapdf"]
+      cpe_contains: ["sumatrapdfreader:sumatrapdf"]
+    prevalence_percent: 2
+    confidence: "medium"

@@ -1,0 +1,22 @@
+{
+  "cve_id": "CVE-2026-0042",
+  "name": "Google | Chrome",
+  "summary": "Use-after-free vulnerability in the V8 JavaScript engine in Google Chrome before 133.0.6943.98 allows remote attackers to execute arbitrary code via a crafted HTML page.",
+  "cvss": 8.8,
+  "severity": "HIGH",
+  "known_exploited": false,
+  "action": "Apply vendor patch at earliest opportunity.",
+  "alert_type": "customer",
+  "matched_software": "Google Chrome",
+  "category": "Web Browser",
+  "platforms": "Windows, macOS",
+  "match_score": 11,
+  "match_signals": "vendor_match, product_match, cpe_match",
+  "customer_id": "acme-financial",
+  "customer_name": "Acme Financial",
+  "exposure": "endpoint",
+  "criticality": "high",
+  "priority_score": 73,
+  "priority_band": "high",
+  "sources": "NVD"
+}

@@ -1,0 +1,96 @@
+software:
+  - software: "7-Zip"
+    vendor: "Igor Pavlov"
+    category: "File Compression"
+    platforms: ["Windows", "Linux"]
+    match:
+      vendors: ["7-zip", "igor_pavlov"]
+      products: ["7-zip", "7zip", "p7zip"]
+      keywords: ["7-zip", "7zip archiver"]
+      cpe_contains: ["7-zip:7-zip", "igor_pavlov:7-zip"]
+    prevalence_percent: 45
+    confidence: "high"
+
+  - software: "WinRAR"
+    vendor: "RARLAB"
+    category: "File Compression"
+    platforms: ["Windows"]
+    match:
+      vendors: ["rarlab"]
+      products: ["winrar"]
+      keywords: ["winrar archiver"]
+      cpe_contains: ["rarlab:winrar"]
+    prevalence_percent: 40
+    confidence: "high"
+
+  - software: "WinZip"
+    vendor: "Corel"
+    category: "File Compression"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["corel", "winzip"]
+      products: ["winzip"]
+      keywords: ["winzip archiver"]
+      cpe_contains: ["winzip:winzip", "corel:winzip"]
+    prevalence_percent: 15
+    confidence: "high"
+
+  - software: "PeaZip"
+    vendor: "PeaZip Project"
+    category: "File Compression"
+    platforms: ["Windows", "Linux"]
+    match:
+      vendors: ["peazip"]
+      products: ["peazip"]
+      keywords: ["peazip archiver"]
+      cpe_contains: ["peazip:peazip"]
+    prevalence_percent: 3
+    confidence: "medium"
+
+  - software: "Bandizip"
+    vendor: "Bandisoft"
+    category: "File Compression"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["bandisoft"]
+      products: ["bandizip"]
+      keywords: ["bandizip archiver"]
+      cpe_contains: ["bandisoft:bandizip"]
+    prevalence_percent: 3
+    confidence: "medium"
+
+  - software: "The Unarchiver"
+    vendor: "MacPaw"
+    category: "File Compression"
+    platforms: ["macOS"]
+    match:
+      vendors: ["macpaw"]
+      products: ["the_unarchiver", "unarchiver"]
+      keywords: ["the unarchiver", "macpaw unarchiver"]
+      cpe_contains: ["macpaw:the_unarchiver"]
+    prevalence_percent: 20
+    confidence: "medium"
+
+  - software: "gzip"
+    vendor: "GNU Project"
+    category: "File Compression"
+    platforms: ["Linux", "macOS"]
+    match:
+      vendors: ["gnu"]
+      products: ["gzip"]
+      keywords: ["gnu gzip"]
+      cpe_contains: ["gnu:gzip"]
+    prevalence_percent: 70
+    confidence: "high"
+
+  - software: "bzip2"
+    vendor: "Julian Seward"
+    category: "File Compression"
+    platforms: ["Linux", "macOS"]
+    match:
+      vendors: ["bzip", "bzip2"]
+      products: ["bzip2", "lbzip2"]
+      keywords: ["bzip2 compression", "lbzip2"]
+      cpe_contains: ["bzip:bzip2"]
+    prevalence_percent: 35
+    confidence: "high"

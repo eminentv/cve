@@ -1,0 +1,156 @@
+software:
+  - software: RabbitMQ
+    vendor: VMware
+    category: Message Broker
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["pivotal_software", "vmware"]
+      products: ["rabbitmq"]
+      keywords: ["rabbitmq", "rabbit mq"]
+      cpe_contains: ["pivotal_software:rabbitmq", "vmware:rabbitmq"]
+    prevalence_percent: 28
+    prevalence_metric: message_broker_market_share
+    confidence: high
+
+  - software: Apache Kafka
+    vendor: Apache Software Foundation
+    category: Event Streaming Platform
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["apache"]
+      products: ["kafka"]
+      keywords: ["apache kafka", "kafka streaming"]
+      cpe_contains: ["apache:kafka"]
+    prevalence_percent: 35
+    prevalence_metric: message_broker_market_share
+    confidence: high
+
+  - software: Apache ActiveMQ
+    vendor: Apache Software Foundation
+    category: Message Broker
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["apache"]
+      products: ["activemq", "activemq_artemis"]
+      keywords: ["apache activemq", "activemq artemis"]
+      cpe_contains: ["apache:activemq", "apache:activemq_artemis"]
+    prevalence_percent: 10
+    prevalence_metric: message_broker_market_share
+    confidence: high
+
+  - software: Redis Pub/Sub
+    vendor: Redis
+    category: In-Memory Message Broker
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["redis"]
+      products: ["redis"]
+      keywords: ["redis pub/sub", "redis messaging"]
+      cpe_contains: ["redis:redis"]
+    prevalence_percent: 18
+    prevalence_metric: message_broker_market_share
+    confidence: medium
+
+  - software: NATS
+    vendor: Synadia
+    category: Message Broker
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["nats"]
+      products: ["nats_server", "nats_streaming_server"]
+      keywords: ["nats messaging", "nats server"]
+      cpe_contains: ["nats:nats_server", "nats:nats_streaming_server"]
+    prevalence_percent: 5
+    prevalence_metric: message_broker_market_share
+    confidence: medium
+
+  - software: Amazon SQS
+    vendor: Amazon
+    category: Cloud Message Queue
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["simple_queue_service"]
+      keywords: ["amazon sqs", "aws sqs", "simple queue service"]
+      cpe_contains: ["amazon:simple_queue_service"]
+    prevalence_percent: 20
+    prevalence_metric: cloud_message_queue_share
+    confidence: medium
+
+  - software: Azure Service Bus
+    vendor: Microsoft
+    category: Cloud Message Broker
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure_service_bus"]
+      keywords: ["azure service bus", "microsoft service bus"]
+      cpe_contains: ["microsoft:azure_service_bus"]
+    prevalence_percent: 12
+    prevalence_metric: cloud_message_queue_share
+    confidence: medium
+
+  - software: Google Cloud Pub/Sub
+    vendor: Google
+    category: Cloud Message Service
+    platforms: [Cloud]
+    match:
+      vendors: ["google"]
+      products: ["cloud_pub\\/sub"]
+      keywords: ["google cloud pub/sub", "gcp pub/sub"]
+      cpe_contains: ["google:cloud_pub\\/sub"]
+    prevalence_percent: 8
+    prevalence_metric: cloud_message_queue_share
+    confidence: medium
+
+  - software: Apache Pulsar
+    vendor: Apache Software Foundation
+    category: Distributed Messaging
+    platforms: [Linux]
+    match:
+      vendors: ["apache"]
+      products: ["pulsar"]
+      keywords: ["apache pulsar", "pulsar messaging"]
+      cpe_contains: ["apache:pulsar"]
+    prevalence_percent: 4
+    prevalence_metric: message_broker_market_share
+    confidence: high
+
+  - software: ZeroMQ
+    vendor: ZeroMQ
+    category: Messaging Library
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["zeromq"]
+      products: ["libzmq", "zeromq"]
+      keywords: ["zeromq", "zmq", "0mq"]
+      cpe_contains: ["zeromq:libzmq"]
+    prevalence_percent: 6
+    prevalence_metric: message_broker_market_share
+    confidence: medium
+
+  - software: IBM MQ
+    vendor: IBM
+    category: Enterprise Message Queue
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["ibm"]
+      products: ["mq", "websphere_mq"]
+      keywords: ["ibm mq", "websphere mq"]
+      cpe_contains: ["ibm:mq", "ibm:websphere_mq"]
+    prevalence_percent: 12
+    prevalence_metric: enterprise_message_queue_share
+    confidence: high
+
+  - software: Eclipse Mosquitto
+    vendor: Eclipse Foundation
+    category: MQTT Broker
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["eclipse"]
+      products: ["mosquitto"]
+      keywords: ["eclipse mosquitto", "mosquitto mqtt"]
+      cpe_contains: ["eclipse:mosquitto"]
+    prevalence_percent: 20
+    prevalence_metric: mqtt_broker_share
+    confidence: high

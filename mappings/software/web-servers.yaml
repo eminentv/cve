@@ -1,0 +1,195 @@
+software:
+  - software: Microsoft IIS
+    vendor: Microsoft
+    category: Web Server
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["internet_information_services", "internet_information_server", "iis"]
+      keywords: ["microsoft iis", "internet information services"]
+      cpe_contains: ["microsoft:internet_information_services", "microsoft:internet_information_server"]
+    prevalence_percent: 12
+    prevalence_metric: web_server_market_share
+    confidence: high
+
+  - software: Apache HTTP Server
+    vendor: Apache Software Foundation
+    category: Web Server
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["apache"]
+      products: ["http_server"]
+      keywords: ["apache http server", "apache httpd", "apache web server"]
+      cpe_contains: ["apache:http_server"]
+    prevalence_percent: 31
+    prevalence_metric: web_server_market_share
+    confidence: high
+
+  - software: Nginx
+    vendor: F5 Networks
+    category: Web Server
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["f5", "nginx"]
+      products: ["nginx"]
+      keywords: ["nginx web server", "nginx"]
+      cpe_contains: ["f5:nginx", "nginx:nginx"]
+    prevalence_percent: 34
+    prevalence_metric: web_server_market_share
+    confidence: high
+
+  - software: Apache Tomcat
+    vendor: Apache Software Foundation
+    category: Application Server
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["apache"]
+      products: ["tomcat"]
+      keywords: ["apache tomcat", "tomcat server"]
+      cpe_contains: ["apache:tomcat"]
+    prevalence_percent: 25
+    prevalence_metric: java_application_server_share
+    confidence: high
+
+  - software: LiteSpeed Web Server
+    vendor: LiteSpeed Technologies
+    category: Web Server
+    platforms: [Linux]
+    match:
+      vendors: ["litespeedtech"]
+      products: ["litespeed_web_server", "openlitespeed"]
+      keywords: ["litespeed web server", "openlitespeed"]
+      cpe_contains: ["litespeedtech:litespeed_web_server", "litespeedtech:openlitespeed"]
+    prevalence_percent: 12
+    prevalence_metric: web_server_market_share
+    confidence: high
+
+  - software: Caddy
+    vendor: Caddy
+    category: Web Server
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["caddyserver"]
+      products: ["caddy"]
+      keywords: ["caddy web server", "caddy server"]
+      cpe_contains: ["caddyserver:caddy"]
+    prevalence_percent: 2
+    prevalence_metric: web_server_market_share
+    confidence: medium
+
+  - software: Gunicorn
+    vendor: Gunicorn
+    category: WSGI Application Server
+    platforms: [Linux, macOS]
+    match:
+      vendors: ["gunicorn"]
+      products: ["gunicorn"]
+      keywords: ["gunicorn", "green unicorn"]
+      cpe_contains: ["gunicorn:gunicorn"]
+    prevalence_percent: 8
+    prevalence_metric: python_application_server_share
+    confidence: medium
+
+  - software: uWSGI
+    vendor: uWSGI
+    category: WSGI Application Server
+    platforms: [Linux, macOS]
+    match:
+      vendors: ["unbit"]
+      products: ["uwsgi"]
+      keywords: ["uwsgi"]
+      cpe_contains: ["unbit:uwsgi"]
+    prevalence_percent: 5
+    prevalence_metric: python_application_server_share
+    confidence: medium
+
+  - software: OpenResty
+    vendor: OpenResty
+    category: Web Platform
+    platforms: [Linux, macOS]
+    match:
+      vendors: ["openresty"]
+      products: ["openresty"]
+      keywords: ["openresty", "open resty"]
+      cpe_contains: ["openresty:openresty"]
+    prevalence_percent: 3
+    prevalence_metric: web_server_market_share
+    confidence: medium
+
+  - software: Microsoft ASP.NET
+    vendor: Microsoft
+    category: Web Application Framework
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["microsoft"]
+      products: ["asp.net_core", "asp.net", ".net"]
+      keywords: ["asp.net", "asp.net core", "microsoft asp"]
+      cpe_contains: ["microsoft:asp.net_core", "microsoft:asp.net"]
+    prevalence_percent: 18
+    prevalence_metric: web_framework_market_share
+    confidence: high
+
+  - software: Oracle WebLogic Server
+    vendor: Oracle
+    category: Application Server
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["oracle"]
+      products: ["weblogic_server", "weblogic"]
+      keywords: ["oracle weblogic", "weblogic server"]
+      cpe_contains: ["oracle:weblogic_server"]
+    prevalence_percent: 10
+    prevalence_metric: java_application_server_share
+    confidence: high
+
+  - software: IBM WebSphere Application Server
+    vendor: IBM
+    category: Application Server
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["ibm"]
+      products: ["websphere_application_server"]
+      keywords: ["ibm websphere", "websphere application server"]
+      cpe_contains: ["ibm:websphere_application_server"]
+    prevalence_percent: 8
+    prevalence_metric: java_application_server_share
+    confidence: high
+
+  - software: Red Hat JBoss EAP
+    vendor: Red Hat
+    category: Application Server
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["redhat"]
+      products: ["jboss_enterprise_application_platform", "wildfly"]
+      keywords: ["jboss eap", "red hat jboss", "wildfly"]
+      cpe_contains: ["redhat:jboss_enterprise_application_platform"]
+    prevalence_percent: 7
+    prevalence_metric: java_application_server_share
+    confidence: high
+
+  - software: Eclipse Jetty
+    vendor: Eclipse Foundation
+    category: Application Server
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["eclipse"]
+      products: ["jetty"]
+      keywords: ["eclipse jetty", "jetty server"]
+      cpe_contains: ["eclipse:jetty"]
+    prevalence_percent: 6
+    prevalence_metric: java_application_server_share
+    confidence: high
+
+  - software: Lighttpd
+    vendor: Lighttpd
+    category: Web Server
+    platforms: [Linux, macOS]
+    match:
+      vendors: ["lighttpd"]
+      products: ["lighttpd"]
+      keywords: ["lighttpd", "lighty"]
+      cpe_contains: ["lighttpd:lighttpd"]
+    prevalence_percent: 1
+    prevalence_metric: web_server_market_share
+    confidence: high

@@ -1,0 +1,156 @@
+software:
+  - software: HashiCorp Terraform
+    vendor: HashiCorp
+    category: Infrastructure as Code
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["hashicorp"]
+      products: ["terraform"]
+      keywords: ["hashicorp terraform", "terraform"]
+      cpe_contains: ["hashicorp:terraform"]
+    prevalence_percent: 55
+    prevalence_metric: iac_tool_adoption
+    confidence: high
+
+  - software: Ansible
+    vendor: Red Hat
+    category: Configuration Management
+    platforms: [Linux, macOS]
+    match:
+      vendors: ["redhat"]
+      products: ["ansible"]
+      keywords: ["ansible", "red hat ansible"]
+      cpe_contains: ["redhat:ansible"]
+    prevalence_percent: 48
+    prevalence_metric: iac_tool_adoption
+    confidence: high
+
+  - software: Puppet
+    vendor: Puppet
+    category: Configuration Management
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["puppet"]
+      products: ["puppet", "puppet_enterprise"]
+      keywords: ["puppet", "puppet enterprise"]
+      cpe_contains: ["puppet:puppet"]
+    prevalence_percent: 18
+    prevalence_metric: configuration_management_share
+    confidence: high
+
+  - software: Chef
+    vendor: Progress Software
+    category: Configuration Management
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["chef", "progress"]
+      products: ["chef", "chef_infra"]
+      keywords: ["chef", "chef infra"]
+      cpe_contains: ["chef:chef"]
+    prevalence_percent: 12
+    prevalence_metric: configuration_management_share
+    confidence: high
+
+  - software: SaltStack
+    vendor: VMware
+    category: Configuration Management
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["saltstack", "vmware"]
+      products: ["salt", "saltstack"]
+      keywords: ["saltstack", "salt"]
+      cpe_contains: ["saltstack:salt"]
+    prevalence_percent: 8
+    prevalence_metric: configuration_management_share
+    confidence: high
+
+  - software: Pulumi
+    vendor: Pulumi
+    category: Infrastructure as Code
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["pulumi"]
+      products: ["pulumi"]
+      keywords: ["pulumi"]
+      cpe_contains: ["pulumi:pulumi"]
+    prevalence_percent: 8
+    prevalence_metric: iac_tool_adoption
+    confidence: medium
+
+  - software: AWS CloudFormation
+    vendor: Amazon
+    category: Infrastructure as Code
+    platforms: [Cloud]
+    match:
+      vendors: ["amazon"]
+      products: ["cloudformation"]
+      keywords: ["aws cloudformation", "cloudformation"]
+      cpe_contains: ["amazon:cloudformation"]
+    prevalence_percent: 30
+    prevalence_metric: cloud_iac_adoption
+    confidence: medium
+
+  - software: Azure Resource Manager
+    vendor: Microsoft
+    category: Infrastructure as Code
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["azure_resource_manager"]
+      keywords: ["azure resource manager", "arm templates"]
+      cpe_contains: ["microsoft:azure_resource_manager"]
+    prevalence_percent: 20
+    prevalence_metric: cloud_iac_adoption
+    confidence: medium
+
+  - software: Google Cloud Deployment Manager
+    vendor: Google
+    category: Infrastructure as Code
+    platforms: [Cloud]
+    match:
+      vendors: ["google"]
+      products: ["cloud_deployment_manager"]
+      keywords: ["google cloud deployment manager"]
+      cpe_contains: ["google:cloud_deployment_manager"]
+    prevalence_percent: 5
+    prevalence_metric: cloud_iac_adoption
+    confidence: medium
+
+  - software: HashiCorp Vagrant
+    vendor: HashiCorp
+    category: Development Environment
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["hashicorp"]
+      products: ["vagrant"]
+      keywords: ["hashicorp vagrant", "vagrant"]
+      cpe_contains: ["hashicorp:vagrant"]
+    prevalence_percent: 12
+    prevalence_metric: developer_environment_tool_usage
+    confidence: high
+
+  - software: HashiCorp Packer
+    vendor: HashiCorp
+    category: Image Builder
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["hashicorp"]
+      products: ["packer"]
+      keywords: ["hashicorp packer", "packer"]
+      cpe_contains: ["hashicorp:packer"]
+    prevalence_percent: 15
+    prevalence_metric: image_build_tool_usage
+    confidence: high
+
+  - software: Crossplane
+    vendor: Upbound
+    category: Infrastructure as Code
+    platforms: [Linux]
+    match:
+      vendors: ["crossplane", "upbound"]
+      products: ["crossplane"]
+      keywords: ["crossplane"]
+      cpe_contains: ["crossplane:crossplane"]
+    prevalence_percent: 4
+    prevalence_metric: kubernetes_iac_adoption
+    confidence: medium

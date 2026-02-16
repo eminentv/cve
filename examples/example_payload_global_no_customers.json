@@ -1,0 +1,22 @@
+{
+  "cve_id": "CVE-2026-3456",
+  "name": "Unknown | Unknown",
+  "summary": "Critical buffer overflow in an undisclosed network appliance allows unauthenticated remote code execution.",
+  "cvss": 9.5,
+  "severity": "CRITICAL",
+  "known_exploited": false,
+  "action": "Apply vendor patch urgently.",
+  "alert_type": "global",
+  "matched_software": "Unknown",
+  "category": null,
+  "platforms": "",
+  "match_score": 0,
+  "match_signals": "cvss_auto_alert",
+  "customer_id": null,
+  "customer_name": null,
+  "exposure": null,
+  "criticality": null,
+  "priority_score": 0,
+  "priority_band": "low",
+  "sources": "NVD"
+}

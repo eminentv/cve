@@ -1,0 +1,336 @@
+software:
+  - software: CrowdStrike Falcon
+    vendor: CrowdStrike
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["crowdstrike"]
+      products: ["falcon", "falcon_sensor", "falcon_insight"]
+      keywords: ["crowdstrike falcon", "crowdstrike edr"]
+      cpe_contains: ["crowdstrike:falcon"]
+    prevalence_percent: 18
+    confidence: high
+
+  - software: SentinelOne Singularity
+    vendor: SentinelOne
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["sentinelone"]
+      products: ["singularity", "sentinelone"]
+      keywords: ["sentinelone singularity", "sentinelone edr"]
+      cpe_contains: ["sentinelone:singularity"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Microsoft Defender for Endpoint
+    vendor: Microsoft
+    category: EDR
+    platforms: [Windows, macOS, Linux, iOS, Android]
+    match:
+      vendors: ["microsoft"]
+      products: ["defender_for_endpoint", "microsoft_defender_for_endpoint"]
+      keywords: ["defender for endpoint", "microsoft defender atp"]
+      cpe_contains: ["microsoft:defender_for_endpoint"]
+    prevalence_percent: 25
+    confidence: high
+
+  - software: Sophos Intercept X
+    vendor: Sophos
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["sophos"]
+      products: ["intercept_x", "sophos_endpoint"]
+      keywords: ["sophos intercept x", "sophos endpoint"]
+      cpe_contains: ["sophos:intercept_x"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Trend Micro Apex One
+    vendor: Trend Micro
+    category: EDR
+    platforms: [Windows]
+    match:
+      vendors: ["trendmicro", "trend_micro"]
+      products: ["apex_one", "officescan"]
+      keywords: ["trend micro apex one", "apex one"]
+      cpe_contains: ["trendmicro:apex_one"]
+    prevalence_percent: 7
+    confidence: high
+
+  - software: Trend Micro Deep Security
+    vendor: Trend Micro
+    category: Endpoint Protection
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["trendmicro", "trend_micro"]
+      products: ["deep_security", "deep_security_agent"]
+      keywords: ["trend micro deep security", "deep security"]
+      cpe_contains: ["trendmicro:deep_security"]
+    prevalence_percent: 6
+    confidence: high
+
+  - software: ESET Endpoint Security
+    vendor: ESET
+    category: Endpoint Protection
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["eset"]
+      products: ["endpoint_security", "endpoint_antivirus"]
+      keywords: ["eset endpoint security", "eset endpoint"]
+      cpe_contains: ["eset:endpoint_security"]
+    prevalence_percent: 6
+    confidence: high
+
+  - software: ESET NOD32
+    vendor: ESET
+    category: Antivirus
+    platforms: [Windows]
+    match:
+      vendors: ["eset"]
+      products: ["nod32", "nod32_antivirus"]
+      keywords: ["eset nod32", "nod32 antivirus"]
+      cpe_contains: ["eset:nod32"]
+    prevalence_percent: 4
+    confidence: high
+
+  - software: Bitdefender GravityZone
+    vendor: Bitdefender
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["bitdefender"]
+      products: ["gravityzone", "endpoint_security_tools"]
+      keywords: ["bitdefender gravityzone", "bitdefender endpoint"]
+      cpe_contains: ["bitdefender:gravityzone"]
+    prevalence_percent: 7
+    confidence: high
+
+  - software: VMware Carbon Black
+    vendor: VMware
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["vmware", "carbonblack"]
+      products: ["carbon_black_cloud", "carbon_black_edr", "cb_defense"]
+      keywords: ["carbon black", "vmware carbon black"]
+      cpe_contains: ["vmware:carbon_black", "carbonblack:cb_defense"]
+    prevalence_percent: 5
+    confidence: high
+
+  - software: BlackBerry Cylance
+    vendor: BlackBerry
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["blackberry", "cylance"]
+      products: ["cylanceprotect", "cylanceoptics", "cylance"]
+      keywords: ["blackberry cylance", "cylance protect"]
+      cpe_contains: ["blackberry:cylanceprotect", "cylance:cylanceprotect"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Kaspersky Endpoint Security
+    vendor: Kaspersky
+    category: Endpoint Protection
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["kaspersky"]
+      products: ["endpoint_security", "kaspersky_endpoint_security"]
+      keywords: ["kaspersky endpoint security", "kaspersky edr"]
+      cpe_contains: ["kaspersky:endpoint_security"]
+    prevalence_percent: 8
+    confidence: high
+
+  - software: Trellix ENS
+    vendor: Trellix
+    category: Endpoint Protection
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["trellix", "mcafee"]
+      products: ["endpoint_security", "virusscan_enterprise", "ens"]
+      keywords: ["trellix endpoint", "mcafee endpoint security", "mcafee ens"]
+      cpe_contains: ["mcafee:endpoint_security", "trellix:endpoint_security"]
+    prevalence_percent: 7
+    confidence: high
+
+  - software: Malwarebytes Endpoint Protection
+    vendor: Malwarebytes
+    category: Endpoint Protection
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["malwarebytes"]
+      products: ["endpoint_protection", "malwarebytes"]
+      keywords: ["malwarebytes endpoint", "malwarebytes edr"]
+      cpe_contains: ["malwarebytes:endpoint_protection"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Webroot Business Endpoint
+    vendor: Webroot
+    category: Endpoint Protection
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["webroot"]
+      products: ["business_endpoint_protection", "secureanywhere"]
+      keywords: ["webroot business endpoint", "webroot secureanywhere"]
+      cpe_contains: ["webroot:secureanywhere"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Symantec Endpoint Protection
+    vendor: Broadcom
+    category: Endpoint Protection
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["symantec", "broadcom"]
+      products: ["endpoint_protection", "sep"]
+      keywords: ["symantec endpoint protection", "broadcom endpoint"]
+      cpe_contains: ["symantec:endpoint_protection", "broadcom:symantec_endpoint_protection"]
+    prevalence_percent: 9
+    confidence: high
+
+  - software: Norton Antivirus
+    vendor: Gen Digital
+    category: Antivirus
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["nortonlifelock", "symantec", "gen_digital"]
+      products: ["norton_antivirus", "norton_360"]
+      keywords: ["norton antivirus", "norton 360"]
+      cpe_contains: ["nortonlifelock:norton_antivirus", "symantec:norton_antivirus"]
+    prevalence_percent: 5
+    confidence: high
+
+  - software: Avast Business Antivirus
+    vendor: Avast
+    category: Antivirus
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["avast"]
+      products: ["business_antivirus", "antivirus"]
+      keywords: ["avast business antivirus", "avast antivirus"]
+      cpe_contains: ["avast:antivirus"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: AVG AntiVirus
+    vendor: AVG
+    category: Antivirus
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["avg"]
+      products: ["antivirus", "avg_antivirus"]
+      keywords: ["avg antivirus", "avg business"]
+      cpe_contains: ["avg:antivirus"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Cortex XDR
+    vendor: Palo Alto Networks
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["paloaltonetworks", "palo_alto_networks"]
+      products: ["cortex_xdr", "cortex_xdr_agent", "traps"]
+      keywords: ["cortex xdr", "palo alto cortex"]
+      cpe_contains: ["paloaltonetworks:cortex_xdr"]
+    prevalence_percent: 6
+    confidence: high
+
+  - software: Fortinet FortiEDR
+    vendor: Fortinet
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["fortinet"]
+      products: ["fortiedr"]
+      keywords: ["fortiedr", "fortinet edr"]
+      cpe_contains: ["fortinet:fortiedr"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Cisco Secure Endpoint
+    vendor: Cisco
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["cisco"]
+      products: ["secure_endpoint", "amp_for_endpoints"]
+      keywords: ["cisco secure endpoint", "cisco amp", "amp for endpoints"]
+      cpe_contains: ["cisco:secure_endpoint", "cisco:amp_for_endpoints"]
+    prevalence_percent: 5
+    confidence: high
+
+  - software: Huntress
+    vendor: Huntress
+    category: EDR
+    platforms: [Windows, macOS]
+    match:
+      vendors: ["huntress"]
+      products: ["huntress", "huntress_agent"]
+      keywords: ["huntress managed edr", "huntress agent"]
+      cpe_contains: ["huntress:huntress"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Cybereason
+    vendor: Cybereason
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["cybereason"]
+      products: ["cybereason", "cybereason_edr"]
+      keywords: ["cybereason edr", "cybereason endpoint"]
+      cpe_contains: ["cybereason:cybereason"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Elastic Security
+    vendor: Elastic
+    category: EDR
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["elastic"]
+      products: ["elastic_agent", "elastic_endpoint", "elastic_security"]
+      keywords: ["elastic security", "elastic endpoint"]
+      cpe_contains: ["elastic:elastic_agent", "elastic:endpoint_security"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: WithSecure Elements
+    vendor: WithSecure
+    category: Endpoint Protection
+    platforms: [Windows, macOS, Linux]
+    match:
+      vendors: ["withsecure", "f-secure"]
+      products: ["elements_epp", "client_security", "elements_edr"]
+      keywords: ["withsecure elements", "f-secure endpoint"]
+      cpe_contains: ["f-secure:client_security", "withsecure:elements"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Comodo Endpoint Security
+    vendor: Comodo
+    category: Endpoint Protection
+    platforms: [Windows]
+    match:
+      vendors: ["comodo"]
+      products: ["endpoint_security_manager", "advanced_endpoint_protection"]
+      keywords: ["comodo endpoint security", "comodo advanced endpoint"]
+      cpe_contains: ["comodo:endpoint_security"]
+    prevalence_percent: 2
+    confidence: medium
+
+  - software: Windows Defender Antivirus
+    vendor: Microsoft
+    category: Antivirus
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["windows_defender", "microsoft_defender_antivirus"]
+      keywords: ["windows defender antivirus", "microsoft defender antivirus"]
+      cpe_contains: ["microsoft:windows_defender"]
+    prevalence_percent: 50
+    confidence: high

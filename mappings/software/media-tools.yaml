@@ -1,0 +1,144 @@
+software:
+  - software: "VLC Media Player"
+    vendor: "VideoLAN"
+    category: "Media Player"
+    platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
+    match:
+      vendors: ["videolan"]
+      products: ["vlc_media_player", "vlc"]
+      keywords: ["vlc media player", "vlc player"]
+      cpe_contains: ["videolan:vlc_media_player"]
+    prevalence_percent: 45
+    confidence: "high"
+
+  - software: "Adobe Photoshop"
+    vendor: "Adobe"
+    category: "Image Editor"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["adobe"]
+      products: ["photoshop", "photoshop_cc"]
+      keywords: ["adobe photoshop"]
+      cpe_contains: ["adobe:photoshop"]
+    prevalence_percent: 35
+    confidence: "high"
+
+  - software: "Adobe Premiere Pro"
+    vendor: "Adobe"
+    category: "Video Editor"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["adobe"]
+      products: ["premiere_pro", "premiere"]
+      keywords: ["adobe premiere pro", "premiere pro"]
+      cpe_contains: ["adobe:premiere_pro"]
+    prevalence_percent: 20
+    confidence: "high"
+
+  - software: "Adobe Illustrator"
+    vendor: "Adobe"
+    category: "Vector Graphics Editor"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["adobe"]
+      products: ["illustrator"]
+      keywords: ["adobe illustrator"]
+      cpe_contains: ["adobe:illustrator"]
+    prevalence_percent: 18
+    confidence: "high"
+
+  - software: "Adobe After Effects"
+    vendor: "Adobe"
+    category: "Motion Graphics"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["adobe"]
+      products: ["after_effects"]
+      keywords: ["adobe after effects", "after effects"]
+      cpe_contains: ["adobe:after_effects"]
+    prevalence_percent: 12
+    confidence: "high"
+
+  - software: "Adobe Creative Cloud"
+    vendor: "Adobe"
+    category: "Creative Suite"
+    platforms: ["Windows", "macOS"]
+    match:
+      vendors: ["adobe"]
+      products: ["creative_cloud", "creative_cloud_desktop"]
+      keywords: ["adobe creative cloud", "creative cloud desktop"]
+      cpe_contains: ["adobe:creative_cloud"]
+    prevalence_percent: 30
+    confidence: "high"
+
+  - software: "OBS Studio"
+    vendor: "OBS Project"
+    category: "Streaming Software"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["obsproject"]
+      products: ["obs_studio", "obs"]
+      keywords: ["obs studio", "open broadcaster software"]
+      cpe_contains: ["obsproject:obs_studio"]
+    prevalence_percent: 15
+    confidence: "high"
+
+  - software: "FFmpeg"
+    vendor: "FFmpeg Project"
+    category: "Multimedia Framework"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["ffmpeg"]
+      products: ["ffmpeg"]
+      keywords: ["ffmpeg"]
+      cpe_contains: ["ffmpeg:ffmpeg"]
+    prevalence_percent: 40
+    confidence: "high"
+
+  - software: "Audacity"
+    vendor: "Audacity Team"
+    category: "Audio Editor"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["audacityteam"]
+      products: ["audacity"]
+      keywords: ["audacity audio editor"]
+      cpe_contains: ["audacityteam:audacity"]
+    prevalence_percent: 15
+    confidence: "high"
+
+  - software: "GIMP"
+    vendor: "GIMP Development Team"
+    category: "Image Editor"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["gimp"]
+      products: ["gimp"]
+      keywords: ["gimp image editor", "gnu image manipulation"]
+      cpe_contains: ["gimp:gimp"]
+    prevalence_percent: 12
+    confidence: "high"
+
+  - software: "Inkscape"
+    vendor: "Inkscape Project"
+    category: "Vector Graphics Editor"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["inkscape"]
+      products: ["inkscape"]
+      keywords: ["inkscape vector editor"]
+      cpe_contains: ["inkscape:inkscape"]
+    prevalence_percent: 6
+    confidence: "high"
+
+  - software: "HandBrake"
+    vendor: "HandBrake Project"
+    category: "Video Transcoder"
+    platforms: ["Windows", "macOS", "Linux"]
+    match:
+      vendors: ["handbrake"]
+      products: ["handbrake"]
+      keywords: ["handbrake video transcoder"]
+      cpe_contains: ["handbrake:handbrake"]
+    prevalence_percent: 8
+    confidence: "high"

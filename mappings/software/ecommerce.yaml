@@ -1,0 +1,130 @@
+software:
+  - software: Magento (Adobe Commerce)
+    vendor: Adobe
+    category: E-Commerce Platform
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["adobe", "magento"]
+      products: ["magento", "commerce", "adobe_commerce"]
+      keywords: ["magento", "adobe commerce", "magento ecommerce"]
+      cpe_contains: ["adobe:magento", "adobe:commerce", "magento:magento"]
+    prevalence_percent: 8
+    prevalence_metric: ecommerce_platform_market_share
+    confidence: high
+
+  - software: WooCommerce
+    vendor: Automattic
+    category: E-Commerce Platform
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["automattic", "woocommerce"]
+      products: ["woocommerce"]
+      keywords: ["woocommerce", "woo commerce", "wordpress ecommerce"]
+      cpe_contains: ["automattic:woocommerce", "woocommerce:woocommerce"]
+    prevalence_percent: 23
+    prevalence_metric: ecommerce_platform_market_share
+    confidence: high
+
+  - software: PrestaShop
+    vendor: PrestaShop
+    category: E-Commerce Platform
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["prestashop"]
+      products: ["prestashop"]
+      keywords: ["prestashop", "presta shop"]
+      cpe_contains: ["prestashop:prestashop"]
+    prevalence_percent: 3
+    prevalence_metric: ecommerce_platform_market_share
+    confidence: high
+
+  - software: OpenCart
+    vendor: OpenCart
+    category: E-Commerce Platform
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["opencart"]
+      products: ["opencart"]
+      keywords: ["opencart", "open cart"]
+      cpe_contains: ["opencart:opencart"]
+    prevalence_percent: 2
+    prevalence_metric: ecommerce_platform_market_share
+    confidence: high
+
+  - software: Shopify
+    vendor: Shopify
+    category: E-Commerce Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["shopify"]
+      products: ["shopify"]
+      keywords: ["shopify", "shopify ecommerce"]
+      cpe_contains: ["shopify:shopify"]
+    prevalence_percent: 28
+    prevalence_metric: ecommerce_platform_market_share
+    confidence: high
+
+  - software: BigCommerce
+    vendor: BigCommerce
+    category: E-Commerce Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["bigcommerce"]
+      products: ["bigcommerce"]
+      keywords: ["bigcommerce", "big commerce"]
+      cpe_contains: ["bigcommerce:bigcommerce"]
+    prevalence_percent: 3
+    prevalence_metric: ecommerce_platform_market_share
+    confidence: medium
+
+  - software: Salesforce Commerce Cloud
+    vendor: Salesforce
+    category: E-Commerce Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["salesforce"]
+      products: ["commerce_cloud"]
+      keywords: ["salesforce commerce cloud", "demandware", "sfcc"]
+      cpe_contains: ["salesforce:commerce_cloud"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_ecommerce_market_share
+    confidence: medium
+
+  - software: SAP Commerce Cloud
+    vendor: SAP
+    category: E-Commerce Platform
+    platforms: [Cloud]
+    match:
+      vendors: ["sap"]
+      products: ["commerce_cloud", "hybris"]
+      keywords: ["sap commerce cloud", "sap hybris"]
+      cpe_contains: ["sap:commerce_cloud"]
+    prevalence_percent: 3
+    prevalence_metric: enterprise_ecommerce_market_share
+    confidence: medium
+
+  - software: nopCommerce
+    vendor: nopCommerce
+    category: E-Commerce Platform
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["nopcommerce"]
+      products: ["nopcommerce"]
+      keywords: ["nopcommerce", "nop commerce"]
+      cpe_contains: ["nopcommerce:nopcommerce"]
+    prevalence_percent: 1
+    prevalence_metric: ecommerce_platform_market_share
+    confidence: high
+
+  - software: osCommerce
+    vendor: osCommerce
+    category: E-Commerce Platform
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["oscommerce"]
+      products: ["oscommerce"]
+      keywords: ["oscommerce", "os commerce"]
+      cpe_contains: ["oscommerce:oscommerce"]
+    prevalence_percent: 1
+    prevalence_metric: ecommerce_platform_market_share
+    confidence: high

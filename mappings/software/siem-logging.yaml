@@ -1,0 +1,216 @@
+software:
+  - software: Splunk Enterprise
+    vendor: Splunk
+    category: SIEM
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["splunk"]
+      products: ["splunk", "splunk_enterprise"]
+      keywords: ["splunk enterprise", "splunk siem"]
+      cpe_contains: ["splunk:splunk"]
+    prevalence_percent: 28
+    confidence: high
+
+  - software: Splunk Cloud
+    vendor: Splunk
+    category: SIEM
+    platforms: [Cloud]
+    match:
+      vendors: ["splunk"]
+      products: ["splunk_cloud_platform", "splunk_cloud"]
+      keywords: ["splunk cloud"]
+      cpe_contains: ["splunk:splunk_cloud_platform"]
+    prevalence_percent: 15
+    confidence: high
+
+  - software: Microsoft Sentinel
+    vendor: Microsoft
+    category: SIEM
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["sentinel", "azure_sentinel"]
+      keywords: ["microsoft sentinel", "azure sentinel"]
+      cpe_contains: ["microsoft:sentinel"]
+    prevalence_percent: 20
+    confidence: high
+
+  - software: IBM QRadar
+    vendor: IBM
+    category: SIEM
+    platforms: [Linux, Appliance, Cloud]
+    match:
+      vendors: ["ibm"]
+      products: ["qradar", "qradar_siem"]
+      keywords: ["ibm qradar", "qradar siem"]
+      cpe_contains: ["ibm:qradar"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: LogRhythm SIEM
+    vendor: LogRhythm
+    category: SIEM
+    platforms: [Windows, Appliance]
+    match:
+      vendors: ["logrhythm"]
+      products: ["logrhythm_siem", "logrhythm"]
+      keywords: ["logrhythm siem", "logrhythm nextgen"]
+      cpe_contains: ["logrhythm:logrhythm"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Sumo Logic
+    vendor: Sumo Logic
+    category: SIEM
+    platforms: [Cloud]
+    match:
+      vendors: ["sumologic"]
+      products: ["sumo_logic", "cloud_siem"]
+      keywords: ["sumo logic", "sumo logic cloud siem"]
+      cpe_contains: ["sumologic:sumo_logic"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Graylog
+    vendor: Graylog
+    category: Log Management
+    platforms: [Linux, Windows]
+    match:
+      vendors: ["graylog"]
+      products: ["graylog"]
+      keywords: ["graylog"]
+      cpe_contains: ["graylog:graylog"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Wazuh
+    vendor: Wazuh
+    category: SIEM
+    platforms: [Linux, Windows, macOS]
+    match:
+      vendors: ["wazuh"]
+      products: ["wazuh"]
+      keywords: ["wazuh siem", "wazuh manager"]
+      cpe_contains: ["wazuh:wazuh"]
+    prevalence_percent: 6
+    confidence: medium
+
+  - software: AlienVault OSSIM
+    vendor: AT&T Cybersecurity
+    category: SIEM
+    platforms: [Linux, Appliance]
+    match:
+      vendors: ["alienvault", "att"]
+      products: ["ossim", "usm_anywhere"]
+      keywords: ["alienvault ossim", "alienvault usm"]
+      cpe_contains: ["alienvault:ossim"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Elastic SIEM
+    vendor: Elastic
+    category: SIEM
+    platforms: [Linux, Windows, macOS, Cloud]
+    match:
+      vendors: ["elastic"]
+      products: ["elasticsearch", "kibana", "elastic_siem"]
+      keywords: ["elastic siem", "elastic security siem"]
+      cpe_contains: ["elastic:elasticsearch", "elastic:kibana"]
+    prevalence_percent: 10
+    confidence: high
+
+  - software: Datadog Security
+    vendor: Datadog
+    category: SIEM
+    platforms: [Cloud]
+    match:
+      vendors: ["datadog"]
+      products: ["datadog", "security_monitoring"]
+      keywords: ["datadog security", "datadog siem"]
+      cpe_contains: ["datadog:datadog"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Exabeam
+    vendor: Exabeam
+    category: SIEM
+    platforms: [Cloud, Appliance]
+    match:
+      vendors: ["exabeam"]
+      products: ["exabeam", "advanced_analytics"]
+      keywords: ["exabeam siem", "exabeam fusion"]
+      cpe_contains: ["exabeam:exabeam"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Securonix
+    vendor: Securonix
+    category: SIEM
+    platforms: [Cloud]
+    match:
+      vendors: ["securonix"]
+      products: ["securonix", "snypr"]
+      keywords: ["securonix siem", "securonix next-gen"]
+      cpe_contains: ["securonix:securonix"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: FortiSIEM
+    vendor: Fortinet
+    category: SIEM
+    platforms: [Appliance, Cloud]
+    match:
+      vendors: ["fortinet"]
+      products: ["fortisiem"]
+      keywords: ["fortisiem", "fortinet siem"]
+      cpe_contains: ["fortinet:fortisiem"]
+    prevalence_percent: 4
+    confidence: high
+
+  - software: ManageEngine Log360
+    vendor: Zoho
+    category: SIEM
+    platforms: [Windows]
+    match:
+      vendors: ["zohocorp", "manageengine"]
+      products: ["log360", "eventlog_analyzer"]
+      keywords: ["manageengine log360", "log360 siem"]
+      cpe_contains: ["zohocorp:manageengine_log360"]
+    prevalence_percent: 3
+    confidence: medium
+
+  - software: Rapid7 InsightIDR
+    vendor: Rapid7
+    category: SIEM
+    platforms: [Cloud]
+    match:
+      vendors: ["rapid7"]
+      products: ["insightidr"]
+      keywords: ["rapid7 insightidr", "insightidr siem"]
+      cpe_contains: ["rapid7:insightidr"]
+    prevalence_percent: 4
+    confidence: medium
+
+  - software: Chronicle
+    vendor: Google
+    category: SIEM
+    platforms: [Cloud]
+    match:
+      vendors: ["google"]
+      products: ["chronicle", "chronicle_siem"]
+      keywords: ["google chronicle", "chronicle siem"]
+      cpe_contains: ["google:chronicle"]
+    prevalence_percent: 5
+    confidence: medium
+
+  - software: Devo
+    vendor: Devo
+    category: SIEM
+    platforms: [Cloud]
+    match:
+      vendors: ["devo"]
+      products: ["devo", "devo_platform"]
+      keywords: ["devo siem", "devo platform"]
+      cpe_contains: ["devo:devo"]
+    prevalence_percent: 2
+    confidence: low

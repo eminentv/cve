@@ -1,0 +1,286 @@
+software:
+  - software: Siemens SIMATIC S7
+    vendor: Siemens
+    category: Programmable Logic Controller
+    platforms: [Firmware]
+    match:
+      vendors: ["siemens"]
+      products: ["simatic_s7-1500", "simatic_s7-1200", "simatic_s7-300", "simatic_s7-400"]
+      keywords: ["siemens simatic s7", "simatic plc", "s7-1500", "s7-1200"]
+      cpe_contains: ["siemens:simatic_s7"]
+    prevalence_percent: 30
+    prevalence_metric: industrial_plc_market_share
+    confidence: high
+
+  - software: Siemens SINEMA
+    vendor: Siemens
+    category: Industrial Network Management
+    platforms: [Windows]
+    match:
+      vendors: ["siemens"]
+      products: ["sinema_server", "sinema_remote_connect"]
+      keywords: ["siemens sinema", "sinema server", "sinema remote connect"]
+      cpe_contains: ["siemens:sinema"]
+    prevalence_percent: 10
+    prevalence_metric: industrial_network_management_share
+    confidence: high
+
+  - software: Schneider Electric Modicon
+    vendor: Schneider Electric
+    category: Programmable Logic Controller
+    platforms: [Firmware]
+    match:
+      vendors: ["schneider-electric"]
+      products: ["modicon_m340", "modicon_m580", "modicon_premium", "modicon_quantum"]
+      keywords: ["schneider modicon", "modicon plc", "modicon m340", "modicon m580"]
+      cpe_contains: ["schneider-electric:modicon"]
+    prevalence_percent: 15
+    prevalence_metric: industrial_plc_market_share
+    confidence: high
+
+  - software: Schneider Electric EcoStruxure
+    vendor: Schneider Electric
+    category: Industrial IoT Platform
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["schneider-electric"]
+      products: ["ecostruxure", "ecostruxure_control_expert", "ecostruxure_operator_terminal_expert"]
+      keywords: ["schneider ecostruxure", "ecostruxure control", "ecostruxure platform"]
+      cpe_contains: ["schneider-electric:ecostruxure"]
+    prevalence_percent: 10
+    prevalence_metric: industrial_iot_platform_share
+    confidence: high
+
+  - software: Allen-Bradley ControlLogix
+    vendor: Rockwell Automation
+    category: Programmable Logic Controller
+    platforms: [Firmware]
+    match:
+      vendors: ["rockwellautomation"]
+      products: ["controllogix", "compactlogix", "allen-bradley_controllogix"]
+      keywords: ["allen-bradley controllogix", "controllogix plc", "rockwell controllogix"]
+      cpe_contains: ["rockwellautomation:controllogix", "rockwellautomation:compactlogix"]
+    prevalence_percent: 20
+    prevalence_metric: industrial_plc_market_share
+    confidence: high
+
+  - software: Rockwell Automation FactoryTalk
+    vendor: Rockwell Automation
+    category: Industrial Software Platform
+    platforms: [Windows]
+    match:
+      vendors: ["rockwellautomation"]
+      products: ["factorytalk_view", "factorytalk_services_platform", "factorytalk_linx"]
+      keywords: ["rockwell factorytalk", "factorytalk view", "factorytalk services"]
+      cpe_contains: ["rockwellautomation:factorytalk"]
+    prevalence_percent: 12
+    prevalence_metric: scada_hmi_market_share
+    confidence: high
+
+  - software: GE Digital Proficy
+    vendor: GE Digital
+    category: Industrial Software Platform
+    platforms: [Windows]
+    match:
+      vendors: ["ge", "ge_digital"]
+      products: ["proficy_historian", "proficy_cimplicity", "proficy_ifix"]
+      keywords: ["ge proficy", "proficy historian", "proficy cimplicity"]
+      cpe_contains: ["ge:proficy", "ge_digital:proficy"]
+    prevalence_percent: 8
+    prevalence_metric: scada_hmi_market_share
+    confidence: high
+
+  - software: ABB Ability
+    vendor: ABB
+    category: Industrial IoT Platform
+    platforms: [Windows, Cloud]
+    match:
+      vendors: ["abb"]
+      products: ["ability_symphony_plus", "ability_operations_management"]
+      keywords: ["abb ability", "abb industrial platform"]
+      cpe_contains: ["abb:ability"]
+    prevalence_percent: 7
+    prevalence_metric: industrial_iot_platform_share
+    confidence: medium
+
+  - software: Honeywell Experion PKS
+    vendor: Honeywell
+    category: Distributed Control System
+    platforms: [Windows]
+    match:
+      vendors: ["honeywell"]
+      products: ["experion_pks", "experion_process_knowledge_system"]
+      keywords: ["honeywell experion", "experion pks", "honeywell dcs"]
+      cpe_contains: ["honeywell:experion"]
+    prevalence_percent: 10
+    prevalence_metric: dcs_market_share
+    confidence: high
+
+  - software: Moxa EDS
+    vendor: Moxa
+    category: Industrial Network Switch
+    platforms: [Firmware]
+    match:
+      vendors: ["moxa"]
+      products: ["eds-405a", "eds-408a", "eds-505a", "eds-510a"]
+      keywords: ["moxa eds", "moxa industrial switch", "moxa ethernet switch"]
+      cpe_contains: ["moxa:eds"]
+    prevalence_percent: 12
+    prevalence_metric: industrial_switch_market_share
+    confidence: high
+
+  - software: Moxa NPort
+    vendor: Moxa
+    category: Serial Device Server
+    platforms: [Firmware]
+    match:
+      vendors: ["moxa"]
+      products: ["nport_5110", "nport_5150", "nport_5210", "nport_5610"]
+      keywords: ["moxa nport", "moxa serial server", "nport device server"]
+      cpe_contains: ["moxa:nport"]
+    prevalence_percent: 15
+    prevalence_metric: serial_device_server_market_share
+    confidence: high
+
+  - software: Emerson DeltaV
+    vendor: Emerson
+    category: Distributed Control System
+    platforms: [Windows]
+    match:
+      vendors: ["emerson"]
+      products: ["deltav", "deltav_distributed_control_system"]
+      keywords: ["emerson deltav", "deltav dcs", "deltav control system"]
+      cpe_contains: ["emerson:deltav"]
+    prevalence_percent: 8
+    prevalence_metric: dcs_market_share
+    confidence: high
+
+  - software: Yokogawa CENTUM
+    vendor: Yokogawa
+    category: Distributed Control System
+    platforms: [Windows]
+    match:
+      vendors: ["yokogawa"]
+      products: ["centum_vp", "centum_cs"]
+      keywords: ["yokogawa centum", "centum vp", "yokogawa dcs"]
+      cpe_contains: ["yokogawa:centum"]
+    prevalence_percent: 7
+    prevalence_metric: dcs_market_share
+    confidence: high
+
+  - software: Mitsubishi MELSEC
+    vendor: Mitsubishi Electric
+    category: Programmable Logic Controller
+    platforms: [Firmware]
+    match:
+      vendors: ["mitsubishielectric"]
+      products: ["melsec_iq-r", "melsec_iq-f", "melsec-q", "melsec-l"]
+      keywords: ["mitsubishi melsec", "melsec plc", "melsec iq"]
+      cpe_contains: ["mitsubishielectric:melsec"]
+    prevalence_percent: 10
+    prevalence_metric: industrial_plc_market_share
+    confidence: high
+
+  - software: AVEVA InTouch
+    vendor: AVEVA
+    category: SCADA/HMI Software
+    platforms: [Windows]
+    match:
+      vendors: ["aveva", "schneider-electric"]
+      products: ["intouch", "wonderware_intouch"]
+      keywords: ["aveva intouch", "wonderware intouch", "intouch hmi"]
+      cpe_contains: ["aveva:intouch", "schneider-electric:wonderware_intouch"]
+    prevalence_percent: 12
+    prevalence_metric: scada_hmi_market_share
+    confidence: high
+
+  - software: Inductive Automation Ignition
+    vendor: Inductive Automation
+    category: SCADA/HMI Platform
+    platforms: [Windows, Linux, macOS]
+    match:
+      vendors: ["inductiveautomation"]
+      products: ["ignition"]
+      keywords: ["inductive automation ignition", "ignition scada", "ignition gateway"]
+      cpe_contains: ["inductiveautomation:ignition"]
+    prevalence_percent: 8
+    prevalence_metric: scada_hmi_market_share
+    confidence: high
+
+  - software: Beckhoff TwinCAT
+    vendor: Beckhoff
+    category: Industrial Automation Software
+    platforms: [Windows]
+    match:
+      vendors: ["beckhoff"]
+      products: ["twincat"]
+      keywords: ["beckhoff twincat", "twincat plc", "twincat automation"]
+      cpe_contains: ["beckhoff:twincat"]
+    prevalence_percent: 5
+    prevalence_metric: industrial_automation_software_share
+    confidence: high
+
+  - software: Phoenix Contact PLCnext
+    vendor: Phoenix Contact
+    category: Industrial Automation Controller
+    platforms: [Firmware, Linux]
+    match:
+      vendors: ["phoenixcontact"]
+      products: ["plcnext", "plcnext_control"]
+      keywords: ["phoenix contact plcnext", "plcnext control", "plcnext technology"]
+      cpe_contains: ["phoenixcontact:plcnext"]
+    prevalence_percent: 3
+    prevalence_metric: industrial_plc_market_share
+    confidence: medium
+
+  - software: WAGO PFC
+    vendor: WAGO
+    category: Industrial Controller
+    platforms: [Firmware, Linux]
+    match:
+      vendors: ["wago"]
+      products: ["pfc100", "pfc200", "pfc_firmware"]
+      keywords: ["wago pfc", "wago controller", "wago plc"]
+      cpe_contains: ["wago:pfc"]
+    prevalence_percent: 3
+    prevalence_metric: industrial_controller_market_share
+    confidence: medium
+
+  - software: Advantech WebAccess
+    vendor: Advantech
+    category: SCADA/HMI Software
+    platforms: [Windows]
+    match:
+      vendors: ["advantech"]
+      products: ["webaccess", "webaccess\\/scada"]
+      keywords: ["advantech webaccess", "webaccess scada", "advantech hmi"]
+      cpe_contains: ["advantech:webaccess"]
+    prevalence_percent: 4
+    prevalence_metric: scada_hmi_market_share
+    confidence: high
+
+  - software: Johnson Controls Metasys
+    vendor: Johnson Controls
+    category: Building Automation System
+    platforms: [Windows]
+    match:
+      vendors: ["johnsoncontrols"]
+      products: ["metasys", "metasys_extended_application"]
+      keywords: ["johnson controls metasys", "metasys bas", "metasys building automation"]
+      cpe_contains: ["johnsoncontrols:metasys"]
+    prevalence_percent: 15
+    prevalence_metric: building_automation_market_share
+    confidence: high
+
+  - software: Tridium Niagara Framework
+    vendor: Tridium
+    category: Building Automation Framework
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["tridium"]
+      products: ["niagara", "niagara_framework", "niagara4"]
+      keywords: ["tridium niagara", "niagara framework", "niagara4"]
+      cpe_contains: ["tridium:niagara"]
+    prevalence_percent: 12
+    prevalence_metric: building_automation_market_share
+    confidence: high

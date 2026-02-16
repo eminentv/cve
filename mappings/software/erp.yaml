@@ -1,0 +1,156 @@
+software:
+  - software: SAP S/4HANA
+    vendor: SAP
+    category: Enterprise Resource Planning
+    platforms: [Windows, Linux, Cloud]
+    match:
+      vendors: ["sap"]
+      products: ["s\\/4hana", "s4hana"]
+      keywords: ["sap s/4hana", "sap s4hana", "s/4hana erp"]
+      cpe_contains: ["sap:s\\/4hana"]
+    prevalence_percent: 18
+    prevalence_metric: erp_market_share
+    confidence: high
+
+  - software: SAP ECC
+    vendor: SAP
+    category: Enterprise Resource Planning
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["sap"]
+      products: ["erp_central_component", "ecc"]
+      keywords: ["sap ecc", "sap erp central component", "sap r/3"]
+      cpe_contains: ["sap:erp_central_component"]
+    prevalence_percent: 15
+    prevalence_metric: erp_market_share
+    confidence: high
+
+  - software: SAP NetWeaver
+    vendor: SAP
+    category: Application Server Platform
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["sap"]
+      products: ["netweaver", "netweaver_application_server"]
+      keywords: ["sap netweaver", "netweaver application server", "netweaver abap"]
+      cpe_contains: ["sap:netweaver"]
+    prevalence_percent: 20
+    prevalence_metric: sap_platform_deployment_share
+    confidence: high
+
+  - software: Oracle E-Business Suite
+    vendor: Oracle
+    category: Enterprise Resource Planning
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["oracle"]
+      products: ["e-business_suite", "ebs"]
+      keywords: ["oracle e-business suite", "oracle ebs", "oracle erp"]
+      cpe_contains: ["oracle:e-business_suite"]
+    prevalence_percent: 10
+    prevalence_metric: erp_market_share
+    confidence: high
+
+  - software: Oracle PeopleSoft
+    vendor: Oracle
+    category: Enterprise Resource Planning
+    platforms: [Windows, Linux]
+    match:
+      vendors: ["oracle"]
+      products: ["peoplesoft", "peoplesoft_enterprise"]
+      keywords: ["oracle peoplesoft", "peoplesoft enterprise", "peoplesoft erp"]
+      cpe_contains: ["oracle:peoplesoft"]
+    prevalence_percent: 5
+    prevalence_metric: erp_market_share
+    confidence: high
+
+  - software: Microsoft Dynamics 365 Finance/SCM
+    vendor: Microsoft
+    category: Enterprise Resource Planning
+    platforms: [Cloud]
+    match:
+      vendors: ["microsoft"]
+      products: ["dynamics_365", "dynamics_365_finance", "dynamics_365_supply_chain_management"]
+      keywords: ["microsoft dynamics 365 finance", "dynamics 365 scm", "dynamics 365 erp"]
+      cpe_contains: ["microsoft:dynamics_365"]
+    prevalence_percent: 12
+    prevalence_metric: erp_market_share
+    confidence: high
+
+  - software: Microsoft Dynamics GP
+    vendor: Microsoft
+    category: Enterprise Resource Planning
+    platforms: [Windows]
+    match:
+      vendors: ["microsoft"]
+      products: ["dynamics_gp", "dynamics_great_plains"]
+      keywords: ["microsoft dynamics gp", "dynamics great plains"]
+      cpe_contains: ["microsoft:dynamics_gp"]
+    prevalence_percent: 4
+    prevalence_metric: smb_erp_market_share
+    confidence: high
+
+  - software: Sage Intacct
+    vendor: Sage
+    category: Enterprise Resource Planning
+    platforms: [Cloud]
+    match:
+      vendors: ["sage"]
+      products: ["intacct", "sage_intacct"]
+      keywords: ["sage intacct", "intacct erp", "intacct accounting"]
+      cpe_contains: ["sage:intacct"]
+    prevalence_percent: 4
+    prevalence_metric: cloud_erp_market_share
+    confidence: medium
+
+  - software: Sage X3
+    vendor: Sage
+    category: Enterprise Resource Planning
+    platforms: [Windows, Cloud]
+    match:
+      vendors: ["sage"]
+      products: ["x3", "sage_x3"]
+      keywords: ["sage x3", "sage enterprise management"]
+      cpe_contains: ["sage:x3"]
+    prevalence_percent: 2
+    prevalence_metric: erp_market_share
+    confidence: medium
+
+  - software: Infor CloudSuite
+    vendor: Infor
+    category: Enterprise Resource Planning
+    platforms: [Cloud]
+    match:
+      vendors: ["infor"]
+      products: ["cloudsuite", "cloudsuite_industrial", "infor_erp"]
+      keywords: ["infor cloudsuite", "infor erp", "infor cloud"]
+      cpe_contains: ["infor:cloudsuite"]
+    prevalence_percent: 5
+    prevalence_metric: erp_market_share
+    confidence: medium
+
+  - software: Epicor ERP
+    vendor: Epicor
+    category: Enterprise Resource Planning
+    platforms: [Windows, Cloud]
+    match:
+      vendors: ["epicor"]
+      products: ["erp", "epicor_erp", "kinetic"]
+      keywords: ["epicor erp", "epicor kinetic", "epicor manufacturing"]
+      cpe_contains: ["epicor:erp"]
+    prevalence_percent: 3
+    prevalence_metric: erp_market_share
+    confidence: medium
+
+  - software: IFS Applications
+    vendor: IFS
+    category: Enterprise Resource Planning
+    platforms: [Windows, Cloud]
+    match:
+      vendors: ["ifs"]
+      products: ["applications", "ifs_applications"]
+      keywords: ["ifs applications", "ifs erp", "ifs cloud"]
+      cpe_contains: ["ifs:applications"]
+    prevalence_percent: 2
+    prevalence_metric: erp_market_share
+    confidence: medium
